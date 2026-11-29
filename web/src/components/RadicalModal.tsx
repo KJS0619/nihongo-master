@@ -26,6 +26,32 @@ interface RadicalData {
   radicals: StrokeGroup[];
 }
 
+interface StrokePath {
+  order: number;
+  path: string;
+  start_x: number;
+  start_y: number;
+}
+
+interface Kanji {
+  literal: string;
+  unicode_hex: string;
+  radical: number;
+  grade: number;
+  jlpt_level: string;
+  stroke_count: number;
+  frequency: number;
+  korean_hun_eum: string;
+  ja_on: string[];
+  ja_kun: string[];
+  meanings_en: string[];
+  stroke_paths?: StrokePath[];
+}
+
+interface KanjiMasterData {
+  kanji: Kanji[];
+}
+
 interface RadicalModalProps {
   onClose: () => void;
 }
@@ -107,6 +133,7 @@ const getJpRadical = (krRadical: string): string | null => {
 
 export function RadicalModal({ onClose }: RadicalModalProps) {
   const [data, setData] = useState<RadicalData | null>(null);
+  const [kanjiData, setKanjiData] = useState<Kanji[]>([]);
   const [loading, setLoading] = useState(true);
   const [selectedStroke, setSelectedStroke] = useState<number>(1);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -114,17 +141,23 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
   const [deck, setDeck] = useState<Radical[]>([]);
   const [showAll, setShowAll] = useState(false);
   const [showPrintModal, setShowPrintModal] = useState(false);
+  const [showKanjiList, setShowKanjiList] = useState(false);
+  const [selectedKanji, setSelectedKanji] = useState<Kanji | null>(null);
+  const [showKanjiListPrintModal, setShowKanjiListPrintModal] = useState(false);
 
-  // 데이터 로드
+  // 데이터 로드 (radical_214.json + kanji_master.json)
   useEffect(() => {
-    fetch("/data/radical_214.json")
-      .then((res) => res.json())
-      .then((jsonData: RadicalData) => {
-        setData(jsonData);
+    Promise.all([
+      fetch("/data/radical_214.json").then((res) => res.json()),
+      fetch("/data/kanji_master.json").then((res) => res.json()),
+    ])
+      .then(([radicalJson, kanjiJson]: [RadicalData, KanjiMasterData]) => {
+        setData(radicalJson);
+        setKanjiData(kanjiJson.kanji);
         setLoading(false);
       })
       .catch((err) => {
-        console.error("Failed to load radical_214.json:", err);
+        console.error("Failed to load data:", err);
         setLoading(false);
       });
   }, []);
@@ -134,11 +167,63 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
     return data?.radicals.find((g) => g.stroke_count === selectedStroke);
   }, [data, selectedStroke]);
 
-  // 전체 부수 목록 (전체 모드용)
+  // 전체 부수 목록 (전체 모드용) - 번호(1-214) 포함
   const allRadicals = useMemo(() => {
     if (!data) return [];
     return data.radicals.flatMap((g) => g.radicals);
   }, [data]);
+
+  // 부수 → 번호(1-214) 매핑
+  const radicalToNumber = useMemo(() => {
+    const map = new Map<string, number>();
+    let idx = 1;
+    if (data) {
+      data.radicals.forEach((group) => {
+        group.radicals.forEach((r) => {
+          map.set(r.radical, idx++);
+        });
+      });
+    }
+    return map;
+  }, [data]);
+
+  // 부수별 상용한자 그룹화
+  const kanjiByRadical = useMemo(() => {
+    const map = new Map<number, Kanji[]>();
+    kanjiData.forEach((k) => {
+      if (!map.has(k.radical)) {
+        map.set(k.radical, []);
+      }
+      map.get(k.radical)!.push(k);
+    });
+    return map;
+  }, [kanjiData]);
+
+  // 현재 부수의 상용한자 목록
+  const currentRadicalKanji = useMemo(() => {
+    if (!deck[currentIndex]) return [];
+    const radicalNum = radicalToNumber.get(deck[currentIndex].radical);
+    if (!radicalNum) return [];
+    return kanjiByRadical.get(radicalNum) || [];
+  }, [deck, currentIndex, radicalToNumber, kanjiByRadical]);
+
+  // 상용한자 목록 프린트용 카드 데이터
+  const kanjiListPrintableCards: PrintableCard[] = useMemo(() => {
+    return currentRadicalKanji.map((k, idx) => ({
+      id: `kanji-${idx}`,
+      frontContent: {
+        main: k.literal,
+        sub: k.jlpt_level || "",
+      },
+      backContent: {
+        primary: k.korean_hun_eum,
+        primaryLang: "ko" as const,
+        secondary: k.ja_on.length > 0 ? `音: ${k.ja_on.join(", ")}` : "",
+        secondaryLang: "ja" as const,
+        tertiary: k.ja_kun.length > 0 ? `訓: ${k.ja_kun.join(", ")}` : "",
+      },
+    }));
+  }, [currentRadicalKanji]);
 
   // 덱 초기화
   useEffect(() => {
@@ -189,6 +274,7 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
     }
     setCurrentIndex(0);
     setIsFlipped(false);
+    setShowKanjiList(false);
   }, [currentStrokeGroup, allRadicals, showAll]);
 
   // 카드 뒤집기
@@ -201,6 +287,7 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
     if (currentIndex < deck.length - 1) {
       setCurrentIndex((prev) => prev + 1);
       setIsFlipped(false);
+      setShowKanjiList(false);
     }
   }, [currentIndex, deck.length]);
 
@@ -209,12 +296,34 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
     if (currentIndex > 0) {
       setCurrentIndex((prev) => prev - 1);
       setIsFlipped(false);
+      setShowKanjiList(false);
     }
   }, [currentIndex]);
 
   // 키보드 단축키
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+      // 프린트 모달이 열려있으면 무시 (GenericFlashcardPrintModal 자체 핸들링)
+      if (showPrintModal || showKanjiListPrintModal) {
+        return;
+      }
+
+      // 한자 상세 팝업이 열려있으면 ESC로 팝업 닫기
+      if (selectedKanji) {
+        if (e.key === "Escape") {
+          setSelectedKanji(null);
+        }
+        return;
+      }
+
+      // 상용한자 모달이 열려있으면 ESC로 모달 닫기
+      if (showKanjiList) {
+        if (e.key === "Escape") {
+          setShowKanjiList(false);
+        }
+        return;
+      }
+
       switch (e.key) {
         case " ":
         case "Enter":
@@ -238,7 +347,7 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [handleFlip, handlePrev, handleNext, handleShuffle, onClose]);
+  }, [handleFlip, handlePrev, handleNext, handleShuffle, onClose, showKanjiList, selectedKanji, showPrintModal, showKanjiListPrintModal]);
 
   // 배경 클릭으로 닫기
   const handleBackdropClick = useCallback(
@@ -514,45 +623,61 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
                 {/* 뒷면 - 정보 */}
                 <div
                   className={clsx(
-                    "flashcard-face flashcard-back flex flex-col items-center justify-center p-6",
+                    "flashcard-face flashcard-back flex flex-col items-center p-4",
                     "bg-gradient-to-br from-purple-50 to-pink-50 dark:from-purple-900/30 dark:to-pink-900/30",
                     "border-2 border-purple-200 dark:border-purple-800",
-                    "shadow-lg rounded-xl"
+                    "shadow-lg rounded-xl overflow-hidden"
                   )}
                 >
                   {/* 한·일 부수 대비 (차이 있는 경우) */}
                   {getJpRadical(currentRadical.radical) && (
-                    <div className="flex items-center gap-3 mb-3">
-                      <span lang="ko" className="kanji-kr text-3xl text-blue-500">{currentRadical.radical}</span>
-                      <span className="text-xl text-gray-400">→</span>
-                      <span lang="ja" className="kanji-jp text-3xl text-red-500">{getJpRadical(currentRadical.radical)}</span>
+                    <div className="flex items-center gap-3 mb-2">
+                      <span lang="ko" className="kanji-kr text-2xl text-blue-500">{currentRadical.radical}</span>
+                      <span className="text-lg text-gray-400">→</span>
+                      <span lang="ja" className="kanji-jp text-2xl text-red-500">{getJpRadical(currentRadical.radical)}</span>
                     </div>
                   )}
 
                   {/* 한국 명칭 */}
-                  <p className="text-2xl sm:text-3xl font-bold text-purple-600 dark:text-purple-400 mb-4">
+                  <p className="text-xl sm:text-2xl font-bold text-purple-600 dark:text-purple-400 mb-2">
                     {currentRadical.korean_name}
                   </p>
 
-                  <div className="w-full space-y-3 text-sm">
+                  <div className="w-full space-y-2 text-sm">
                     {/* 일본어 명칭 */}
                     <div className="flex items-center justify-center gap-2">
                       <span className="font-medium text-gray-500 dark:text-gray-400">日本語</span>
-                      <span lang="ja" className="text-lg text-gray-800 dark:text-gray-200">
+                      <span lang="ja" className="text-base text-gray-800 dark:text-gray-200">
                         {currentRadical.japanese_name}
                       </span>
                     </div>
 
                     {/* 대표 한자 */}
-                    <div className="flex items-center justify-center gap-2 pt-2 border-t border-gray-200 dark:border-gray-700">
+                    <div className="flex items-center justify-center gap-2 pt-1 border-t border-gray-200 dark:border-gray-700">
                       <span className="font-medium text-gray-500 dark:text-gray-400">대표 한자</span>
-                      <span lang="ko" className="kanji-kr text-lg text-gray-800 dark:text-gray-200">
+                      <span lang="ko" className="kanji-kr text-base text-gray-800 dark:text-gray-200">
                         {currentRadical.representative}
                       </span>
                     </div>
                   </div>
 
-                  <p className="mt-4 text-sm text-gray-400 dark:text-gray-500">클릭하여 뒤집기</p>
+                  {/* 상용한자 보기 버튼 */}
+                  {currentRadicalKanji.length > 0 && (
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setShowKanjiList(true);
+                      }}
+                      className="mt-3 px-4 py-1.5 text-sm font-medium bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors flex items-center gap-1.5"
+                    >
+                      <span>상용한자 보기</span>
+                      <span className="px-1.5 py-0.5 text-xs bg-purple-500 rounded">
+                        {currentRadicalKanji.length}
+                      </span>
+                    </button>
+                  )}
+
+                  <p className="mt-2 text-xs text-gray-400 dark:text-gray-500">클릭하여 뒤집기</p>
                 </div>
               </div>
             </div>
@@ -637,6 +762,263 @@ export function RadicalModal({ onClose }: RadicalModalProps) {
           title={showAll ? "부수 214 전체" : `부수 214 - ${selectedStroke}획`}
           cards={printableCards}
           onClose={() => setShowPrintModal(false)}
+        />
+      )}
+
+      {/* 상용한자 목록 모달 */}
+      {showKanjiList && currentRadical && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-black/70"
+          onClick={() => {
+            setShowKanjiList(false);
+            setSelectedKanji(null);
+          }}
+        >
+          <div
+            className="relative w-full max-w-2xl mx-4 bg-white dark:bg-gray-900 rounded-2xl shadow-2xl max-h-[85vh] flex flex-col"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* 헤더 */}
+            <div className="flex items-center justify-between px-5 py-4 border-b border-gray-200 dark:border-gray-700">
+              <div className="flex items-center gap-3">
+                <span lang="ko" className="kanji-kr text-4xl text-purple-600 dark:text-purple-400">
+                  {currentRadical.radical}
+                </span>
+                <div>
+                  <h3 className="text-lg font-bold text-gray-900 dark:text-white">
+                    {currentRadical.korean_name}
+                  </h3>
+                  <p className="text-sm text-gray-500 dark:text-gray-400">
+                    상용한자 {currentRadicalKanji.length}자
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-center gap-2">
+                {/* 프린트 버튼 */}
+                <button
+                  onClick={() => setShowKanjiListPrintModal(true)}
+                  disabled={currentRadicalKanji.length === 0}
+                  className={clsx(
+                    "p-2 rounded-lg transition-colors",
+                    currentRadicalKanji.length === 0
+                      ? "text-gray-300 dark:text-gray-600 cursor-not-allowed"
+                      : "hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300"
+                  )}
+                  title="플래시카드 인쇄"
+                >
+                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                  </svg>
+                </button>
+                {/* 닫기 버튼 */}
+                <button
+                  onClick={() => {
+                    setShowKanjiList(false);
+                    setSelectedKanji(null);
+                  }}
+                  className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+                >
+                  <svg className="w-5 h-5 text-gray-600 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            {/* 한자 그리드 */}
+            <div className="flex-1 overflow-auto p-5">
+              {currentRadicalKanji.length > 0 ? (
+                <div className="grid grid-cols-4 sm:grid-cols-5 md:grid-cols-6 gap-3">
+                  {currentRadicalKanji.map((k) => (
+                    <button
+                      key={k.literal}
+                      onClick={() => setSelectedKanji(k)}
+                      className={clsx(
+                        "flex flex-col items-center p-3 rounded-xl transition-all cursor-pointer",
+                        selectedKanji?.literal === k.literal
+                          ? "bg-purple-100 dark:bg-purple-900/50 ring-2 ring-purple-500"
+                          : "bg-gray-50 dark:bg-gray-800 hover:bg-purple-50 dark:hover:bg-purple-900/30"
+                      )}
+                    >
+                      <span
+                        lang="ja"
+                        className={clsx(
+                          "kanji-jp text-3xl sm:text-4xl transition-colors",
+                          selectedKanji?.literal === k.literal
+                            ? "text-purple-600 dark:text-purple-400"
+                            : "text-gray-900 dark:text-white"
+                        )}
+                      >
+                        {k.literal}
+                      </span>
+                      <span className="mt-1 text-xs text-gray-500 dark:text-gray-400 text-center leading-tight">
+                        {k.korean_hun_eum}
+                      </span>
+                      {k.jlpt_level && (
+                        <span className={clsx(
+                          "mt-1 px-1.5 py-0.5 text-[10px] font-medium rounded",
+                          k.jlpt_level === "N5" && "bg-green-100 text-green-700 dark:bg-green-900/50 dark:text-green-300",
+                          k.jlpt_level === "N4" && "bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300",
+                          k.jlpt_level === "N3" && "bg-yellow-100 text-yellow-700 dark:bg-yellow-900/50 dark:text-yellow-300",
+                          k.jlpt_level === "N2" && "bg-orange-100 text-orange-700 dark:bg-orange-900/50 dark:text-orange-300",
+                          k.jlpt_level === "N1" && "bg-red-100 text-red-700 dark:bg-red-900/50 dark:text-red-300",
+                        )}>
+                          {k.jlpt_level}
+                        </span>
+                      )}
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                <div className="flex items-center justify-center h-32 text-gray-500 dark:text-gray-400">
+                  이 부수를 가진 상용한자가 없습니다
+                </div>
+              )}
+            </div>
+
+            {/* 푸터 */}
+            <div className="px-5 py-3 border-t border-gray-200 dark:border-gray-700 text-center">
+              <p className="text-xs text-gray-400 dark:text-gray-500">
+                한자를 클릭하여 상세 정보 보기 · ESC를 눌러 닫기
+              </p>
+            </div>
+          </div>
+
+          {/* 한자 상세 정보 팝업 */}
+          {selectedKanji && (
+            <div
+              className="fixed inset-0 z-[70] flex items-center justify-center bg-black/50"
+              onClick={() => setSelectedKanji(null)}
+            >
+              <div
+                className="relative w-full max-w-md mx-4 bg-white dark:bg-gray-900 rounded-2xl shadow-2xl overflow-hidden"
+                onClick={(e) => e.stopPropagation()}
+              >
+                {/* 상세 헤더 */}
+                <div className="flex items-center justify-between px-5 py-4 bg-gradient-to-r from-purple-500 to-pink-500">
+                  <div className="flex items-center gap-4">
+                    <span lang="ja" className="kanji-jp text-5xl text-white font-bold">
+                      {selectedKanji.literal}
+                    </span>
+                    <div>
+                      <p className="text-xl font-bold text-white">
+                        {selectedKanji.korean_hun_eum}
+                      </p>
+                      <div className="flex items-center gap-2 mt-1">
+                        {selectedKanji.jlpt_level && (
+                          <span className="px-2 py-0.5 text-xs font-medium bg-white/20 text-white rounded">
+                            {selectedKanji.jlpt_level}
+                          </span>
+                        )}
+                        {selectedKanji.grade && (
+                          <span className="px-2 py-0.5 text-xs font-medium bg-white/20 text-white rounded">
+                            {selectedKanji.grade}학년
+                          </span>
+                        )}
+                        <span className="px-2 py-0.5 text-xs font-medium bg-white/20 text-white rounded">
+                          {selectedKanji.stroke_count}획
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    onClick={() => setSelectedKanji(null)}
+                    className="p-2 rounded-lg hover:bg-white/20 transition-colors"
+                  >
+                    <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </button>
+                </div>
+
+                {/* 상세 내용 */}
+                <div className="p-5 space-y-4">
+                  {/* 음독 */}
+                  {selectedKanji.ja_on.length > 0 && (
+                    <div>
+                      <h4 className="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">音読み (음독)</h4>
+                      <p lang="ja" className="text-lg text-gray-900 dark:text-white">
+                        {selectedKanji.ja_on.join("、")}
+                      </p>
+                    </div>
+                  )}
+
+                  {/* 훈독 */}
+                  {selectedKanji.ja_kun.length > 0 && (
+                    <div>
+                      <h4 className="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">訓読み (훈독)</h4>
+                      <p lang="ja" className="text-lg text-gray-900 dark:text-white">
+                        {selectedKanji.ja_kun.join("、")}
+                      </p>
+                    </div>
+                  )}
+
+                  {/* 영어 뜻 */}
+                  {selectedKanji.meanings_en && selectedKanji.meanings_en.length > 0 && (
+                    <div>
+                      <h4 className="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">의미 (영어)</h4>
+                      <p className="text-base text-gray-900 dark:text-white">
+                        {selectedKanji.meanings_en.join(", ")}
+                      </p>
+                    </div>
+                  )}
+
+                  {/* 획순 SVG */}
+                  {selectedKanji.stroke_paths && selectedKanji.stroke_paths.length > 0 && (
+                    <div>
+                      <h4 className="text-sm font-medium text-gray-500 dark:text-gray-400 mb-2">획순</h4>
+                      <div className="flex justify-center bg-gray-50 dark:bg-gray-800 rounded-xl p-4">
+                        <svg viewBox="0 0 109 109" className="w-32 h-32">
+                          {selectedKanji.stroke_paths.map((stroke, idx) => (
+                            <path
+                              key={idx}
+                              d={stroke.path}
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth={4}
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              className="text-gray-700 dark:text-gray-300"
+                            />
+                          ))}
+                        </svg>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* 추가 정보 */}
+                  <div className="flex items-center justify-center gap-4 pt-2 border-t border-gray-200 dark:border-gray-700">
+                    {selectedKanji.frequency && (
+                      <span className="text-xs text-gray-500 dark:text-gray-400">
+                        빈도 순위: {selectedKanji.frequency}
+                      </span>
+                    )}
+                    {selectedKanji.unicode_hex && (
+                      <span className="text-xs text-gray-500 dark:text-gray-400">
+                        유니코드: U+{selectedKanji.unicode_hex.toUpperCase()}
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                {/* 푸터 */}
+                <div className="px-5 py-3 bg-gray-50 dark:bg-gray-800 text-center">
+                  <p className="text-xs text-gray-400 dark:text-gray-500">
+                    다른 한자를 클릭하여 전환 · ESC 또는 X를 눌러 닫기
+                  </p>
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* 상용한자 목록 프린트 모달 */}
+      {showKanjiListPrintModal && currentRadical && (
+        <GenericFlashcardPrintModal
+          title={`${currentRadical.radical} (${currentRadical.korean_name}) 상용한자`}
+          cards={kanjiListPrintableCards}
+          onClose={() => setShowKanjiListPrintModal(false)}
         />
       )}
     </div>
