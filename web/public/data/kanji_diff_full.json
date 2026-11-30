@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "한국 정자체(正字體) ↔ 일본 신자체(新字體) 차이 한자 목록",
-  "total_count": 313,
+  "total_count": 320,
   "source": "일본 상용한자표(常用漢字表) 신구자체 대조",
   "kanji": [
     {
@@ -2819,6 +2819,69 @@
       "krSound": "넓힐 확",
       "jpOn": "カク",
       "jpKun": "",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "314",
+      "krTraditional": "飮",
+      "jpShinjitai": "飲",
+      "krSound": "마실 음",
+      "jpOn": "イン, オン",
+      "jpKun": "の.む",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "315",
+      "krTraditional": "銳",
+      "jpShinjitai": "鋭",
+      "krSound": "날카로울 예",
+      "jpOn": "エイ",
+      "jpKun": "するど.い",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "316",
+      "krTraditional": "閱",
+      "jpShinjitai": "閲",
+      "krSound": "볼 열",
+      "jpOn": "エツ",
+      "jpKun": "けみ.する",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "317",
+      "krTraditional": "黃",
+      "jpShinjitai": "黄",
+      "krSound": "누를 황",
+      "jpOn": "コウ, オウ",
+      "jpKun": "き, こ",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "318",
+      "krTraditional": "旣",
+      "jpShinjitai": "既",
+      "krSound": "이미 기",
+      "jpOn": "キ",
+      "jpKun": "すで.に",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "319",
+      "krTraditional": "戶",
+      "jpShinjitai": "戸",
+      "krSound": "지게 호",
+      "jpOn": "コ",
+      "jpKun": "と, へ",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "320",
+      "krTraditional": "靑",
+      "jpShinjitai": "青",
+      "krSound": "푸를 청",
+      "jpOn": "セイ, ショウ",
+      "jpKun": "あお, あお.い",
       "diffCategory": "획수 간략화"
     }
   ]
