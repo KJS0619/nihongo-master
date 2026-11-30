@@ -106,9 +106,9 @@
     {"vol": 88, "sounds": ["동"], "count": 4, "videoId": "hjyR_WfYl94"},
     {"vol": 89, "sounds": ["주", "반"], "count": 4, "videoId": "bA7rJaIeDso"},
     {"vol": 90, "sounds": ["합", "답", "탑"], "count": 4, "videoId": "9CQl9k9mCis"},
-    {"vol": 91, "sounds": ["굴"], "count": 4, "videoId": "A_NVpQ-_-_M"},
-    {"vol": 92, "sounds": ["련", "진"], "count": 4, "videoId": "X_ol-ci9lf0"},
-    {"vol": 93, "sounds": ["동", "종"], "count": 4, "videoId": "9CQl9k9mCis"}
+    {"vol": 91, "sounds": ["굴"], "count": 4, "videoId": "DEGUYiT45vw"},
+    {"vol": 92, "sounds": ["련", "진"], "count": 4, "videoId": "XaY9qKsaA8A"},
+    {"vol": 93, "sounds": ["동", "종"], "count": 4, "videoId": "_ENgyGwX90E"}
   ],
   "vol2_lectures": [
     {"vol": 1, "kanji": "雨", "count": 12, "videoId": "ct0wqMoH0yE", "parts": [{"part": 1, "videoId": "ct0wqMoH0yE"}, {"part": 2, "videoId": "dNxO7estaao"}]},
