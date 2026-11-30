@@ -182,9 +182,9 @@ export default function KanjiSoundOrderPage() {
               <article key={e.kanji + e.on} className="break-inside-avoid rounded-lg border p-4">
                 <div className="flex items-start gap-4">
                   <div className="text-center">
-                    <div className="text-5xl font-bold">{e.kanji}</div>
-                    {e.jeongja && (
-                      <div className="mt-1 text-2xl font-bold text-red-600">
+                    <div className="text-5xl font-bold kanji-jp">{e.kanji}</div>
+                    {e.jeongja && e.kanji !== e.jeongja && (
+                      <div className="mt-1 text-2xl font-bold text-red-600 kanji-kr">
                         {e.jeongja}
                       </div>
                     )}
@@ -244,9 +244,9 @@ export default function KanjiSoundOrderPage() {
               className="flex flex-col items-center border border-gray-400 p-2 text-black"
               style={{ height: "188mm" }}
             >
-              <div className="text-6xl font-bold leading-none">{e.kanji}</div>
-              {e.jeongja && (
-                <div className="mt-1 text-3xl font-bold text-red-600">{e.jeongja}</div>
+              <div className="text-6xl font-bold leading-none kanji-jp">{e.kanji}</div>
+              {e.jeongja && e.kanji !== e.jeongja && (
+                <div className="mt-1 text-3xl font-bold text-red-600 kanji-kr">{e.jeongja}</div>
               )}
               <div className="mt-2 w-full text-left text-[11px] leading-5">
                 <div>음독 {e.on}</div>

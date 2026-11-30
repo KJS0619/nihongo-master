@@ -229,11 +229,11 @@ export default function KanjiPrintPage() {
                   key={e.kanji + e.sound + e.meaning}
                   className="flex flex-col items-center justify-center border border-gray-400 p-1"
                 >
-                  <div className="font-bold leading-none" style={{ fontSize: `${layout.font}pt` }}>
+                  <div className="font-bold leading-none kanji-jp" style={{ fontSize: `${layout.font}pt` }}>
                     {e.kanji}
                   </div>
-                  {e.jeongja && (
-                    <div className="font-bold text-red-600" style={{ fontSize: `${layout.font * 0.5}pt` }}>
+                  {e.jeongja && e.kanji !== e.jeongja && (
+                    <div className="font-bold text-red-600 kanji-kr" style={{ fontSize: `${layout.font * 0.5}pt` }}>
                       {e.jeongja}
                     </div>
                   )}

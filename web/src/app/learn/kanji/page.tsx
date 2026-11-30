@@ -258,12 +258,12 @@ export default function KanjiLearnPage() {
 
       {/* 도구 버튼들 */}
       <div className="max-w-lg mx-auto px-4 py-3">
-        <div className="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+        <div className="flex flex-wrap gap-2">
           {toolButtons.map((btn) => (
             <button
               key={btn.label}
               onClick={btn.onClick}
-              className={`flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-lg transition-all shadow-sm hover:shadow-md whitespace-nowrap bg-gradient-to-r ${btn.gradient} text-white`}
+              className={`flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-lg transition-all shadow-sm hover:shadow-md bg-gradient-to-r ${btn.gradient} text-white`}
             >
               <span>{btn.icon}</span>
               <span>{btn.label}</span>

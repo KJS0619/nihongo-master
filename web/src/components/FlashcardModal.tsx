@@ -447,7 +447,7 @@ export function FlashcardModal({ kanjiList, onClose, skipJlptFilter = false, tit
                         {/* 한국 정자체 */}
                         <div className="flex flex-col items-center">
                           <span className="text-xs font-medium text-red-500 dark:text-red-400 mb-1">韓</span>
-                          <span className="text-6xl sm:text-7xl font-bold text-red-600 dark:text-red-400 select-none">
+                          <span className="text-6xl sm:text-7xl font-bold text-red-600 dark:text-red-400 select-none kanji-kr">
                             {kanjiDiffMap.get(currentKanji.literal)?.krTraditional}
                           </span>
                         </div>
@@ -456,7 +456,7 @@ export function FlashcardModal({ kanjiList, onClose, skipJlptFilter = false, tit
                         {/* 일본 신자체 */}
                         <div className="flex flex-col items-center">
                           <span className="text-xs font-medium text-blue-500 dark:text-blue-400 mb-1">日</span>
-                          <span className="text-6xl sm:text-7xl font-bold text-blue-600 dark:text-blue-400 select-none">
+                          <span className="text-6xl sm:text-7xl font-bold text-blue-600 dark:text-blue-400 select-none kanji-jp">
                             {currentKanji.literal}
                           </span>
                         </div>
@@ -507,11 +507,11 @@ export function FlashcardModal({ kanjiList, onClose, skipJlptFilter = false, tit
                   {/* 한일 차이가 있는 경우 비교 정보 표시 */}
                   {kanjiDiffMap.has(currentKanji.literal) && (
                     <div className="flex items-center gap-2 mb-3 px-3 py-1.5 bg-amber-50 dark:bg-amber-900/30 rounded-lg border border-amber-200 dark:border-amber-800">
-                      <span className="text-2xl text-red-600 dark:text-red-400 font-bold">
+                      <span className="text-2xl text-red-600 dark:text-red-400 font-bold kanji-kr">
                         {kanjiDiffMap.get(currentKanji.literal)?.krTraditional}
                       </span>
                       <span className="text-gray-400">→</span>
-                      <span className="text-2xl text-blue-600 dark:text-blue-400 font-bold">
+                      <span className="text-2xl text-blue-600 dark:text-blue-400 font-bold kanji-jp">
                         {currentKanji.literal}
                       </span>
                       <span className="text-xs text-amber-700 dark:text-amber-300 ml-1">

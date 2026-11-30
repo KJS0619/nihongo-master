@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "한국 정자체(正字體) ↔ 일본 신자체(新字體) 차이 한자 목록",
-  "total_count": 312,
+  "total_count": 313,
   "source": "일본 상용한자표(常用漢字表) 신구자체 대조",
   "kanji": [
     {
@@ -2810,6 +2810,15 @@
       "krSound": "얼굴 안",
       "jpOn": "ガン",
       "jpKun": "かお",
+      "diffCategory": "획수 간략화"
+    },
+    {
+      "id": "313",
+      "krTraditional": "擴",
+      "jpShinjitai": "拡",
+      "krSound": "넓힐 확",
+      "jpOn": "カク",
+      "jpKun": "",
       "diffCategory": "획수 간략화"
     }
   ]
