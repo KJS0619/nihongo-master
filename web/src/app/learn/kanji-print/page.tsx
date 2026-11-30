@@ -8,6 +8,14 @@ interface PrintEntry {
   jeongja: string | null;
   sound: string;
   meaning: string;
+  on?: string;
+  kun?: string;
+  rule?: string | null;
+  source?: string | null;
+  examples?: string[];
+  examples_ko?: string[];
+  sentence?: { ja: string; ko: string } | null;
+  on_hangul?: string;
 }
 
 const BLOCK_SIZE = 200; // 한 블록(출력 묶음)의 글자 수
@@ -18,6 +26,39 @@ const LAYOUTS: Record<number, { cols: number; rows: number; font: number }> = {
   24: { cols: 6, rows: 4, font: 52 },
   30: { cols: 5, rows: 6, font: 46 },
 };
+
+// CSV 셀 값 이스케이프 (쉼표, 따옴표, 줄바꿈 처리)
+function escapeCsvValue(value: string): string {
+  if (value.includes(',') || value.includes('"') || value.includes('\n')) {
+    return `"${value.replace(/"/g, '""')}"`;
+  }
+  return value;
+}
+
+// 상세 설명 생성
+function buildDescription(entry: PrintEntry): string {
+  const parts: string[] = [];
+
+  if (entry.on) parts.push(`음독: ${entry.on}`);
+  if (entry.kun && entry.kun !== '—') parts.push(`훈독: ${entry.kun}`);
+  if (entry.on_hangul) parts.push(`한글음: ${entry.on_hangul}`);
+  if (entry.rule) parts.push(`규칙: ${entry.rule}`);
+  if (entry.source) parts.push(`출처: ${entry.source}`);
+
+  if (entry.examples && entry.examples.length > 0) {
+    const examplesWithKo = entry.examples.map((ex, i) => {
+      const ko = entry.examples_ko?.[i];
+      return ko ? `${ex}(${ko})` : ex;
+    });
+    parts.push(`예문: ${examplesWithKo.join(' / ')}`);
+  }
+
+  if (entry.sentence) {
+    parts.push(`문장: ${entry.sentence.ja} = ${entry.sentence.ko}`);
+  }
+
+  return parts.join(' | ');
+}
 
 export default function KanjiPrintPage() {
   const [entries, setEntries] = useState<PrintEntry[]>([]);
@@ -50,6 +91,47 @@ export default function KanjiPrintPage() {
 
   const selected = block === "all" ? blocks : blocks.filter((b) => String(b.no) === block);
   const layout = LAYOUTS[perPage];
+
+  // CSV 내보내기 함수
+  const handleExportCsv = () => {
+    const selectedEntries = selected.flatMap(b => b.items);
+    if (selectedEntries.length === 0) return;
+
+    // CSV 헤더 (사용자 요청: 음훈텍스트, 이미지파일명, 상세설명, 한자)
+    const headers = ['음훈텍스트', '이미지파일명', '상세설명', '한자'];
+
+    // CSV 데이터 행
+    const rows = selectedEntries.map(entry => {
+      const hunEum = `${entry.meaning} ${entry.sound}`; // 버금 아
+      const imageFileName = `${entry.kanji}_${entry.meaning}${entry.sound}.png`; // 亜_버금아.png
+      const description = buildDescription(entry);
+      const kanji = entry.kanji;
+
+      return [
+        escapeCsvValue(hunEum),
+        escapeCsvValue(imageFileName),
+        escapeCsvValue(description),
+        escapeCsvValue(kanji)
+      ].join(',');
+    });
+
+    // BOM 추가 (Excel에서 한글 인코딩 인식용)
+    const BOM = '\uFEFF';
+    const csvContent = BOM + headers.join(',') + '\n' + rows.join('\n');
+
+    // 다운로드
+    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = block === 'all'
+      ? `한자_발음순_전체_${entries.length}자.csv`
+      : `한자_발음순_블록${block}_${selectedEntries.length}자.csv`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  };
 
   return (
     <>
@@ -105,6 +187,14 @@ export default function KanjiPrintPage() {
             className="rounded bg-gray-900 px-3 py-1.5 text-sm font-semibold text-white hover:bg-gray-700 disabled:opacity-50"
           >
             인쇄
+          </button>
+          <button
+            type="button"
+            onClick={handleExportCsv}
+            disabled={entries.length === 0}
+            className="rounded bg-green-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-green-700 disabled:opacity-50"
+          >
+            📊 엑셀용 CSV
           </button>
         </div>
 
