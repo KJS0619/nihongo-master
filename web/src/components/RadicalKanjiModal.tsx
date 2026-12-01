@@ -322,6 +322,25 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
     return map;
   }, [kanjiList]);
 
+  // 한글 훈음 → 한자 매핑 (검색용)
+  const hunEumToKanji = useMemo(() => {
+    const map = new Map<string, Kanji[]>();
+    kanjiList.forEach((k) => {
+      if (k.korean_hun_eum && k.radical && k.radical >= 1 && k.radical <= 214) {
+        // 훈음에서 음(마지막 글자) 추출: "성곽 곽" → "곽"
+        const parts = k.korean_hun_eum.split(" ");
+        const sound = parts[parts.length - 1]; // 마지막 글자가 음
+        if (sound) {
+          if (!map.has(sound)) {
+            map.set(sound, []);
+          }
+          map.get(sound)!.push(k);
+        }
+      }
+    });
+    return map;
+  }, [kanjiList]);
+
   // 검색 필터링된 부수 목록
   const filteredRadicals = useMemo(() => {
     if (!searchQuery.trim()) return availableRadicals;
@@ -334,7 +353,19 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
       return [radicalFromKanji];
     }
 
-    // 2. 부수 이름 또는 부수 문자로 검색
+    // 2. 한글 음으로 검색 (예: "곽" → 郭의 부수 163)
+    const kanjiFromHunEum = hunEumToKanji.get(q);
+    if (kanjiFromHunEum && kanjiFromHunEum.length > 0) {
+      // 해당 음을 가진 모든 한자의 부수 반환 (중복 제거)
+      const radicalSet = new Set<number>();
+      kanjiFromHunEum.forEach(k => {
+        if (k.radical) radicalSet.add(k.radical);
+      });
+      const radicals = Array.from(radicalSet);
+      return radicals.filter(r => availableRadicals.includes(r)).sort((a, b) => a - b);
+    }
+
+    // 3. 부수 이름 또는 부수 문자로 검색
     return availableRadicals.filter((radicalNum) => {
       const info = RADICAL_MAP[radicalNum];
       if (!info) return false;
@@ -350,17 +381,24 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
 
       return false;
     });
-  }, [searchQuery, availableRadicals, kanjiToRadical]);
+  }, [searchQuery, availableRadicals, kanjiToRadical, hunEumToKanji]);
 
   // 검색 결과에서 한자가 발견되면 자동으로 해당 부수 선택
   const handleSearch = (value: string) => {
     setSearchQuery(value);
 
-    // 한자 1글자 입력 시 해당 부수로 자동 이동
     if (value.length === 1) {
+      // 한자 1글자 입력 시 해당 부수로 자동 이동
       const radicalNum = kanjiToRadical.get(value);
       if (radicalNum) {
         setSelectedRadical(radicalNum);
+        return;
+      }
+
+      // 한글 음 1글자 입력 시 첫 번째 부수로 자동 이동
+      const kanjiFromHunEum = hunEumToKanji.get(value);
+      if (kanjiFromHunEum && kanjiFromHunEum.length > 0 && kanjiFromHunEum[0].radical) {
+        setSelectedRadical(kanjiFromHunEum[0].radical);
       }
     }
   };
@@ -574,7 +612,7 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
               type="text"
               value={searchQuery}
               onChange={(e) => handleSearch(e.target.value)}
-              placeholder="부수 이름, 한자, 번호로 검색 (예: 물, 海, 85)"
+              placeholder="부수명/한자/훈음/번호 검색 (예: 물, 海, 곽, 85)"
               className="w-full px-3 py-2 pl-9 text-sm rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent"
             />
             <svg
