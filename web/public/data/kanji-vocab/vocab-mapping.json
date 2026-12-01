@@ -1,0 +1,10846 @@
+{
+  "day01": [
+    {
+      "index": 0,
+      "term": "間",
+      "wordId": "n3_w1845"
+    },
+    {
+      "index": 1,
+      "term": "青",
+      "wordId": "n5_w0309"
+    },
+    {
+      "index": 2,
+      "term": "味",
+      "wordId": "n4_w0819"
+    },
+    {
+      "index": 3,
+      "term": "穴",
+      "wordId": "n3_w1924"
+    },
+    {
+      "index": 4,
+      "term": "油",
+      "wordId": "n5_w0625"
+    },
+    {
+      "index": 5,
+      "term": "案",
+      "wordId": "n3_w1755"
+    },
+    {
+      "index": 6,
+      "term": "胃",
+      "wordId": "n3_w4005"
+    },
+    {
+      "index": 7,
+      "term": "家",
+      "wordId": "n5_w0051"
+    },
+    {
+      "index": 8,
+      "term": "息",
+      "wordId": "n4_w1298"
+    },
+    {
+      "index": 9,
+      "term": "池",
+      "wordId": "n5_w0740"
+    },
+    {
+      "index": 10,
+      "term": "糸",
+      "wordId": "n5_w0763"
+    },
+    {
+      "index": 11,
+      "term": "芋",
+      "wordId": "n3_w5410"
+    },
+    {
+      "index": 12,
+      "term": "歌",
+      "wordId": "n5_w0366"
+    },
+    {
+      "index": 13,
+      "term": "内",
+      "wordId": "n3_w2272"
+    },
+    {
+      "index": 14,
+      "term": "器",
+      "wordId": "n3_w5411"
+    },
+    {
+      "index": 15,
+      "term": "腕",
+      "wordId": "n5_w0653"
+    },
+    {
+      "index": 16,
+      "term": "絵",
+      "wordId": "n5_w0268"
+    },
+    {
+      "index": 17,
+      "term": "枝",
+      "wordId": "n4_w1332"
+    },
+    {
+      "index": 18,
+      "term": "奥",
+      "wordId": "n3_w1789"
+    },
+    {
+      "index": 19,
+      "term": "音",
+      "wordId": "n3_w1796"
+    },
+    {
+      "index": 20,
+      "term": "帯",
+      "wordId": "n3_w2179"
+    },
+    {
+      "index": 21,
+      "term": "表",
+      "wordId": "n3_w2324"
+    },
+    {
+      "index": 22,
+      "term": "親",
+      "wordId": "n3_w5412"
+    },
+    {
+      "index": 23,
+      "term": "貝",
+      "wordId": "n3_w5413"
+    },
+    {
+      "index": 24,
+      "term": "顔",
+      "wordId": "n5_w0431"
+    },
+    {
+      "index": 25,
+      "term": "傘",
+      "wordId": "n5_w0561"
+    },
+    {
+      "index": 26,
+      "term": "数",
+      "wordId": "n4_w0820"
+    },
+    {
+      "index": 27,
+      "term": "肩",
+      "wordId": "n3_w1928"
+    },
+    {
+      "index": 28,
+      "term": "方",
+      "wordId": "n5_w0433"
+    },
+    {
+      "index": 29,
+      "term": "形",
+      "wordId": "n4_w0875"
+    },
+    {
+      "index": 30,
+      "term": "角",
+      "wordId": "n3_w1830"
+    },
+    {
+      "index": 31,
+      "term": "壁",
+      "wordId": "n5_w0189"
+    },
+    {
+      "index": 32,
+      "term": "紙",
+      "wordId": "n5_w0336"
+    },
+    {
+      "index": 33,
+      "term": "髪",
+      "wordId": "n5_w0655"
+    },
+    {
+      "index": 34,
+      "term": "空",
+      "wordId": "n3_w1906"
+    },
+    {
+      "index": 35,
+      "term": "体",
+      "wordId": "n5_w0432"
+    },
+    {
+      "index": 36,
+      "term": "皮",
+      "wordId": "n3_w2313"
+    },
+    {
+      "index": 37,
+      "term": "缶",
+      "wordId": "n3_w1844"
+    },
+    {
+      "index": 38,
+      "term": "柄",
+      "wordId": "n3_w2358"
+    },
+    {
+      "index": 39,
+      "term": "黄",
+      "wordId": "n3_w5414"
+    },
+    {
+      "index": 40,
+      "term": "傷",
+      "wordId": "n3_w2062"
+    },
+    {
+      "index": 41,
+      "term": "君",
+      "wordId": "n3_w5415"
+    },
+    {
+      "index": 42,
+      "term": "曲",
+      "wordId": "n3_w5416"
+    },
+    {
+      "index": 43,
+      "term": "逆",
+      "wordId": "n3_w1556"
+    },
+    {
+      "index": 44,
+      "term": "草",
+      "wordId": "n4_w1330"
+    },
+    {
+      "index": 45,
+      "term": "薬",
+      "wordId": "n4_w1287"
+    },
+    {
+      "index": 46,
+      "term": "靴",
+      "wordId": "n5_w0335"
+    },
+    {
+      "index": 47,
+      "term": "首",
+      "wordId": "n5_w0212"
+    },
+    {
+      "index": 48,
+      "term": "雲",
+      "wordId": "n4_w1321"
+    },
+    {
+      "index": 49,
+      "term": "煙",
+      "wordId": "n3_w1787"
+    },
+    {
+      "index": 50,
+      "term": "県",
+      "wordId": "n3_w3687"
+    },
+    {
+      "index": 51,
+      "term": "腰",
+      "wordId": "n3_w1969"
+    },
+    {
+      "index": 52,
+      "term": "粉",
+      "wordId": "n3_w2352"
+    },
+    {
+      "index": 53,
+      "term": "差",
+      "wordId": "n3_w4114"
+    },
+    {
+      "index": 54,
+      "term": "坂",
+      "wordId": "n3_w5417"
+    },
+    {
+      "index": 55,
+      "term": "桜",
+      "wordId": "n3_w1995"
+    },
+    {
+      "index": 56,
+      "term": "皿",
+      "wordId": "n5_w0163"
+    },
+    {
+      "index": 57,
+      "term": "猿",
+      "wordId": "n4_w1344"
+    },
+    {
+      "index": 58,
+      "term": "塩",
+      "wordId": "n5_w0152"
+    },
+    {
+      "index": 59,
+      "term": "島",
+      "wordId": "n4_w1324"
+    },
+    {
+      "index": 60,
+      "term": "城",
+      "wordId": "n4_w1301"
+    },
+    {
+      "index": 61,
+      "term": "実",
+      "wordId": "n4_w1335"
+    },
+    {
+      "index": 62,
+      "term": "酢",
+      "wordId": "n3_w5418"
+    },
+    {
+      "index": 63,
+      "term": "隅",
+      "wordId": "n3_w5419"
+    },
+    {
+      "index": 64,
+      "term": "図",
+      "wordId": "n3_w2111"
+    },
+    {
+      "index": 65,
+      "term": "席",
+      "wordId": "n3_w5420"
+    },
+    {
+      "index": 66,
+      "term": "咳",
+      "wordId": "n4_w1090"
+    },
+    {
+      "index": 67,
+      "term": "線",
+      "wordId": "n3_w5421"
+    },
+    {
+      "index": 68,
+      "term": "底",
+      "wordId": "n3_w2230"
+    },
+    {
+      "index": 69,
+      "term": "側",
+      "wordId": "n5_w0272"
+    },
+    {
+      "index": 70,
+      "term": "像",
+      "wordId": "n3_w5422"
+    },
+    {
+      "index": 71,
+      "term": "他",
+      "wordId": "n3_w2171"
+    },
+    {
+      "index": 72,
+      "term": "畳",
+      "wordId": "n5_w0761"
+    },
+    {
+      "index": 73,
+      "term": "棚",
+      "wordId": "n3_w5423"
+    },
+    {
+      "index": 74,
+      "term": "旅",
+      "wordId": "n3_w2448"
+    },
+    {
+      "index": 75,
+      "term": "卵",
+      "wordId": "n5_w0570"
+    },
+    {
+      "index": 76,
+      "term": "台",
+      "wordId": "n5_w0281"
+    },
+    {
+      "index": 77,
+      "term": "茶",
+      "wordId": "n3_w2209"
+    },
+    {
+      "index": 78,
+      "term": "机",
+      "wordId": "n5_w0301"
+    },
+    {
+      "index": 79,
+      "term": "妻",
+      "wordId": "n5_w0731"
+    },
+    {
+      "index": 80,
+      "term": "寺",
+      "wordId": "n4_w1299"
+    },
+    {
+      "index": 81,
+      "term": "点",
+      "wordId": "n4_w1439"
+    },
+    {
+      "index": 82,
+      "term": "鳥",
+      "wordId": "n5_w0531"
+    },
+    {
+      "index": 83,
+      "term": "毒",
+      "wordId": "n3_w2265"
+    },
+    {
+      "index": 84,
+      "term": "謎",
+      "wordId": "n3_w2273"
+    },
+    {
+      "index": 85,
+      "term": "鍋",
+      "wordId": "n3_w2274"
+    },
+    {
+      "index": 86,
+      "term": "波",
+      "wordId": "n3_w3970"
+    },
+    {
+      "index": 87,
+      "term": "涙",
+      "wordId": "n4_w1099"
+    },
+    {
+      "index": 88,
+      "term": "庭",
+      "wordId": "n5_w0162"
+    },
+    {
+      "index": 89,
+      "term": "熱",
+      "wordId": "n4_w1005"
+    },
+    {
+      "index": 90,
+      "term": "葉",
+      "wordId": "n4_w1331"
+    },
+    {
+      "index": 91,
+      "term": "歯",
+      "wordId": "n5_w0262"
+    },
+    {
+      "index": 92,
+      "term": "箱",
+      "wordId": "n5_w0665"
+    },
+    {
+      "index": 93,
+      "term": "橋",
+      "wordId": "n5_w0518"
+    },
+    {
+      "index": 94,
+      "term": "箸",
+      "wordId": "n5_w0176"
+    },
+    {
+      "index": 95,
+      "term": "畑",
+      "wordId": "n4_w1304"
+    },
+    {
+      "index": 96,
+      "term": "鼻",
+      "wordId": "n5_w0237"
+    },
+    {
+      "index": 97,
+      "term": "針",
+      "wordId": "n5_w0764"
+    },
+    {
+      "index": 98,
+      "term": "倍",
+      "wordId": "n3_w2955"
+    },
+    {
+      "index": 99,
+      "term": "晩",
+      "wordId": "n5_w0167"
+    }
+  ],
+  "day02": [
+    {
+      "index": 0,
+      "term": "光",
+      "wordId": "n3_w5424"
+    },
+    {
+      "index": 1,
+      "term": "羊",
+      "wordId": "n5_w0743"
+    },
+    {
+      "index": 2,
+      "term": "暇",
+      "wordId": "n5_w0510"
+    },
+    {
+      "index": 3,
+      "term": "服",
+      "wordId": "n5_w0404"
+    },
+    {
+      "index": 4,
+      "term": "袋",
+      "wordId": "n5_w0666"
+    },
+    {
+      "index": 5,
+      "term": "船",
+      "wordId": "n5_w0511"
+    },
+    {
+      "index": 6,
+      "term": "星",
+      "wordId": "n5_w0611"
+    },
+    {
+      "index": 7,
+      "term": "骨",
+      "wordId": "n3_w2605"
+    },
+    {
+      "index": 8,
+      "term": "棒",
+      "wordId": "n3_w2379"
+    },
+    {
+      "index": 9,
+      "term": "僕",
+      "wordId": "n3_w5425"
+    },
+    {
+      "index": 10,
+      "term": "孫",
+      "wordId": "n3_w2168"
+    },
+    {
+      "index": 11,
+      "term": "町",
+      "wordId": "n5_w0683"
+    },
+    {
+      "index": 12,
+      "term": "街",
+      "wordId": "n3_w3689"
+    },
+    {
+      "index": 13,
+      "term": "窓",
+      "wordId": "n5_w0337"
+    },
+    {
+      "index": 14,
+      "term": "豆",
+      "wordId": "n5_w0629"
+    },
+    {
+      "index": 15,
+      "term": "湖",
+      "wordId": "n4_w1325"
+    },
+    {
+      "index": 16,
+      "term": "緑",
+      "wordId": "n5_w0219"
+    },
+    {
+      "index": 17,
+      "term": "港",
+      "wordId": "n4_w1354"
+    },
+    {
+      "index": 18,
+      "term": "昔",
+      "wordId": "n3_w5426"
+    },
+    {
+      "index": 19,
+      "term": "娘",
+      "wordId": "n3_w5427"
+    },
+    {
+      "index": 20,
+      "term": "胸",
+      "wordId": "n5_w0654"
+    },
+    {
+      "index": 21,
+      "term": "村",
+      "wordId": "n5_w0684"
+    },
+    {
+      "index": 22,
+      "term": "面",
+      "wordId": "n3_w2407"
+    },
+    {
+      "index": 23,
+      "term": "物",
+      "wordId": "n5_w0456"
+    },
+    {
+      "index": 24,
+      "term": "森",
+      "wordId": "n4_w1326"
+    },
+    {
+      "index": 25,
+      "term": "約",
+      "wordId": "n3_w2419"
+    },
+    {
+      "index": 26,
+      "term": "湯",
+      "wordId": "n3_w5428"
+    },
+    {
+      "index": 27,
+      "term": "床",
+      "wordId": "n5_w0174"
+    },
+    {
+      "index": 28,
+      "term": "雪",
+      "wordId": "n5_w0562"
+    },
+    {
+      "index": 29,
+      "term": "指",
+      "wordId": "n5_w0652"
+    },
+    {
+      "index": 30,
+      "term": "夢",
+      "wordId": "n3_w5429"
+    },
+    {
+      "index": 31,
+      "term": "用",
+      "wordId": "n3_w5430"
+    },
+    {
+      "index": 32,
+      "term": "横",
+      "wordId": "n5_w0218"
+    },
+    {
+      "index": 33,
+      "term": "量",
+      "wordId": "n4_w0851"
+    },
+    {
+      "index": 34,
+      "term": "列",
+      "wordId": "n3_w2451"
+    },
+    {
+      "index": 35,
+      "term": "合図（する）",
+      "wordId": "n3_w5431"
+    },
+    {
+      "index": 36,
+      "term": "相手",
+      "wordId": "n3_w2162"
+    },
+    {
+      "index": 37,
+      "term": "青空",
+      "wordId": "n3_w5432"
+    },
+    {
+      "index": 38,
+      "term": "安心（する）",
+      "wordId": "n3_w5433"
+    },
+    {
+      "index": 39,
+      "term": "案内（する）",
+      "wordId": "n3_w5434"
+    },
+    {
+      "index": 40,
+      "term": "以下",
+      "wordId": "n4_w1463"
+    },
+    {
+      "index": 41,
+      "term": "以外",
+      "wordId": "n4_w1465"
+    },
+    {
+      "index": 42,
+      "term": "意見（する）",
+      "wordId": "n3_w5435"
+    },
+    {
+      "index": 43,
+      "term": "以降",
+      "wordId": "n3_w5436"
+    },
+    {
+      "index": 44,
+      "term": "維持（する）",
+      "wordId": "n3_w5437"
+    },
+    {
+      "index": 45,
+      "term": "意識（する）",
+      "wordId": "n3_w5438"
+    },
+    {
+      "index": 46,
+      "term": "医者",
+      "wordId": "n4_w1290"
+    },
+    {
+      "index": 47,
+      "term": "以上",
+      "wordId": "n4_w1462"
+    },
+    {
+      "index": 48,
+      "term": "以前",
+      "wordId": "n4_w0847"
+    },
+    {
+      "index": 49,
+      "term": "位置（する）",
+      "wordId": "n3_w5439"
+    },
+    {
+      "index": 50,
+      "term": "一流",
+      "wordId": "n3_w5440"
+    },
+    {
+      "index": 51,
+      "term": "一緒",
+      "wordId": "n3_w5441"
+    },
+    {
+      "index": 52,
+      "term": "一般",
+      "wordId": "n3_w1560"
+    },
+    {
+      "index": 53,
+      "term": "移動（する）",
+      "wordId": "n3_w5442"
+    },
+    {
+      "index": 54,
+      "term": "以内",
+      "wordId": "n4_w1464"
+    },
+    {
+      "index": 55,
+      "term": "田舎",
+      "wordId": "n5_w0609"
+    },
+    {
+      "index": 56,
+      "term": "居間",
+      "wordId": "n3_w4726"
+    },
+    {
+      "index": 57,
+      "term": "意味（する）",
+      "wordId": "n3_w5443"
+    },
+    {
+      "index": 58,
+      "term": "印刷（する）",
+      "wordId": "n3_w5444"
+    },
+    {
+      "index": 59,
+      "term": "印象",
+      "wordId": "n4_w0953"
+    },
+    {
+      "index": 60,
+      "term": "飲食（する）",
+      "wordId": "n3_w5445"
+    },
+    {
+      "index": 61,
+      "term": "飲料",
+      "wordId": "n3_w3552"
+    },
+    {
+      "index": 62,
+      "term": "受付（する）",
+      "wordId": "n3_w5446"
+    },
+    {
+      "index": 63,
+      "term": "右折（する）",
+      "wordId": "n3_w5447"
+    },
+    {
+      "index": 64,
+      "term": "運転（する）",
+      "wordId": "n3_w5448"
+    },
+    {
+      "index": 65,
+      "term": "運動（する）",
+      "wordId": "n3_w5449"
+    },
+    {
+      "index": 66,
+      "term": "映画",
+      "wordId": "n5_w0184"
+    },
+    {
+      "index": 67,
+      "term": "影響（する）",
+      "wordId": "n3_w5450"
+    },
+    {
+      "index": 68,
+      "term": "営業（する）",
+      "wordId": "n3_w5451"
+    },
+    {
+      "index": 69,
+      "term": "栄養",
+      "wordId": "n3_w1541"
+    },
+    {
+      "index": 70,
+      "term": "笑顔",
+      "wordId": "n3_w2076"
+    },
+    {
+      "index": 71,
+      "term": "駅前",
+      "wordId": "n3_w5452"
+    },
+    {
+      "index": 72,
+      "term": "延期（する）",
+      "wordId": "n3_w5453"
+    },
+    {
+      "index": 73,
+      "term": "演奏（する）",
+      "wordId": "n3_w5454"
+    },
+    {
+      "index": 74,
+      "term": "遠慮（する）",
+      "wordId": "n3_w5455"
+    },
+    {
+      "index": 75,
+      "term": "応援（する）",
+      "wordId": "n3_w5456"
+    },
+    {
+      "index": 76,
+      "term": "横断（する）",
+      "wordId": "n3_w5457"
+    },
+    {
+      "index": 77,
+      "term": "往復（する）",
+      "wordId": "n3_w5458"
+    },
+    {
+      "index": 78,
+      "term": "応募（する）",
+      "wordId": "n3_w5459"
+    },
+    {
+      "index": 79,
+      "term": "応用（する）",
+      "wordId": "n3_w5460"
+    },
+    {
+      "index": 80,
+      "term": "大勢",
+      "wordId": "n3_w5461"
+    },
+    {
+      "index": 81,
+      "term": "大家",
+      "wordId": "n3_w2185"
+    },
+    {
+      "index": 82,
+      "term": "親子",
+      "wordId": "n3_w5462"
+    },
+    {
+      "index": 83,
+      "term": "音楽",
+      "wordId": "n5_w0235"
+    },
+    {
+      "index": 84,
+      "term": "温泉",
+      "wordId": "n5_w0739"
+    },
+    {
+      "index": 85,
+      "term": "温度",
+      "wordId": "n3_w2479"
+    },
+    {
+      "index": 86,
+      "term": "開園（する）",
+      "wordId": "n3_w5463"
+    },
+    {
+      "index": 87,
+      "term": "絵画",
+      "wordId": "n4_w1276"
+    },
+    {
+      "index": 88,
+      "term": "海外",
+      "wordId": "n3_w1562"
+    },
+    {
+      "index": 89,
+      "term": "海岸",
+      "wordId": "n5_w0608"
+    },
+    {
+      "index": 90,
+      "term": "会議（する）",
+      "wordId": "n3_w5464"
+    },
+    {
+      "index": 91,
+      "term": "会計",
+      "wordId": "n3_w5170"
+    },
+    {
+      "index": 92,
+      "term": "解決（する）",
+      "wordId": "n3_w5465"
+    },
+    {
+      "index": 93,
+      "term": "改札",
+      "wordId": "n3_w5466"
+    },
+    {
+      "index": 94,
+      "term": "開始（する）",
+      "wordId": "n3_w5467"
+    },
+    {
+      "index": 95,
+      "term": "回収（する）",
+      "wordId": "n3_w5468"
+    },
+    {
+      "index": 96,
+      "term": "会場（する）",
+      "wordId": "n3_w6386"
+    },
+    {
+      "index": 97,
+      "term": "回数",
+      "wordId": "n3_w5470"
+    },
+    {
+      "index": 98,
+      "term": "快晴",
+      "wordId": "n3_w5471"
+    },
+    {
+      "index": 99,
+      "term": "解説（する）",
+      "wordId": "n3_w5472"
+    }
+  ],
+  "day03": [
+    {
+      "index": 0,
+      "term": "階段",
+      "wordId": "n5_w0214"
+    },
+    {
+      "index": 1,
+      "term": "開店（する）",
+      "wordId": "n3_w5473"
+    },
+    {
+      "index": 2,
+      "term": "会話（する）",
+      "wordId": "n3_w5474"
+    },
+    {
+      "index": 3,
+      "term": "価格",
+      "wordId": "n4_w0876"
+    },
+    {
+      "index": 4,
+      "term": "科学",
+      "wordId": "n4_w1125"
+    },
+    {
+      "index": 5,
+      "term": "家具",
+      "wordId": "n3_w1810"
+    },
+    {
+      "index": 6,
+      "term": "確認（する）",
+      "wordId": "n3_w5475"
+    },
+    {
+      "index": 7,
+      "term": "過去",
+      "wordId": "n4_w1120"
+    },
+    {
+      "index": 8,
+      "term": "加工（する）",
+      "wordId": "n3_w5476"
+    },
+    {
+      "index": 9,
+      "term": "火災",
+      "wordId": "n3_w2482"
+    },
+    {
+      "index": 10,
+      "term": "歌手",
+      "wordId": "n4_w1316"
+    },
+    {
+      "index": 11,
+      "term": "風邪",
+      "wordId": "n4_w0967"
+    },
+    {
+      "index": 12,
+      "term": "下線",
+      "wordId": "n3_w5477"
+    },
+    {
+      "index": 13,
+      "term": "花壇",
+      "wordId": "n3_w5478"
+    },
+    {
+      "index": 14,
+      "term": "価値",
+      "wordId": "n3_w4069"
+    },
+    {
+      "index": 15,
+      "term": "課長",
+      "wordId": "n3_w5479"
+    },
+    {
+      "index": 16,
+      "term": "活動（する）",
+      "wordId": "n3_w5480"
+    },
+    {
+      "index": 17,
+      "term": "仮定（する）",
+      "wordId": "n3_w5481"
+    },
+    {
+      "index": 18,
+      "term": "間隔",
+      "wordId": "n3_w5482"
+    },
+    {
+      "index": 19,
+      "term": "感覚",
+      "wordId": "n3_w1544"
+    },
+    {
+      "index": 20,
+      "term": "観客",
+      "wordId": "n3_w3779"
+    },
+    {
+      "index": 21,
+      "term": "環境",
+      "wordId": "n3_w5332"
+    },
+    {
+      "index": 22,
+      "term": "関係（する）",
+      "wordId": "n3_w5483"
+    },
+    {
+      "index": 23,
+      "term": "歓迎（する）",
+      "wordId": "n3_w5484"
+    },
+    {
+      "index": 24,
+      "term": "感激（する）",
+      "wordId": "n3_w5485"
+    },
+    {
+      "index": 25,
+      "term": "観光（する）",
+      "wordId": "n3_w5486"
+    },
+    {
+      "index": 26,
+      "term": "観察（する）",
+      "wordId": "n3_w5487"
+    },
+    {
+      "index": 27,
+      "term": "漢字",
+      "wordId": "n5_w0768"
+    },
+    {
+      "index": 28,
+      "term": "感謝（する）",
+      "wordId": "n3_w5488"
+    },
+    {
+      "index": 29,
+      "term": "患者",
+      "wordId": "n4_w1292"
+    },
+    {
+      "index": 30,
+      "term": "感心（する）",
+      "wordId": "n3_w5489"
+    },
+    {
+      "index": 31,
+      "term": "関心",
+      "wordId": "n3_w5192"
+    },
+    {
+      "index": 32,
+      "term": "完成（する）",
+      "wordId": "n3_w5490"
+    },
+    {
+      "index": 33,
+      "term": "感想",
+      "wordId": "n3_w5491"
+    },
+    {
+      "index": 34,
+      "term": "乾燥（する）",
+      "wordId": "n3_w5492"
+    },
+    {
+      "index": 35,
+      "term": "感動（する）",
+      "wordId": "n3_w5493"
+    },
+    {
+      "index": 36,
+      "term": "看板",
+      "wordId": "n3_w5494"
+    },
+    {
+      "index": 37,
+      "term": "外出（する）",
+      "wordId": "n3_w5495"
+    },
+    {
+      "index": 38,
+      "term": "外食（する）",
+      "wordId": "n3_w5496"
+    },
+    {
+      "index": 39,
+      "term": "楽器",
+      "wordId": "n3_w1533"
+    },
+    {
+      "index": 40,
+      "term": "我慢（する）",
+      "wordId": "n3_w5497"
+    },
+    {
+      "index": 41,
+      "term": "気温",
+      "wordId": "n4_w0942"
+    },
+    {
+      "index": 42,
+      "term": "機械",
+      "wordId": "n3_w2908"
+    },
+    {
+      "index": 43,
+      "term": "機会",
+      "wordId": "n4_w0867"
+    },
+    {
+      "index": 44,
+      "term": "着方",
+      "wordId": "n3_w5498"
+    },
+    {
+      "index": 45,
+      "term": "期間",
+      "wordId": "n3_w2487"
+    },
+    {
+      "index": 46,
+      "term": "機関",
+      "wordId": "n3_w4183"
+    },
+    {
+      "index": 47,
+      "term": "企業",
+      "wordId": "n3_w2983"
+    },
+    {
+      "index": 48,
+      "term": "期限",
+      "wordId": "n3_w3333"
+    },
+    {
+      "index": 49,
+      "term": "帰国（する）",
+      "wordId": "n3_w5499"
+    },
+    {
+      "index": 50,
+      "term": "記事",
+      "wordId": "n3_w2938"
+    },
+    {
+      "index": 51,
+      "term": "季節",
+      "wordId": "n4_w0868"
+    },
+    {
+      "index": 52,
+      "term": "基礎",
+      "wordId": "n3_w3272"
+    },
+    {
+      "index": 53,
+      "term": "規則",
+      "wordId": "n3_w5323"
+    },
+    {
+      "index": 54,
+      "term": "期待（する）",
+      "wordId": "n3_w5500"
+    },
+    {
+      "index": 55,
+      "term": "帰宅（する）",
+      "wordId": "n3_w5501"
+    },
+    {
+      "index": 56,
+      "term": "機長",
+      "wordId": "n3_w5502"
+    },
+    {
+      "index": 57,
+      "term": "切手",
+      "wordId": "n5_w0616"
+    },
+    {
+      "index": 58,
+      "term": "記念（する）",
+      "wordId": "n3_w5503"
+    },
+    {
+      "index": 59,
+      "term": "昨日",
+      "wordId": "n5_w0039"
+    },
+    {
+      "index": 60,
+      "term": "気分",
+      "wordId": "n3_w5504"
+    },
+    {
+      "index": 61,
+      "term": "基本",
+      "wordId": "n4_w1247"
+    },
+    {
+      "index": 62,
+      "term": "希望（する）",
+      "wordId": "n3_w5505"
+    },
+    {
+      "index": 63,
+      "term": "着物",
+      "wordId": "n4_w1367"
+    },
+    {
+      "index": 64,
+      "term": "休講（する）",
+      "wordId": "n3_w5506"
+    },
+    {
+      "index": 65,
+      "term": "休日",
+      "wordId": "n3_w4482"
+    },
+    {
+      "index": 66,
+      "term": "給料",
+      "wordId": "n4_w1026"
+    },
+    {
+      "index": 67,
+      "term": "教育（する）",
+      "wordId": "n3_w5507"
+    },
+    {
+      "index": 68,
+      "term": "教室",
+      "wordId": "n4_w1399"
+    },
+    {
+      "index": 69,
+      "term": "競争（する）",
+      "wordId": "n3_w5508"
+    },
+    {
+      "index": 70,
+      "term": "兄弟",
+      "wordId": "n5_w0720"
+    },
+    {
+      "index": 71,
+      "term": "共通（する）",
+      "wordId": "n3_w5509"
+    },
+    {
+      "index": 72,
+      "term": "共同（する）",
+      "wordId": "n3_w5510"
+    },
+    {
+      "index": 73,
+      "term": "興味",
+      "wordId": "n3_w5191"
+    },
+    {
+      "index": 74,
+      "term": "協力（する）",
+      "wordId": "n3_w5511"
+    },
+    {
+      "index": 75,
+      "term": "去年",
+      "wordId": "n5_w0317"
+    },
+    {
+      "index": 76,
+      "term": "距離",
+      "wordId": "n4_w1242"
+    },
+    {
+      "index": 77,
+      "term": "記録（する）",
+      "wordId": "n3_w5512"
+    },
+    {
+      "index": 78,
+      "term": "禁煙（する）",
+      "wordId": "n3_w5513"
+    },
+    {
+      "index": 79,
+      "term": "禁止（する）",
+      "wordId": "n3_w5514"
+    },
+    {
+      "index": 80,
+      "term": "近所",
+      "wordId": "n3_w5515"
+    },
+    {
+      "index": 81,
+      "term": "緊張（する）",
+      "wordId": "n3_w5516"
+    },
+    {
+      "index": 82,
+      "term": "技術",
+      "wordId": "n4_w0870"
+    },
+    {
+      "index": 83,
+      "term": "牛乳",
+      "wordId": "n5_w0577"
+    },
+    {
+      "index": 84,
+      "term": "銀行",
+      "wordId": "n5_w0529"
+    },
+    {
+      "index": 85,
+      "term": "空気",
+      "wordId": "n4_w0896"
+    },
+    {
+      "index": 86,
+      "term": "空港",
+      "wordId": "n5_w0538"
+    },
+    {
+      "index": 87,
+      "term": "草木",
+      "wordId": "n3_w5517"
+    },
+    {
+      "index": 88,
+      "term": "草花",
+      "wordId": "n3_w5518"
+    },
+    {
+      "index": 89,
+      "term": "果物",
+      "wordId": "n5_w0551"
+    },
+    {
+      "index": 90,
+      "term": "工夫（する）",
+      "wordId": "n3_w5519"
+    },
+    {
+      "index": 91,
+      "term": "区別（する）",
+      "wordId": "n3_w5520"
+    },
+    {
+      "index": 92,
+      "term": "苦労（する）",
+      "wordId": "n3_w5521"
+    },
+    {
+      "index": 93,
+      "term": "訓練（する）",
+      "wordId": "n3_w5522"
+    },
+    {
+      "index": 94,
+      "term": "具合",
+      "wordId": "n5_w0253"
+    },
+    {
+      "index": 95,
+      "term": "経営（する）",
+      "wordId": "n3_w5523"
+    },
+    {
+      "index": 96,
+      "term": "計画（する）",
+      "wordId": "n3_w5524"
+    },
+    {
+      "index": 97,
+      "term": "敬語",
+      "wordId": "n3_w5525"
+    },
+    {
+      "index": 98,
+      "term": "警察",
+      "wordId": "n4_w1307"
+    },
+    {
+      "index": 99,
+      "term": "計算（する）",
+      "wordId": "n3_w5526"
+    }
+  ],
+  "day04": [
+    {
+      "index": 0,
+      "term": "経済",
+      "wordId": "n4_w0943"
+    },
+    {
+      "index": 1,
+      "term": "携帯（する）",
+      "wordId": "n3_w5527"
+    },
+    {
+      "index": 2,
+      "term": "経由（する）",
+      "wordId": "n3_w5528"
+    },
+    {
+      "index": 3,
+      "term": "今朝",
+      "wordId": "n3_w5529"
+    },
+    {
+      "index": 4,
+      "term": "景色",
+      "wordId": "n4_w0961"
+    },
+    {
+      "index": 5,
+      "term": "血圧",
+      "wordId": "n3_w4002"
+    },
+    {
+      "index": 6,
+      "term": "血液",
+      "wordId": "n3_w4001"
+    },
+    {
+      "index": 7,
+      "term": "結果",
+      "wordId": "n4_w0817"
+    },
+    {
+      "index": 8,
+      "term": "結婚（する）",
+      "wordId": "n3_w5530"
+    },
+    {
+      "index": 9,
+      "term": "欠席（する）",
+      "wordId": "n3_w5531"
+    },
+    {
+      "index": 10,
+      "term": "欠点",
+      "wordId": "n3_w4323"
+    },
+    {
+      "index": 11,
+      "term": "喧嘩（する）",
+      "wordId": "n3_w5532"
+    },
+    {
+      "index": 12,
+      "term": "見学（する）",
+      "wordId": "n3_w5533"
+    },
+    {
+      "index": 13,
+      "term": "研究（する）",
+      "wordId": "n3_w5534"
+    },
+    {
+      "index": 14,
+      "term": "検査（する）",
+      "wordId": "n3_w5535"
+    },
+    {
+      "index": 15,
+      "term": "建設（する）",
+      "wordId": "n3_w5536"
+    },
+    {
+      "index": 16,
+      "term": "建築（する）",
+      "wordId": "n3_w5537"
+    },
+    {
+      "index": 17,
+      "term": "見物（する）",
+      "wordId": "n3_w5538"
+    },
+    {
+      "index": 18,
+      "term": "芸術",
+      "wordId": "n3_w2936"
+    },
+    {
+      "index": 19,
+      "term": "下車（する）",
+      "wordId": "n3_w5539"
+    },
+    {
+      "index": 20,
+      "term": "原因",
+      "wordId": "n4_w0921"
+    },
+    {
+      "index": 21,
+      "term": "玄関",
+      "wordId": "n5_w0175"
+    },
+    {
+      "index": 22,
+      "term": "現金",
+      "wordId": "n4_w1208"
+    },
+    {
+      "index": 23,
+      "term": "言語",
+      "wordId": "n3_w2598"
+    },
+    {
+      "index": 24,
+      "term": "原稿",
+      "wordId": "n4_w1260"
+    },
+    {
+      "index": 25,
+      "term": "現在",
+      "wordId": "n4_w1078"
+    },
+    {
+      "index": 26,
+      "term": "減少（する）",
+      "wordId": "n3_w5540"
+    },
+    {
+      "index": 27,
+      "term": "原料",
+      "wordId": "n3_w2910"
+    },
+    {
+      "index": 28,
+      "term": "公園",
+      "wordId": "n5_w0513"
+    },
+    {
+      "index": 29,
+      "term": "講演（する）",
+      "wordId": "n3_w5541"
+    },
+    {
+      "index": 30,
+      "term": "高温",
+      "wordId": "n3_w5542"
+    },
+    {
+      "index": 31,
+      "term": "効果",
+      "wordId": "n4_w0900"
+    },
+    {
+      "index": 32,
+      "term": "交換（する）",
+      "wordId": "n3_w5543"
+    },
+    {
+      "index": 33,
+      "term": "公共",
+      "wordId": "n3_w5544"
+    },
+    {
+      "index": 34,
+      "term": "工業",
+      "wordId": "n3_w4281"
+    },
+    {
+      "index": 35,
+      "term": "広告（する）",
+      "wordId": "n3_w5545"
+    },
+    {
+      "index": 36,
+      "term": "工事（する）",
+      "wordId": "n3_w5546"
+    },
+    {
+      "index": 37,
+      "term": "工場",
+      "wordId": "n3_w2601"
+    },
+    {
+      "index": 38,
+      "term": "紅茶",
+      "wordId": "n3_w5547"
+    },
+    {
+      "index": 39,
+      "term": "校庭",
+      "wordId": "n3_w5548"
+    },
+    {
+      "index": 40,
+      "term": "行動（する）",
+      "wordId": "n3_w5549"
+    },
+    {
+      "index": 41,
+      "term": "後輩",
+      "wordId": "n4_w1401"
+    },
+    {
+      "index": 42,
+      "term": "交番",
+      "wordId": "n5_w0606"
+    },
+    {
+      "index": 43,
+      "term": "好物",
+      "wordId": "n3_w5550"
+    },
+    {
+      "index": 44,
+      "term": "後方",
+      "wordId": "n3_w5551"
+    },
+    {
+      "index": 45,
+      "term": "交流（する）",
+      "wordId": "n3_w5552"
+    },
+    {
+      "index": 46,
+      "term": "国際",
+      "wordId": "n4_w0898"
+    },
+    {
+      "index": 47,
+      "term": "小声",
+      "wordId": "n3_w5553"
+    },
+    {
+      "index": 48,
+      "term": "故障（する）",
+      "wordId": "n3_w5554"
+    },
+    {
+      "index": 49,
+      "term": "個人",
+      "wordId": "n3_w2603"
+    },
+    {
+      "index": 50,
+      "term": "小銭",
+      "wordId": "n5_w0619"
+    },
+    {
+      "index": 51,
+      "term": "小鳥",
+      "wordId": "n3_w5555"
+    },
+    {
+      "index": 52,
+      "term": "混雑（する）",
+      "wordId": "n3_w5556"
+    },
+    {
+      "index": 53,
+      "term": "今度",
+      "wordId": "n5_w0376"
+    },
+    {
+      "index": 54,
+      "term": "合格（する）",
+      "wordId": "n3_w5557"
+    },
+    {
+      "index": 55,
+      "term": "合計（する）",
+      "wordId": "n3_w5558"
+    },
+    {
+      "index": 56,
+      "term": "最近",
+      "wordId": "n4_w0804"
+    },
+    {
+      "index": 57,
+      "term": "最後",
+      "wordId": "n5_w0349"
+    },
+    {
+      "index": 58,
+      "term": "最終",
+      "wordId": "n3_w1985"
+    },
+    {
+      "index": 59,
+      "term": "最初",
+      "wordId": "n5_w0319"
+    },
+    {
+      "index": 60,
+      "term": "最上",
+      "wordId": "n3_w5559"
+    },
+    {
+      "index": 61,
+      "term": "財布",
+      "wordId": "n5_w0592"
+    },
+    {
+      "index": 62,
+      "term": "坂道",
+      "wordId": "n3_w5560"
+    },
+    {
+      "index": 63,
+      "term": "作物",
+      "wordId": "n3_w1992"
+    },
+    {
+      "index": 64,
+      "term": "左折（する）",
+      "wordId": "n3_w5561"
+    },
+    {
+      "index": 65,
+      "term": "砂糖",
+      "wordId": "n5_w0151"
+    },
+    {
+      "index": 66,
+      "term": "参加（する）",
+      "wordId": "n3_w5562"
+    },
+    {
+      "index": 67,
+      "term": "算数",
+      "wordId": "n3_w5563"
+    },
+    {
+      "index": 68,
+      "term": "散歩（する）",
+      "wordId": "n3_w5564"
+    },
+    {
+      "index": 69,
+      "term": "材料",
+      "wordId": "n4_w0874"
+    },
+    {
+      "index": 70,
+      "term": "残業（する）",
+      "wordId": "n3_w5565"
+    },
+    {
+      "index": 71,
+      "term": "試合（する）",
+      "wordId": "n3_w5566"
+    },
+    {
+      "index": 72,
+      "term": "四角",
+      "wordId": "n3_w5567"
+    },
+    {
+      "index": 73,
+      "term": "仕方",
+      "wordId": "n4_w1201"
+    },
+    {
+      "index": 74,
+      "term": "支給（する）",
+      "wordId": "n3_w5568"
+    },
+    {
+      "index": 75,
+      "term": "試験",
+      "wordId": "n5_w0344"
+    },
+    {
+      "index": 76,
+      "term": "資源",
+      "wordId": "n3_w5343"
+    },
+    {
+      "index": 77,
+      "term": "姿勢",
+      "wordId": "n3_w4018"
+    },
+    {
+      "index": 78,
+      "term": "湿気",
+      "wordId": "n3_w5569"
+    },
+    {
+      "index": 79,
+      "term": "失敗（する）",
+      "wordId": "n3_w5570"
+    },
+    {
+      "index": 80,
+      "term": "指定（する）",
+      "wordId": "n3_w5571"
+    },
+    {
+      "index": 81,
+      "term": "支店",
+      "wordId": "n3_w2985"
+    },
+    {
+      "index": 82,
+      "term": "指導（する）",
+      "wordId": "n3_w5572"
+    },
+    {
+      "index": 83,
+      "term": "始発",
+      "wordId": "n3_w5573"
+    },
+    {
+      "index": 84,
+      "term": "芝生",
+      "wordId": "n3_w2024"
+    },
+    {
+      "index": 85,
+      "term": "市民",
+      "wordId": "n3_w2681"
+    },
+    {
+      "index": 86,
+      "term": "氏名",
+      "wordId": "n3_w2919"
+    },
+    {
+      "index": 87,
+      "term": "社会",
+      "wordId": "n4_w0869"
+    },
+    {
+      "index": 88,
+      "term": "写真",
+      "wordId": "n5_w0234"
+    },
+    {
+      "index": 89,
+      "term": "車道",
+      "wordId": "n3_w5574"
+    },
+    {
+      "index": 90,
+      "term": "斜面",
+      "wordId": "n3_w5575"
+    },
+    {
+      "index": 91,
+      "term": "習慣",
+      "wordId": "n4_w0976"
+    },
+    {
+      "index": 92,
+      "term": "集合（する）",
+      "wordId": "n3_w5576"
+    },
+    {
+      "index": 93,
+      "term": "就職（する）",
+      "wordId": "n3_w5577"
+    },
+    {
+      "index": 94,
+      "term": "集中（する）",
+      "wordId": "n3_w5578"
+    },
+    {
+      "index": 95,
+      "term": "終点",
+      "wordId": "n3_w5579"
+    },
+    {
+      "index": 96,
+      "term": "収入",
+      "wordId": "n3_w5312"
+    },
+    {
+      "index": 97,
+      "term": "修理（する）",
+      "wordId": "n3_w5580"
+    },
+    {
+      "index": 98,
+      "term": "終了（する）",
+      "wordId": "n3_w5581"
+    },
+    {
+      "index": 99,
+      "term": "祝日",
+      "wordId": "n3_w3338"
+    }
+  ],
+  "day05": [
+    {
+      "index": 0,
+      "term": "縮小",
+      "wordId": "n3_w3122"
+    },
+    {
+      "index": 1,
+      "term": "宿題",
+      "wordId": "n5_w0275"
+    },
+    {
+      "index": 2,
+      "term": "手術",
+      "wordId": "n3_w5357"
+    },
+    {
+      "index": 3,
+      "term": "手段",
+      "wordId": "n3_w3276"
+    },
+    {
+      "index": 4,
+      "term": "主張",
+      "wordId": "n3_w2683"
+    },
+    {
+      "index": 5,
+      "term": "出勤（する）",
+      "wordId": "n3_w5582"
+    },
+    {
+      "index": 6,
+      "term": "出身",
+      "wordId": "n4_w1428"
+    },
+    {
+      "index": 7,
+      "term": "出席（する）",
+      "wordId": "n3_w5583"
+    },
+    {
+      "index": 8,
+      "term": "出張（する）",
+      "wordId": "n3_w5584"
+    },
+    {
+      "index": 9,
+      "term": "趣味",
+      "wordId": "n5_w0303"
+    },
+    {
+      "index": 10,
+      "term": "種目",
+      "wordId": "n3_w5585"
+    },
+    {
+      "index": 11,
+      "term": "種類",
+      "wordId": "n4_w1243"
+    },
+    {
+      "index": 12,
+      "term": "使用（する）",
+      "wordId": "n3_w5586"
+    },
+    {
+      "index": 13,
+      "term": "紹介（する）",
+      "wordId": "n3_w5587"
+    },
+    {
+      "index": 14,
+      "term": "正月",
+      "wordId": "n3_w5588"
+    },
+    {
+      "index": 15,
+      "term": "小説",
+      "wordId": "n4_w1262"
+    },
+    {
+      "index": 16,
+      "term": "商売（する）",
+      "wordId": "n3_w5589"
+    },
+    {
+      "index": 17,
+      "term": "消費（する）",
+      "wordId": "n3_w5590"
+    },
+    {
+      "index": 18,
+      "term": "商品",
+      "wordId": "n4_w1082"
+    },
+    {
+      "index": 19,
+      "term": "証明（する）",
+      "wordId": "n3_w5591"
+    },
+    {
+      "index": 20,
+      "term": "将来",
+      "wordId": "n4_w0815"
+    },
+    {
+      "index": 21,
+      "term": "初級",
+      "wordId": "n3_w5592"
+    },
+    {
+      "index": 22,
+      "term": "食堂",
+      "wordId": "n3_w5593"
+    },
+    {
+      "index": 23,
+      "term": "食欲",
+      "wordId": "n3_w2692"
+    },
+    {
+      "index": 24,
+      "term": "食器",
+      "wordId": "n3_w5594"
+    },
+    {
+      "index": 25,
+      "term": "書類",
+      "wordId": "n3_w2693"
+    },
+    {
+      "index": 26,
+      "term": "資料",
+      "wordId": "n3_w2940"
+    },
+    {
+      "index": 27,
+      "term": "進学",
+      "wordId": "n3_w3508"
+    },
+    {
+      "index": 28,
+      "term": "進行",
+      "wordId": "n2_w5419"
+    },
+    {
+      "index": 29,
+      "term": "信号",
+      "wordId": "n5_w0224"
+    },
+    {
+      "index": 30,
+      "term": "申請（する）",
+      "wordId": "n3_w5595"
+    },
+    {
+      "index": 31,
+      "term": "心臓",
+      "wordId": "n3_w4003"
+    },
+    {
+      "index": 32,
+      "term": "進歩（する）",
+      "wordId": "n3_w5596"
+    },
+    {
+      "index": 33,
+      "term": "親友",
+      "wordId": "n3_w2102"
+    },
+    {
+      "index": 34,
+      "term": "森林",
+      "wordId": "n3_w5342"
+    },
+    {
+      "index": 35,
+      "term": "時期",
+      "wordId": "n3_w2674"
+    },
+    {
+      "index": 36,
+      "term": "時給",
+      "wordId": "n3_w5597"
+    },
+    {
+      "index": 37,
+      "term": "時差",
+      "wordId": "n3_w5598"
+    },
+    {
+      "index": 38,
+      "term": "持参（する）",
+      "wordId": "n3_w5599"
+    },
+    {
+      "index": 39,
+      "term": "辞書",
+      "wordId": "n5_w0589"
+    },
+    {
+      "index": 40,
+      "term": "事情",
+      "wordId": "n4_w1107"
+    },
+    {
+      "index": 41,
+      "term": "自信",
+      "wordId": "n3_w5194"
+    },
+    {
+      "index": 42,
+      "term": "時代",
+      "wordId": "n4_w1456"
+    },
+    {
+      "index": 43,
+      "term": "自宅",
+      "wordId": "n3_w5600"
+    },
+    {
+      "index": 44,
+      "term": "実家",
+      "wordId": "n3_w5601"
+    },
+    {
+      "index": 45,
+      "term": "実験",
+      "wordId": "n3_w3072"
+    },
+    {
+      "index": 46,
+      "term": "実行（する）",
+      "wordId": "n3_w5602"
+    },
+    {
+      "index": 47,
+      "term": "実物",
+      "wordId": "n3_w5603"
+    },
+    {
+      "index": 48,
+      "term": "実力",
+      "wordId": "n3_w4146"
+    },
+    {
+      "index": 49,
+      "term": "自慢（する）",
+      "wordId": "n3_w5604"
+    },
+    {
+      "index": 50,
+      "term": "住所",
+      "wordId": "n5_w0220"
+    },
+    {
+      "index": 51,
+      "term": "渋滞",
+      "wordId": "n3_w3693"
+    },
+    {
+      "index": 52,
+      "term": "柔道",
+      "wordId": "n3_w5605"
+    },
+    {
+      "index": 53,
+      "term": "授業（する）",
+      "wordId": "n3_w5606"
+    },
+    {
+      "index": 54,
+      "term": "受験（する）",
+      "wordId": "n3_w5607"
+    },
+    {
+      "index": 55,
+      "term": "順番",
+      "wordId": "n3_w3346"
+    },
+    {
+      "index": 56,
+      "term": "準備（する）",
+      "wordId": "n3_w5608"
+    },
+    {
+      "index": 57,
+      "term": "上級",
+      "wordId": "n3_w5609"
+    },
+    {
+      "index": 58,
+      "term": "上空",
+      "wordId": "n3_w5610"
+    },
+    {
+      "index": 59,
+      "term": "乗車（する）",
+      "wordId": "n3_w5611"
+    },
+    {
+      "index": 60,
+      "term": "状態",
+      "wordId": "n4_w0849"
+    },
+    {
+      "index": 61,
+      "term": "冗談",
+      "wordId": "n3_w2082"
+    },
+    {
+      "index": 62,
+      "term": "情報",
+      "wordId": "n3_w2689"
+    },
+    {
+      "index": 63,
+      "term": "女性",
+      "wordId": "n3_w5612"
+    },
+    {
+      "index": 64,
+      "term": "神社",
+      "wordId": "n4_w1297"
+    },
+    {
+      "index": 65,
+      "term": "人生",
+      "wordId": "n3_w2694"
+    },
+    {
+      "index": 66,
+      "term": "人体",
+      "wordId": "n3_w5613"
+    },
+    {
+      "index": 67,
+      "term": "水泳（する）",
+      "wordId": "n3_w5614"
+    },
+    {
+      "index": 68,
+      "term": "水筒",
+      "wordId": "n3_w5615"
+    },
+    {
+      "index": 69,
+      "term": "数回",
+      "wordId": "n3_w5616"
+    },
+    {
+      "index": 70,
+      "term": "数学",
+      "wordId": "n3_w5617"
+    },
+    {
+      "index": 71,
+      "term": "数字",
+      "wordId": "n3_w2698"
+    },
+    {
+      "index": 72,
+      "term": "頭痛",
+      "wordId": "n3_w2259"
+    },
+    {
+      "index": 73,
+      "term": "正解（する）",
+      "wordId": "n3_w5618"
+    },
+    {
+      "index": 74,
+      "term": "性格",
+      "wordId": "n3_w4067"
+    },
+    {
+      "index": 75,
+      "term": "生活（する）",
+      "wordId": "n3_w5619"
+    },
+    {
+      "index": 76,
+      "term": "制限（する）",
+      "wordId": "n3_w5620"
+    },
+    {
+      "index": 77,
+      "term": "成功（する）",
+      "wordId": "n3_w5621"
+    },
+    {
+      "index": 78,
+      "term": "成績",
+      "wordId": "n4_w1397"
+    },
+    {
+      "index": 79,
+      "term": "清掃（する）",
+      "wordId": "n3_w5622"
+    },
+    {
+      "index": 80,
+      "term": "生徒",
+      "wordId": "n3_w5623"
+    },
+    {
+      "index": 81,
+      "term": "正答（する）",
+      "wordId": "n3_w5624"
+    },
+    {
+      "index": 82,
+      "term": "製品",
+      "wordId": "n4_w0902"
+    },
+    {
+      "index": 83,
+      "term": "制服",
+      "wordId": "n3_w5625"
+    },
+    {
+      "index": 84,
+      "term": "生物",
+      "wordId": "n3_w3953"
+    },
+    {
+      "index": 85,
+      "term": "性別",
+      "wordId": "n3_w2920"
+    },
+    {
+      "index": 86,
+      "term": "整理（する）",
+      "wordId": "n3_w5626"
+    },
+    {
+      "index": 87,
+      "term": "世界",
+      "wordId": "n4_w0987"
+    },
+    {
+      "index": 88,
+      "term": "石油",
+      "wordId": "n3_w2137"
+    },
+    {
+      "index": 89,
+      "term": "接近（する）",
+      "wordId": "n3_w5627"
+    },
+    {
+      "index": 90,
+      "term": "説明（する）",
+      "wordId": "n3_w5628"
+    },
+    {
+      "index": 91,
+      "term": "背中",
+      "wordId": "n5_w0186"
+    },
+    {
+      "index": 92,
+      "term": "世話（する）",
+      "wordId": "n3_w5629"
+    },
+    {
+      "index": 93,
+      "term": "洗剤",
+      "wordId": "n3_w5630"
+    },
+    {
+      "index": 94,
+      "term": "選手",
+      "wordId": "n4_w1317"
+    },
+    {
+      "index": 95,
+      "term": "先日",
+      "wordId": "n3_w2146"
+    },
+    {
+      "index": 96,
+      "term": "洗濯（する）",
+      "wordId": "n3_w5631"
+    },
+    {
+      "index": 97,
+      "term": "宣伝（する）",
+      "wordId": "n3_w5632"
+    },
+    {
+      "index": 98,
+      "term": "先輩",
+      "wordId": "n4_w1400"
+    }
+  ],
+  "day06": [
+    {
+      "index": 0,
+      "term": "専門",
+      "wordId": "n3_w2733"
+    },
+    {
+      "index": 1,
+      "term": "線路",
+      "wordId": "n3_w5633"
+    },
+    {
+      "index": 2,
+      "term": "税金",
+      "wordId": "n4_w1211"
+    },
+    {
+      "index": 3,
+      "term": "全然",
+      "wordId": "n3_w5287"
+    },
+    {
+      "index": 4,
+      "term": "全体",
+      "wordId": "n3_w2704"
+    },
+    {
+      "index": 5,
+      "term": "倉庫",
+      "wordId": "n3_w3844"
+    },
+    {
+      "index": 6,
+      "term": "掃除（する）",
+      "wordId": "n3_w5634"
+    },
+    {
+      "index": 7,
+      "term": "送信（する）",
+      "wordId": "n3_w5635"
+    },
+    {
+      "index": 8,
+      "term": "想像（する）",
+      "wordId": "n3_w5636"
+    },
+    {
+      "index": 9,
+      "term": "早退（する）",
+      "wordId": "n3_w5637"
+    },
+    {
+      "index": 10,
+      "term": "相談（する）",
+      "wordId": "n3_w5638"
+    },
+    {
+      "index": 11,
+      "term": "早朝",
+      "wordId": "n3_w5639"
+    },
+    {
+      "index": 12,
+      "term": "想定（する）",
+      "wordId": "n3_w5640"
+    },
+    {
+      "index": 13,
+      "term": "卒業（する）",
+      "wordId": "n3_w5641"
+    },
+    {
+      "index": 14,
+      "term": "祖父",
+      "wordId": "n3_w5642"
+    },
+    {
+      "index": 15,
+      "term": "祖母",
+      "wordId": "n3_w5643"
+    },
+    {
+      "index": 16,
+      "term": "尊敬（する）",
+      "wordId": "n3_w5644"
+    },
+    {
+      "index": 17,
+      "term": "増加（する）",
+      "wordId": "n3_w5645"
+    },
+    {
+      "index": 18,
+      "term": "退院（する）",
+      "wordId": "n3_w5646"
+    },
+    {
+      "index": 19,
+      "term": "退会（する）",
+      "wordId": "n3_w5647"
+    },
+    {
+      "index": 20,
+      "term": "大会",
+      "wordId": "n3_w4621"
+    },
+    {
+      "index": 21,
+      "term": "退屈（する）",
+      "wordId": "n3_w5648"
+    },
+    {
+      "index": 22,
+      "term": "滞在（する）",
+      "wordId": "n3_w5649"
+    },
+    {
+      "index": 23,
+      "term": "体操（する）",
+      "wordId": "n3_w5650"
+    },
+    {
+      "index": 24,
+      "term": "台風",
+      "wordId": "n3_w5339"
+    },
+    {
+      "index": 25,
+      "term": "太陽",
+      "wordId": "n3_w3978"
+    },
+    {
+      "index": 26,
+      "term": "大量",
+      "wordId": "n3_w5651"
+    },
+    {
+      "index": 27,
+      "term": "体力",
+      "wordId": "n3_w2739"
+    },
+    {
+      "index": 28,
+      "term": "沢山",
+      "wordId": "n3_w5652"
+    },
+    {
+      "index": 29,
+      "term": "卓球",
+      "wordId": "n3_w5653"
+    },
+    {
+      "index": 30,
+      "term": "建物",
+      "wordId": "n5_w0685"
+    },
+    {
+      "index": 31,
+      "term": "単語",
+      "wordId": "n4_w1255"
+    },
+    {
+      "index": 32,
+      "term": "担任（する）",
+      "wordId": "n3_w5654"
+    },
+    {
+      "index": 33,
+      "term": "代金",
+      "wordId": "n4_w1204"
+    },
+    {
+      "index": 34,
+      "term": "台所",
+      "wordId": "n5_w0191"
+    },
+    {
+      "index": 35,
+      "term": "代表（する）",
+      "wordId": "n3_w5655"
+    },
+    {
+      "index": 36,
+      "term": "男女",
+      "wordId": "n3_w5656"
+    },
+    {
+      "index": 37,
+      "term": "男性",
+      "wordId": "n3_w5657"
+    },
+    {
+      "index": 38,
+      "term": "団体",
+      "wordId": "n3_w2901"
+    },
+    {
+      "index": 39,
+      "term": "暖房",
+      "wordId": "n3_w5658"
+    },
+    {
+      "index": 40,
+      "term": "地下",
+      "wordId": "n3_w2207"
+    },
+    {
+      "index": 41,
+      "term": "地球",
+      "wordId": "n4_w1092"
+    },
+    {
+      "index": 42,
+      "term": "遅刻（する）",
+      "wordId": "n3_w5659"
+    },
+    {
+      "index": 43,
+      "term": "知識",
+      "wordId": "n4_w0872"
+    },
+    {
+      "index": 44,
+      "term": "地図",
+      "wordId": "n5_w0194"
+    },
+    {
+      "index": 45,
+      "term": "父親",
+      "wordId": "n3_w2339"
+    },
+    {
+      "index": 46,
+      "term": "注意（する）",
+      "wordId": "n3_w5660"
+    },
+    {
+      "index": 47,
+      "term": "中級",
+      "wordId": "n3_w5661"
+    },
+    {
+      "index": 48,
+      "term": "中古",
+      "wordId": "n3_w2213"
+    },
+    {
+      "index": 49,
+      "term": "中止（する）",
+      "wordId": "n3_w5662"
+    },
+    {
+      "index": 50,
+      "term": "駐車（する）",
+      "wordId": "n3_w5663"
+    },
+    {
+      "index": 51,
+      "term": "昼食",
+      "wordId": "n3_w2216"
+    },
+    {
+      "index": 52,
+      "term": "中旬",
+      "wordId": "n3_w5664"
+    },
+    {
+      "index": 53,
+      "term": "中心",
+      "wordId": "n3_w2214"
+    },
+    {
+      "index": 54,
+      "term": "注文（する）",
+      "wordId": "n3_w5665"
+    },
+    {
+      "index": 55,
+      "term": "調査（する）",
+      "wordId": "n3_w5666"
+    },
+    {
+      "index": 56,
+      "term": "調子",
+      "wordId": "n3_w2220"
+    },
+    {
+      "index": 57,
+      "term": "頂上",
+      "wordId": "n3_w2749"
+    },
+    {
+      "index": 58,
+      "term": "朝食",
+      "wordId": "n3_w5667"
+    },
+    {
+      "index": 59,
+      "term": "調節（する）",
+      "wordId": "n3_w5668"
+    },
+    {
+      "index": 60,
+      "term": "長男",
+      "wordId": "n3_w5669"
+    },
+    {
+      "index": 61,
+      "term": "鳥類",
+      "wordId": "n3_w3958"
+    },
+    {
+      "index": 62,
+      "term": "貯金（する）",
+      "wordId": "n3_w5670"
+    },
+    {
+      "index": 63,
+      "term": "直接",
+      "wordId": "n3_w2547"
+    },
+    {
+      "index": 64,
+      "term": "通学（する）",
+      "wordId": "n3_w5671"
+    },
+    {
+      "index": 65,
+      "term": "通勤（する）",
+      "wordId": "n3_w5672"
+    },
+    {
+      "index": 66,
+      "term": "通行（する）",
+      "wordId": "n3_w5673"
+    },
+    {
+      "index": 67,
+      "term": "通訳（する）",
+      "wordId": "n3_w5674"
+    },
+    {
+      "index": 68,
+      "term": "通路",
+      "wordId": "n3_w4722"
+    },
+    {
+      "index": 69,
+      "term": "月日",
+      "wordId": "n3_w5675"
+    },
+    {
+      "index": 70,
+      "term": "都合",
+      "wordId": "n4_w0845"
+    },
+    {
+      "index": 71,
+      "term": "定員",
+      "wordId": "n3_w5676"
+    },
+    {
+      "index": 72,
+      "term": "停車（する）",
+      "wordId": "n3_w5677"
+    },
+    {
+      "index": 73,
+      "term": "定食",
+      "wordId": "n3_w5678"
+    },
+    {
+      "index": 74,
+      "term": "停電（する）",
+      "wordId": "n3_w5679"
+    },
+    {
+      "index": 75,
+      "term": "手紙",
+      "wordId": "n5_w0522"
+    },
+    {
+      "index": 76,
+      "term": "手帳",
+      "wordId": "n5_w0675"
+    },
+    {
+      "index": 77,
+      "term": "鉄道",
+      "wordId": "n3_w2239"
+    },
+    {
+      "index": 78,
+      "term": "手袋",
+      "wordId": "n4_w1368"
+    },
+    {
+      "index": 79,
+      "term": "天気",
+      "wordId": "n5_w0131"
+    },
+    {
+      "index": 80,
+      "term": "天井",
+      "wordId": "n4_w1350"
+    },
+    {
+      "index": 81,
+      "term": "点数",
+      "wordId": "n3_w5680"
+    },
+    {
+      "index": 82,
+      "term": "店長",
+      "wordId": "n3_w5681"
+    },
+    {
+      "index": 83,
+      "term": "電球",
+      "wordId": "n3_w5682"
+    },
+    {
+      "index": 84,
+      "term": "伝言（する）",
+      "wordId": "n3_w5683"
+    },
+    {
+      "index": 85,
+      "term": "電卓",
+      "wordId": "n3_w5684"
+    },
+    {
+      "index": 86,
+      "term": "電池",
+      "wordId": "n5_w0668"
+    },
+    {
+      "index": 87,
+      "term": "当日",
+      "wordId": "n3_w5685"
+    },
+    {
+      "index": 88,
+      "term": "登場（する）",
+      "wordId": "n3_w5686"
+    },
+    {
+      "index": 89,
+      "term": "到着（する）",
+      "wordId": "n3_w5687"
+    },
+    {
+      "index": 90,
+      "term": "都会",
+      "wordId": "n3_w3684"
+    },
+    {
+      "index": 91,
+      "term": "特徴",
+      "wordId": "n3_w2760"
+    },
+    {
+      "index": 92,
+      "term": "独立（する）",
+      "wordId": "n3_w5688"
+    },
+    {
+      "index": 93,
+      "term": "時計",
+      "wordId": "n5_w0398"
+    },
+    {
+      "index": 94,
+      "term": "土地",
+      "wordId": "n3_w2249"
+    },
+    {
+      "index": 95,
+      "term": "途中",
+      "wordId": "n4_w0848"
+    },
+    {
+      "index": 96,
+      "term": "特急",
+      "wordId": "n5_w0663"
+    },
+    {
+      "index": 97,
+      "term": "徒歩",
+      "wordId": "n3_w5689"
+    },
+    {
+      "index": 98,
+      "term": "同意（する）",
+      "wordId": "n3_w5690"
+    },
+    {
+      "index": 99,
+      "term": "道具",
+      "wordId": "n5_w0664"
+    }
+  ],
+  "day07": [
+    {
+      "index": 0,
+      "term": "同時",
+      "wordId": "n3_w2757"
+    },
+    {
+      "index": 1,
+      "term": "同席（する）",
+      "wordId": "n3_w5691"
+    },
+    {
+      "index": 2,
+      "term": "動物",
+      "wordId": "n3_w3031"
+    },
+    {
+      "index": 3,
+      "term": "同様",
+      "wordId": "n3_w2263"
+    },
+    {
+      "index": 4,
+      "term": "努力（する）",
+      "wordId": "n3_w5692"
+    },
+    {
+      "index": 5,
+      "term": "内緒",
+      "wordId": "n3_w5693"
+    },
+    {
+      "index": 6,
+      "term": "内容",
+      "wordId": "n4_w0832"
+    },
+    {
+      "index": 7,
+      "term": "仲間",
+      "wordId": "n3_w2762"
+    },
+    {
+      "index": 8,
+      "term": "中身",
+      "wordId": "n3_w5694"
+    },
+    {
+      "index": 9,
+      "term": "納得（する）",
+      "wordId": "n3_w5695"
+    },
+    {
+      "index": 10,
+      "term": "名札",
+      "wordId": "n3_w5696"
+    },
+    {
+      "index": 11,
+      "term": "日常",
+      "wordId": "n3_w2764"
+    },
+    {
+      "index": 12,
+      "term": "日記",
+      "wordId": "n5_w0677"
+    },
+    {
+      "index": 13,
+      "term": "日光",
+      "wordId": "n3_w2278"
+    },
+    {
+      "index": 14,
+      "term": "日程",
+      "wordId": "n3_w3334"
+    },
+    {
+      "index": 15,
+      "term": "荷物",
+      "wordId": "n5_w0193"
+    },
+    {
+      "index": 16,
+      "term": "入試",
+      "wordId": "n3_w5697"
+    },
+    {
+      "index": 17,
+      "term": "入社（する）",
+      "wordId": "n3_w5698"
+    },
+    {
+      "index": 18,
+      "term": "入門（する）",
+      "wordId": "n3_w5699"
+    },
+    {
+      "index": 19,
+      "term": "入力（する）",
+      "wordId": "n3_w5700"
+    },
+    {
+      "index": 20,
+      "term": "人気",
+      "wordId": "n3_w2105"
+    },
+    {
+      "index": 21,
+      "term": "人数",
+      "wordId": "n3_w5701"
+    },
+    {
+      "index": 22,
+      "term": "値段",
+      "wordId": "n4_w1023"
+    },
+    {
+      "index": 23,
+      "term": "寝坊（する）",
+      "wordId": "n3_w5702"
+    },
+    {
+      "index": 24,
+      "term": "年齢",
+      "wordId": "n3_w2921"
+    },
+    {
+      "index": 25,
+      "term": "農業",
+      "wordId": "n3_w3641"
+    },
+    {
+      "index": 26,
+      "term": "配達（する）",
+      "wordId": "n3_w5703"
+    },
+    {
+      "index": 27,
+      "term": "発音（する）",
+      "wordId": "n3_w5704"
+    },
+    {
+      "index": 28,
+      "term": "発見（する）",
+      "wordId": "n3_w5705"
+    },
+    {
+      "index": 29,
+      "term": "発生（する）",
+      "wordId": "n3_w5706"
+    },
+    {
+      "index": 30,
+      "term": "発展（する）",
+      "wordId": "n3_w5707"
+    },
+    {
+      "index": 31,
+      "term": "発売（する）",
+      "wordId": "n3_w5708"
+    },
+    {
+      "index": 32,
+      "term": "発表（する）",
+      "wordId": "n3_w5709"
+    },
+    {
+      "index": 33,
+      "term": "花火",
+      "wordId": "n3_w5710"
+    },
+    {
+      "index": 34,
+      "term": "花見",
+      "wordId": "n3_w5711"
+    },
+    {
+      "index": 35,
+      "term": "母親",
+      "wordId": "n3_w2369"
+    },
+    {
+      "index": 36,
+      "term": "反対（する）",
+      "wordId": "n3_w5712"
+    },
+    {
+      "index": 37,
+      "term": "半年",
+      "wordId": "n3_w5713"
+    },
+    {
+      "index": 38,
+      "term": "半分",
+      "wordId": "n4_w1460"
+    },
+    {
+      "index": 39,
+      "term": "売店",
+      "wordId": "n3_w5714"
+    },
+    {
+      "index": 40,
+      "term": "番組",
+      "wordId": "n5_w0670"
+    },
+    {
+      "index": 41,
+      "term": "番号",
+      "wordId": "n5_w0278"
+    },
+    {
+      "index": 42,
+      "term": "比較（する）",
+      "wordId": "n3_w5715"
+    },
+    {
+      "index": 43,
+      "term": "秘書",
+      "wordId": "n3_w5716"
+    },
+    {
+      "index": 44,
+      "term": "左手",
+      "wordId": "n3_w5717"
+    },
+    {
+      "index": 45,
+      "term": "否定（する）",
+      "wordId": "n3_w5718"
+    },
+    {
+      "index": 46,
+      "term": "人々",
+      "wordId": "n3_w5719"
+    },
+    {
+      "index": 47,
+      "term": "避難（する）",
+      "wordId": "n3_w5720"
+    },
+    {
+      "index": 48,
+      "term": "秘密",
+      "wordId": "n3_w2797"
+    },
+    {
+      "index": 49,
+      "term": "表紙",
+      "wordId": "n3_w5721"
+    },
+    {
+      "index": 50,
+      "term": "表面",
+      "wordId": "n3_w2325"
+    },
+    {
+      "index": 51,
+      "term": "昼寝（する）",
+      "wordId": "n3_w5722"
+    },
+    {
+      "index": 52,
+      "term": "病気",
+      "wordId": "n3_w5353"
+    },
+    {
+      "index": 53,
+      "term": "夫婦",
+      "wordId": "n5_w0719"
+    },
+    {
+      "index": 54,
+      "term": "復習（する）",
+      "wordId": "n3_w5723"
+    },
+    {
+      "index": 55,
+      "term": "複数",
+      "wordId": "n3_w3286"
+    },
+    {
+      "index": 56,
+      "term": "服装",
+      "wordId": "n3_w2344"
+    },
+    {
+      "index": 57,
+      "term": "腹痛",
+      "wordId": "n3_w5724"
+    },
+    {
+      "index": 58,
+      "term": "不足（する）",
+      "wordId": "n3_w5725"
+    },
+    {
+      "index": 59,
+      "term": "双子",
+      "wordId": "n3_w2160"
+    },
+    {
+      "index": 60,
+      "term": "普段",
+      "wordId": "n4_w0816"
+    },
+    {
+      "index": 61,
+      "term": "普通",
+      "wordId": "n3_w5276"
+    },
+    {
+      "index": 62,
+      "term": "布団",
+      "wordId": "n5_w0178"
+    },
+    {
+      "index": 63,
+      "term": "古着",
+      "wordId": "n3_w5726"
+    },
+    {
+      "index": 64,
+      "term": "風呂",
+      "wordId": "n4_w1348"
+    },
+    {
+      "index": 65,
+      "term": "部長",
+      "wordId": "n3_w5727"
+    },
+    {
+      "index": 66,
+      "term": "物価",
+      "wordId": "n3_w2846"
+    },
+    {
+      "index": 67,
+      "term": "部品",
+      "wordId": "n3_w4191"
+    },
+    {
+      "index": 68,
+      "term": "部分",
+      "wordId": "n4_w1459"
+    },
+    {
+      "index": 69,
+      "term": "文化",
+      "wordId": "n4_w0846"
+    },
+    {
+      "index": 70,
+      "term": "文章",
+      "wordId": "n4_w1256"
+    },
+    {
+      "index": 71,
+      "term": "分類（する）",
+      "wordId": "n3_w5728"
+    },
+    {
+      "index": 72,
+      "term": "閉園（する）",
+      "wordId": "n3_w5729"
+    },
+    {
+      "index": 73,
+      "term": "平均（する）",
+      "wordId": "n3_w5730"
+    },
+    {
+      "index": 74,
+      "term": "平日",
+      "wordId": "n3_w3337"
+    },
+    {
+      "index": 75,
+      "term": "部屋",
+      "wordId": "n5_w0449"
+    },
+    {
+      "index": 76,
+      "term": "変化（する）",
+      "wordId": "n3_w5731"
+    },
+    {
+      "index": 77,
+      "term": "返事（する）",
+      "wordId": "n3_w5732"
+    },
+    {
+      "index": 78,
+      "term": "勉強（する）",
+      "wordId": "n3_w5733"
+    },
+    {
+      "index": 79,
+      "term": "弁当",
+      "wordId": "n3_w2364"
+    },
+    {
+      "index": 80,
+      "term": "方角",
+      "wordId": "n5_w0775"
+    },
+    {
+      "index": 81,
+      "term": "方向",
+      "wordId": "n4_w1241"
+    },
+    {
+      "index": 82,
+      "term": "報告（する）",
+      "wordId": "n3_w5734"
+    },
+    {
+      "index": 83,
+      "term": "放送（する）",
+      "wordId": "n3_w5735"
+    },
+    {
+      "index": 84,
+      "term": "方法",
+      "wordId": "n4_w0810"
+    },
+    {
+      "index": 85,
+      "term": "訪問（する）",
+      "wordId": "n3_w5736"
+    },
+    {
+      "index": 86,
+      "term": "歩道",
+      "wordId": "n3_w2365"
+    },
+    {
+      "index": 87,
+      "term": "本日",
+      "wordId": "n3_w5737"
+    },
+    {
+      "index": 88,
+      "term": "本棚",
+      "wordId": "n3_w5738"
+    },
+    {
+      "index": 89,
+      "term": "翻訳（する）",
+      "wordId": "n3_w5739"
+    },
+    {
+      "index": 90,
+      "term": "貿易（する）",
+      "wordId": "n3_w5740"
+    },
+    {
+      "index": 91,
+      "term": "帽子",
+      "wordId": "n5_w0238"
+    },
+    {
+      "index": 92,
+      "term": "募集（する）",
+      "wordId": "n3_w5741"
+    },
+    {
+      "index": 93,
+      "term": "迷子",
+      "wordId": "n3_w2405"
+    },
+    {
+      "index": 94,
+      "term": "窓口",
+      "wordId": "n3_w5742"
+    },
+    {
+      "index": 95,
+      "term": "満員",
+      "wordId": "n3_w5743"
+    },
+    {
+      "index": 96,
+      "term": "漫画",
+      "wordId": "n5_w0672"
+    },
+    {
+      "index": 97,
+      "term": "満足（する）",
+      "wordId": "n3_w5744"
+    },
+    {
+      "index": 98,
+      "term": "見方",
+      "wordId": "n3_w5745"
+    }
+  ],
+  "day08": [
+    {
+      "index": 0,
+      "term": "道順",
+      "wordId": "n3_w5746"
+    },
+    {
+      "index": 1,
+      "term": "見本",
+      "wordId": "n3_w4769"
+    },
+    {
+      "index": 2,
+      "term": "未来",
+      "wordId": "n3_w2812"
+    },
+    {
+      "index": 3,
+      "term": "虫歯",
+      "wordId": "n3_w2218"
+    },
+    {
+      "index": 4,
+      "term": "息子",
+      "wordId": "n3_w5747"
+    },
+    {
+      "index": 5,
+      "term": "無理（する）",
+      "wordId": "n3_w5748"
+    },
+    {
+      "index": 6,
+      "term": "名刺",
+      "wordId": "n3_w5749"
+    },
+    {
+      "index": 7,
+      "term": "命令（する）",
+      "wordId": "n3_w5750"
+    },
+    {
+      "index": 8,
+      "term": "免許",
+      "wordId": "n3_w2849"
+    },
+    {
+      "index": 9,
+      "term": "面接（する）",
+      "wordId": "n3_w5751"
+    },
+    {
+      "index": 10,
+      "term": "毛布",
+      "wordId": "n5_w0648"
+    },
+    {
+      "index": 11,
+      "term": "目的",
+      "wordId": "n4_w0895"
+    },
+    {
+      "index": 12,
+      "term": "目標",
+      "wordId": "n4_w1214"
+    },
+    {
+      "index": 13,
+      "term": "文字",
+      "wordId": "n3_w4051"
+    },
+    {
+      "index": 14,
+      "term": "物語",
+      "wordId": "n4_w1274"
+    },
+    {
+      "index": 15,
+      "term": "文句",
+      "wordId": "n3_w5013"
+    },
+    {
+      "index": 16,
+      "term": "問題",
+      "wordId": "n5_w0132"
+    },
+    {
+      "index": 17,
+      "term": "野球",
+      "wordId": "n5_w0240"
+    },
+    {
+      "index": 18,
+      "term": "役所",
+      "wordId": "n3_w5752"
+    },
+    {
+      "index": 19,
+      "term": "約束（する）",
+      "wordId": "n3_w5753"
+    },
+    {
+      "index": 20,
+      "term": "役割",
+      "wordId": "n4_w1441"
+    },
+    {
+      "index": 21,
+      "term": "野菜",
+      "wordId": "n5_w0530"
+    },
+    {
+      "index": 22,
+      "term": "家賃",
+      "wordId": "n3_w3836"
+    },
+    {
+      "index": 23,
+      "term": "屋根",
+      "wordId": "n4_w1349"
+    },
+    {
+      "index": 24,
+      "term": "山道",
+      "wordId": "n3_w5754"
+    },
+    {
+      "index": 25,
+      "term": "夕方",
+      "wordId": "n5_w0696"
+    },
+    {
+      "index": 26,
+      "term": "優勝（する）",
+      "wordId": "n3_w5755"
+    },
+    {
+      "index": 27,
+      "term": "友情",
+      "wordId": "n3_w3922"
+    },
+    {
+      "index": 28,
+      "term": "友人",
+      "wordId": "n3_w2425"
+    },
+    {
+      "index": 29,
+      "term": "郵送（する）",
+      "wordId": "n3_w5756"
+    },
+    {
+      "index": 30,
+      "term": "郵便",
+      "wordId": "n3_w4275"
+    },
+    {
+      "index": 31,
+      "term": "有料",
+      "wordId": "n4_w1207"
+    },
+    {
+      "index": 32,
+      "term": "輸出（する）",
+      "wordId": "n3_w5757"
+    },
+    {
+      "index": 33,
+      "term": "輸入（する）",
+      "wordId": "n3_w5758"
+    },
+    {
+      "index": 34,
+      "term": "用意（する）",
+      "wordId": "n3_w5759"
+    },
+    {
+      "index": 35,
+      "term": "容器",
+      "wordId": "n3_w5760"
+    },
+    {
+      "index": 36,
+      "term": "用具",
+      "wordId": "n3_w4190"
+    },
+    {
+      "index": 37,
+      "term": "用紙",
+      "wordId": "n3_w5761"
+    },
+    {
+      "index": 38,
+      "term": "用事",
+      "wordId": "n5_w0241"
+    },
+    {
+      "index": 39,
+      "term": "洋式",
+      "wordId": "n3_w5762"
+    },
+    {
+      "index": 40,
+      "term": "洋食",
+      "wordId": "n3_w5763"
+    },
+    {
+      "index": 41,
+      "term": "様子",
+      "wordId": "n4_w0831"
+    },
+    {
+      "index": 42,
+      "term": "用品",
+      "wordId": "n3_w5764"
+    },
+    {
+      "index": 43,
+      "term": "洋服",
+      "wordId": "n4_w1366"
+    },
+    {
+      "index": 44,
+      "term": "翌日",
+      "wordId": "n3_w5765"
+    },
+    {
+      "index": 45,
+      "term": "予想（する）",
+      "wordId": "n3_w5766"
+    },
+    {
+      "index": 46,
+      "term": "予定（する）",
+      "wordId": "n3_w5767"
+    },
+    {
+      "index": 47,
+      "term": "夜中",
+      "wordId": "n3_w2415"
+    },
+    {
+      "index": 48,
+      "term": "予報（する）",
+      "wordId": "n3_w5768"
+    },
+    {
+      "index": 49,
+      "term": "予約（する）",
+      "wordId": "n3_w5769"
+    },
+    {
+      "index": 50,
+      "term": "来店（する）",
+      "wordId": "n3_w5770"
+    },
+    {
+      "index": 51,
+      "term": "理由",
+      "wordId": "n4_w0827"
+    },
+    {
+      "index": 52,
+      "term": "留学（する）",
+      "wordId": "n3_w5771"
+    },
+    {
+      "index": 53,
+      "term": "流行（する）",
+      "wordId": "n3_w5772"
+    },
+    {
+      "index": 54,
+      "term": "利用（する）",
+      "wordId": "n3_w5773"
+    },
+    {
+      "index": 55,
+      "term": "両替（する）",
+      "wordId": "n3_w5774"
+    },
+    {
+      "index": 56,
+      "term": "料金",
+      "wordId": "n4_w1205"
+    },
+    {
+      "index": 57,
+      "term": "両親",
+      "wordId": "n5_w0718"
+    },
+    {
+      "index": 58,
+      "term": "両方",
+      "wordId": "n4_w1461"
+    },
+    {
+      "index": 59,
+      "term": "料理（する）",
+      "wordId": "n3_w5775"
+    },
+    {
+      "index": 60,
+      "term": "旅行（する）",
+      "wordId": "n3_w5776"
+    },
+    {
+      "index": 61,
+      "term": "例文",
+      "wordId": "n3_w5777"
+    },
+    {
+      "index": 62,
+      "term": "列車",
+      "wordId": "n3_w3715"
+    },
+    {
+      "index": 63,
+      "term": "練習（する）",
+      "wordId": "n3_w5778"
+    },
+    {
+      "index": 64,
+      "term": "連絡（する）",
+      "wordId": "n3_w5779"
+    },
+    {
+      "index": 65,
+      "term": "廊下",
+      "wordId": "n4_w1351"
+    },
+    {
+      "index": 66,
+      "term": "録音（する）",
+      "wordId": "n3_w5780"
+    },
+    {
+      "index": 67,
+      "term": "論文",
+      "wordId": "n3_w2461"
+    },
+    {
+      "index": 68,
+      "term": "若者",
+      "wordId": "n3_w5781"
+    },
+    {
+      "index": 69,
+      "term": "和食",
+      "wordId": "n3_w5782"
+    },
+    {
+      "index": 70,
+      "term": "割合",
+      "wordId": "n4_w0925"
+    },
+    {
+      "index": 71,
+      "term": "割引（する）",
+      "wordId": "n3_w5783"
+    },
+    {
+      "index": 72,
+      "term": "青信号",
+      "wordId": "n3_w5784"
+    },
+    {
+      "index": 73,
+      "term": "赤信号",
+      "wordId": "n3_w5785"
+    },
+    {
+      "index": 74,
+      "term": "一部分",
+      "wordId": "n3_w5786"
+    },
+    {
+      "index": 75,
+      "term": "腕時計",
+      "wordId": "n5_w0650"
+    },
+    {
+      "index": 76,
+      "term": "運転手",
+      "wordId": "n4_w1309"
+    },
+    {
+      "index": 77,
+      "term": "運動靴",
+      "wordId": "n3_w5787"
+    },
+    {
+      "index": 78,
+      "term": "応援歌",
+      "wordId": "n3_w5788"
+    },
+    {
+      "index": 79,
+      "term": "顔写真",
+      "wordId": "n3_w5789"
+    },
+    {
+      "index": 80,
+      "term": "観光客",
+      "wordId": "n3_w5790"
+    },
+    {
+      "index": 81,
+      "term": "感謝祭",
+      "wordId": "n3_w5791"
+    },
+    {
+      "index": 82,
+      "term": "管理人",
+      "wordId": "n3_w5792"
+    },
+    {
+      "index": 83,
+      "term": "緊張感",
+      "wordId": "n3_w5793"
+    },
+    {
+      "index": 84,
+      "term": "警察官",
+      "wordId": "n3_w5794"
+    },
+    {
+      "index": 85,
+      "term": "掲示板",
+      "wordId": "n3_w5795"
+    },
+    {
+      "index": 86,
+      "term": "血液型",
+      "wordId": "n3_w5796"
+    },
+    {
+      "index": 87,
+      "term": "結婚式",
+      "wordId": "n3_w4529"
+    },
+    {
+      "index": 88,
+      "term": "高校生",
+      "wordId": "n3_w5797"
+    },
+    {
+      "index": 89,
+      "term": "交差点",
+      "wordId": "n5_w0204"
+    },
+    {
+      "index": 90,
+      "term": "五角形",
+      "wordId": "n3_w5798"
+    },
+    {
+      "index": 91,
+      "term": "再来週",
+      "wordId": "n3_w5799"
+    },
+    {
+      "index": 92,
+      "term": "指導係",
+      "wordId": "n3_w5800"
+    },
+    {
+      "index": 93,
+      "term": "市役所",
+      "wordId": "n5_w0736"
+    },
+    {
+      "index": 94,
+      "term": "週刊誌",
+      "wordId": "n3_w5801"
+    },
+    {
+      "index": 95,
+      "term": "奨学金",
+      "wordId": "n3_w2065"
+    },
+    {
+      "index": 96,
+      "term": "小学生",
+      "wordId": "n3_w5802"
+    },
+    {
+      "index": 97,
+      "term": "消費量",
+      "wordId": "n3_w5803"
+    },
+    {
+      "index": 98,
+      "term": "新幹線",
+      "wordId": "n3_w3716"
+    },
+    {
+      "index": 99,
+      "term": "新入生",
+      "wordId": "n3_w5804"
+    }
+  ],
+  "day09": [
+    {
+      "index": 0,
+      "term": "自転車",
+      "wordId": "n5_w0451"
+    },
+    {
+      "index": 1,
+      "term": "自動車",
+      "wordId": "n3_w3713"
+    },
+    {
+      "index": 2,
+      "term": "事務所",
+      "wordId": "n3_w2984"
+    },
+    {
+      "index": 3,
+      "term": "受験生",
+      "wordId": "n3_w5805"
+    },
+    {
+      "index": 4,
+      "term": "祖父母",
+      "wordId": "n3_w5806"
+    },
+    {
+      "index": 5,
+      "term": "短時間",
+      "wordId": "n3_w5807"
+    },
+    {
+      "index": 6,
+      "term": "大学生",
+      "wordId": "n5_w0735"
+    },
+    {
+      "index": 7,
+      "term": "中学生",
+      "wordId": "n3_w5808"
+    },
+    {
+      "index": 8,
+      "term": "長時間",
+      "wordId": "n3_w5809"
+    },
+    {
+      "index": 9,
+      "term": "調味料",
+      "wordId": "n3_w3816"
+    },
+    {
+      "index": 10,
+      "term": "天気図",
+      "wordId": "n3_w5810"
+    },
+    {
+      "index": 11,
+      "term": "同級生",
+      "wordId": "n3_w5811"
+    },
+    {
+      "index": 12,
+      "term": "人数分",
+      "wordId": "n3_w5812"
+    },
+    {
+      "index": 13,
+      "term": "歯医者",
+      "wordId": "n3_w5813"
+    },
+    {
+      "index": 14,
+      "term": "不動産",
+      "wordId": "n3_w5814"
+    },
+    {
+      "index": 15,
+      "term": "文房具",
+      "wordId": "n3_w5815"
+    },
+    {
+      "index": 16,
+      "term": "免許証",
+      "wordId": "n3_w5816"
+    },
+    {
+      "index": 17,
+      "term": "郵便局",
+      "wordId": "n5_w0576"
+    },
+    {
+      "index": 18,
+      "term": "留学生",
+      "wordId": "n3_w5817"
+    },
+    {
+      "index": 19,
+      "term": "冷蔵庫",
+      "wordId": "n5_w0239"
+    },
+    {
+      "index": 20,
+      "term": "赤ちゃん",
+      "wordId": "n5_w0727"
+    },
+    {
+      "index": 21,
+      "term": "空き家",
+      "wordId": "n3_w5818"
+    },
+    {
+      "index": 22,
+      "term": "辺り",
+      "wordId": "n3_w2361"
+    },
+    {
+      "index": 23,
+      "term": "当たり前",
+      "wordId": "n3_w5819"
+    },
+    {
+      "index": 24,
+      "term": "扱い",
+      "wordId": "n3_w5820"
+    },
+    {
+      "index": 25,
+      "term": "あみだな",
+      "wordId": "n3_w5821"
+    },
+    {
+      "index": 26,
+      "term": "あわ",
+      "wordId": "n3_w5822"
+    },
+    {
+      "index": 27,
+      "term": "いくつ",
+      "wordId": "n5_w0097"
+    },
+    {
+      "index": 28,
+      "term": "いちご",
+      "wordId": "n3_w5823"
+    },
+    {
+      "index": 29,
+      "term": "一方通行",
+      "wordId": "n3_w5824"
+    },
+    {
+      "index": 30,
+      "term": "うがい（する）",
+      "wordId": "n3_w5825"
+    },
+    {
+      "index": 31,
+      "term": "うそ",
+      "wordId": "n3_w5826"
+    },
+    {
+      "index": 32,
+      "term": "うわさ（する）",
+      "wordId": "n3_w5827"
+    },
+    {
+      "index": 33,
+      "term": "えさ",
+      "wordId": "n3_w5828"
+    },
+    {
+      "index": 34,
+      "term": "絵の具",
+      "wordId": "n3_w5829"
+    },
+    {
+      "index": 35,
+      "term": "絵はがき",
+      "wordId": "n3_w5830"
+    },
+    {
+      "index": 36,
+      "term": "えり",
+      "wordId": "n3_w5831"
+    },
+    {
+      "index": 37,
+      "term": "えんぴつ",
+      "wordId": "n3_w5832"
+    },
+    {
+      "index": 38,
+      "term": "横断禁止",
+      "wordId": "n3_w5833"
+    },
+    {
+      "index": 39,
+      "term": "横断歩道",
+      "wordId": "n3_w5834"
+    },
+    {
+      "index": 40,
+      "term": "お菓子",
+      "wordId": "n5_w0620"
+    },
+    {
+      "index": 41,
+      "term": "おかゆ",
+      "wordId": "n3_w5835"
+    },
+    {
+      "index": 42,
+      "term": "お代わり（する）",
+      "wordId": "n3_w5836"
+    },
+    {
+      "index": 43,
+      "term": "奥さん",
+      "wordId": "n3_w5837"
+    },
+    {
+      "index": 44,
+      "term": "押入れ",
+      "wordId": "n3_w5838"
+    },
+    {
+      "index": 45,
+      "term": "おしまい",
+      "wordId": "n3_w5839"
+    },
+    {
+      "index": 46,
+      "term": "おしゃれ（する）",
+      "wordId": "n3_w5840"
+    },
+    {
+      "index": 47,
+      "term": "お知らせ",
+      "wordId": "n3_w5841"
+    },
+    {
+      "index": 48,
+      "term": "おつり",
+      "wordId": "n3_w5842"
+    },
+    {
+      "index": 49,
+      "term": "お手洗い",
+      "wordId": "n3_w5843"
+    },
+    {
+      "index": 50,
+      "term": "お年玉",
+      "wordId": "n3_w5844"
+    },
+    {
+      "index": 51,
+      "term": "お腹",
+      "wordId": "n5_w0334"
+    },
+    {
+      "index": 52,
+      "term": "お見舞い",
+      "wordId": "n4_w1235"
+    },
+    {
+      "index": 53,
+      "term": "お土産",
+      "wordId": "n5_w0217"
+    },
+    {
+      "index": 54,
+      "term": "おむつ",
+      "wordId": "n3_w5845"
+    },
+    {
+      "index": 55,
+      "term": "思い出",
+      "wordId": "n4_w1037"
+    },
+    {
+      "index": 56,
+      "term": "おもちゃ",
+      "wordId": "n3_w5846"
+    },
+    {
+      "index": 57,
+      "term": "お礼",
+      "wordId": "n4_w1234"
+    },
+    {
+      "index": 58,
+      "term": "海外旅行",
+      "wordId": "n3_w5847"
+    },
+    {
+      "index": 59,
+      "term": "香り",
+      "wordId": "n3_w1961"
+    },
+    {
+      "index": 60,
+      "term": "かかと",
+      "wordId": "n3_w5848"
+    },
+    {
+      "index": 61,
+      "term": "かぎ",
+      "wordId": "n3_w5849"
+    },
+    {
+      "index": 62,
+      "term": "各駅停車",
+      "wordId": "n3_w5850"
+    },
+    {
+      "index": 63,
+      "term": "傘立て",
+      "wordId": "n3_w5851"
+    },
+    {
+      "index": 64,
+      "term": "家庭教師",
+      "wordId": "n3_w5852"
+    },
+    {
+      "index": 65,
+      "term": "金持ち",
+      "wordId": "n3_w1897"
+    },
+    {
+      "index": 66,
+      "term": "かばん",
+      "wordId": "n5_w0505"
+    },
+    {
+      "index": 67,
+      "term": "代わり",
+      "wordId": "n4_w1202"
+    },
+    {
+      "index": 68,
+      "term": "かんきせん",
+      "wordId": "n3_w5853"
+    },
+    {
+      "index": 69,
+      "term": "環境問題",
+      "wordId": "n3_w5854"
+    },
+    {
+      "index": 70,
+      "term": "缶コーヒー",
+      "wordId": "n3_w5855"
+    },
+    {
+      "index": 71,
+      "term": "がっかり（する）",
+      "wordId": "n3_w5856"
+    },
+    {
+      "index": 72,
+      "term": "黄色信号",
+      "wordId": "n3_w5857"
+    },
+    {
+      "index": 73,
+      "term": "木の実",
+      "wordId": "n3_w5858"
+    },
+    {
+      "index": 74,
+      "term": "決まり",
+      "wordId": "n3_w1922"
+    },
+    {
+      "index": 75,
+      "term": "くせ",
+      "wordId": "n3_w5859"
+    },
+    {
+      "index": 76,
+      "term": "車いす",
+      "wordId": "n3_w5860"
+    },
+    {
+      "index": 77,
+      "term": "携帯電話",
+      "wordId": "n4_w1360"
+    },
+    {
+      "index": 78,
+      "term": "けが",
+      "wordId": "n3_w5861"
+    },
+    {
+      "index": 79,
+      "term": "消しゴム",
+      "wordId": "n5_w0161"
+    },
+    {
+      "index": 80,
+      "term": "けち",
+      "wordId": "n3_w1619"
+    },
+    {
+      "index": 81,
+      "term": "原稿用紙",
+      "wordId": "n3_w5862"
+    },
+    {
+      "index": 82,
+      "term": "交換留学",
+      "wordId": "n3_w5863"
+    },
+    {
+      "index": 83,
+      "term": "高速道路",
+      "wordId": "n3_w3691"
+    },
+    {
+      "index": 84,
+      "term": "交通事故",
+      "wordId": "n3_w5864"
+    },
+    {
+      "index": 85,
+      "term": "言葉遊び",
+      "wordId": "n3_w5865"
+    },
+    {
+      "index": 86,
+      "term": "言葉づかい",
+      "wordId": "n3_w5866"
+    },
+    {
+      "index": 87,
+      "term": "子ども時代",
+      "wordId": "n3_w5867"
+    },
+    {
+      "index": 88,
+      "term": "この間",
+      "wordId": "n3_w5868"
+    },
+    {
+      "index": 89,
+      "term": "木の葉",
+      "wordId": "n3_w5869"
+    },
+    {
+      "index": 90,
+      "term": "この前",
+      "wordId": "n3_w5870"
+    },
+    {
+      "index": 91,
+      "term": "ごみ",
+      "wordId": "n3_w5871"
+    },
+    {
+      "index": 92,
+      "term": "ごみ箱",
+      "wordId": "n5_w0667"
+    },
+    {
+      "index": 93,
+      "term": "さしみ",
+      "wordId": "n3_w5872"
+    },
+    {
+      "index": 94,
+      "term": "さっき",
+      "wordId": "n3_w5873"
+    },
+    {
+      "index": 95,
+      "term": "しみ",
+      "wordId": "n3_w5874"
+    },
+    {
+      "index": 96,
+      "term": "締め切り／締切り",
+      "wordId": "n3_w5875"
+    },
+    {
+      "index": 97,
+      "term": "春夏秋冬",
+      "wordId": "n3_w5876"
+    },
+    {
+      "index": 98,
+      "term": "消費期限",
+      "wordId": "n3_w5877"
+    },
+    {
+      "index": 99,
+      "term": "証明写真",
+      "wordId": "n3_w5878"
+    }
+  ],
+  "day10": [
+    {
+      "index": 0,
+      "term": "知り合い",
+      "wordId": "n3_w5879"
+    },
+    {
+      "index": 1,
+      "term": "新入社員",
+      "wordId": "n3_w5880"
+    },
+    {
+      "index": 2,
+      "term": "自分自身",
+      "wordId": "n3_w5881"
+    },
+    {
+      "index": 3,
+      "term": "炊飯器",
+      "wordId": "n3_w5882"
+    },
+    {
+      "index": 4,
+      "term": "すし",
+      "wordId": "n3_w5883"
+    },
+    {
+      "index": 5,
+      "term": "全て",
+      "wordId": "n3_w2152"
+    },
+    {
+      "index": 6,
+      "term": "生活習慣",
+      "wordId": "n3_w5884"
+    },
+    {
+      "index": 7,
+      "term": "生年月日",
+      "wordId": "n3_w5885"
+    },
+    {
+      "index": 8,
+      "term": "専門学校",
+      "wordId": "n3_w5886"
+    },
+    {
+      "index": 9,
+      "term": "卒業論文",
+      "wordId": "n3_w5887"
+    },
+    {
+      "index": 10,
+      "term": "そで",
+      "wordId": "n3_w5888"
+    },
+    {
+      "index": 11,
+      "term": "それぞれ",
+      "wordId": "n3_w1658"
+    },
+    {
+      "index": 12,
+      "term": "ぞうきん",
+      "wordId": "n3_w5889"
+    },
+    {
+      "index": 13,
+      "term": "たんす",
+      "wordId": "n3_w5890"
+    },
+    {
+      "index": 14,
+      "term": "段ボール／ダンボール",
+      "wordId": "n3_w5891"
+    },
+    {
+      "index": 15,
+      "term": "近く",
+      "wordId": "n5_w0380"
+    },
+    {
+      "index": 16,
+      "term": "続き",
+      "wordId": "n3_w2166"
+    },
+    {
+      "index": 17,
+      "term": "つめ",
+      "wordId": "n3_w5892"
+    },
+    {
+      "index": 18,
+      "term": "天気予報",
+      "wordId": "n3_w5893"
+    },
+    {
+      "index": 19,
+      "term": "電子レンジ",
+      "wordId": "n4_w1356"
+    },
+    {
+      "index": 20,
+      "term": "とうふ",
+      "wordId": "n3_w5894"
+    },
+    {
+      "index": 21,
+      "term": "通り",
+      "wordId": "n3_w3690"
+    },
+    {
+      "index": 22,
+      "term": "年寄り",
+      "wordId": "n3_w5895"
+    },
+    {
+      "index": 23,
+      "term": "流れ",
+      "wordId": "n3_w2761"
+    },
+    {
+      "index": 24,
+      "term": "夏祭り",
+      "wordId": "n3_w5896"
+    },
+    {
+      "index": 25,
+      "term": "夏休み",
+      "wordId": "n3_w5897"
+    },
+    {
+      "index": 26,
+      "term": "斜め",
+      "wordId": "n3_w5898"
+    },
+    {
+      "index": 27,
+      "term": "生ごみ",
+      "wordId": "n3_w5899"
+    },
+    {
+      "index": 28,
+      "term": "悩み",
+      "wordId": "n3_w2763"
+    },
+    {
+      "index": 29,
+      "term": "匂い",
+      "wordId": "n5_w0641"
+    },
+    {
+      "index": 30,
+      "term": "入学祝い",
+      "wordId": "n3_w5900"
+    },
+    {
+      "index": 31,
+      "term": "人間関係",
+      "wordId": "n3_w5901"
+    },
+    {
+      "index": 32,
+      "term": "にんじん",
+      "wordId": "n3_w5902"
+    },
+    {
+      "index": 33,
+      "term": "のど",
+      "wordId": "n3_w5903"
+    },
+    {
+      "index": 34,
+      "term": "のり",
+      "wordId": "n5_w0767"
+    },
+    {
+      "index": 35,
+      "term": "乗り降り（する）",
+      "wordId": "n3_w5904"
+    },
+    {
+      "index": 36,
+      "term": "乗り換え",
+      "wordId": "n3_w3487"
+    },
+    {
+      "index": 37,
+      "term": "はさみ",
+      "wordId": "n5_w0765"
+    },
+    {
+      "index": 38,
+      "term": "はじめ",
+      "wordId": "n3_w5905"
+    },
+    {
+      "index": 39,
+      "term": "バス停",
+      "wordId": "n3_w5906"
+    },
+    {
+      "index": 40,
+      "term": "外れ",
+      "wordId": "n3_w5907"
+    },
+    {
+      "index": 41,
+      "term": "葉っぱ",
+      "wordId": "n3_w5908"
+    },
+    {
+      "index": 42,
+      "term": "話し声",
+      "wordId": "n3_w5909"
+    },
+    {
+      "index": 43,
+      "term": "早起き（する）",
+      "wordId": "n3_w5910"
+    },
+    {
+      "index": 44,
+      "term": "はんこ",
+      "wordId": "n3_w5911"
+    },
+    {
+      "index": 45,
+      "term": "ばら",
+      "wordId": "n3_w5912"
+    },
+    {
+      "index": 46,
+      "term": "引き出し",
+      "wordId": "n3_w5913"
+    },
+    {
+      "index": 47,
+      "term": "ひざ",
+      "wordId": "n3_w5914"
+    },
+    {
+      "index": 48,
+      "term": "久しぶり",
+      "wordId": "n3_w5915"
+    },
+    {
+      "index": 49,
+      "term": "左利き",
+      "wordId": "n3_w5916"
+    },
+    {
+      "index": 50,
+      "term": "一人暮らし",
+      "wordId": "n3_w5917"
+    },
+    {
+      "index": 51,
+      "term": "昼ごろ",
+      "wordId": "n3_w5918"
+    },
+    {
+      "index": 52,
+      "term": "ファッション誌",
+      "wordId": "n3_w5919"
+    },
+    {
+      "index": 53,
+      "term": "振り込み／振込み",
+      "wordId": "n3_w5920"
+    },
+    {
+      "index": 54,
+      "term": "ふるさと",
+      "wordId": "n3_w5921"
+    },
+    {
+      "index": 55,
+      "term": "包丁",
+      "wordId": "n3_w5922"
+    },
+    {
+      "index": 56,
+      "term": "ほほ",
+      "wordId": "n3_w5923"
+    },
+    {
+      "index": 57,
+      "term": "祭り",
+      "wordId": "n3_w4542"
+    },
+    {
+      "index": 58,
+      "term": "周り",
+      "wordId": "n5_w0692"
+    },
+    {
+      "index": 59,
+      "term": "真ん中",
+      "wordId": "n5_w0690"
+    },
+    {
+      "index": 60,
+      "term": "右利き",
+      "wordId": "n3_w5924"
+    },
+    {
+      "index": 61,
+      "term": "みそ汁",
+      "wordId": "n3_w5925"
+    },
+    {
+      "index": 62,
+      "term": "向こう",
+      "wordId": "n5_w0691"
+    },
+    {
+      "index": 63,
+      "term": "むだ",
+      "wordId": "n3_w5926"
+    },
+    {
+      "index": 64,
+      "term": "目覚まし時計",
+      "wordId": "n3_w5927"
+    },
+    {
+      "index": 65,
+      "term": "申し込み／申込み",
+      "wordId": "n3_w5928"
+    },
+    {
+      "index": 66,
+      "term": "焼き魚",
+      "wordId": "n3_w5929"
+    },
+    {
+      "index": 67,
+      "term": "焼きそば",
+      "wordId": "n3_w5930"
+    },
+    {
+      "index": 68,
+      "term": "山登り",
+      "wordId": "n3_w5931"
+    },
+    {
+      "index": 69,
+      "term": "夕べ",
+      "wordId": "n3_w2430"
+    },
+    {
+      "index": 70,
+      "term": "夕焼け",
+      "wordId": "n3_w5932"
+    },
+    {
+      "index": 71,
+      "term": "汚れ",
+      "wordId": "n3_w5933"
+    },
+    {
+      "index": 72,
+      "term": "留守番電話",
+      "wordId": "n3_w5934"
+    },
+    {
+      "index": 73,
+      "term": "わが家",
+      "wordId": "n3_w5935"
+    },
+    {
+      "index": 74,
+      "term": "わけ",
+      "wordId": "n3_w5936"
+    },
+    {
+      "index": 75,
+      "term": "あきらめる",
+      "wordId": "n3_w5937"
+    },
+    {
+      "index": 76,
+      "term": "飽きる",
+      "wordId": "n3_w2377"
+    },
+    {
+      "index": 77,
+      "term": "空く",
+      "wordId": "n4_w0853"
+    },
+    {
+      "index": 78,
+      "term": "空ける",
+      "wordId": "n3_w5938"
+    },
+    {
+      "index": 79,
+      "term": "あこがれる",
+      "wordId": "n3_w5939"
+    },
+    {
+      "index": 80,
+      "term": "預ける",
+      "wordId": "n4_w0912"
+    },
+    {
+      "index": 81,
+      "term": "与える",
+      "wordId": "n3_w2706"
+    },
+    {
+      "index": 82,
+      "term": "温める",
+      "wordId": "n3_w5235"
+    },
+    {
+      "index": 83,
+      "term": "当たる",
+      "wordId": "n3_w2707"
+    },
+    {
+      "index": 84,
+      "term": "扱う",
+      "wordId": "n3_w1529"
+    },
+    {
+      "index": 85,
+      "term": "集まる",
+      "wordId": "n5_w0209"
+    },
+    {
+      "index": 86,
+      "term": "集める",
+      "wordId": "n3_w5197"
+    },
+    {
+      "index": 87,
+      "term": "あふれる",
+      "wordId": "n3_w5940"
+    },
+    {
+      "index": 88,
+      "term": "余る",
+      "wordId": "n3_w5941"
+    },
+    {
+      "index": 89,
+      "term": "編む",
+      "wordId": "n3_w5942"
+    },
+    {
+      "index": 90,
+      "term": "謝る",
+      "wordId": "n4_w0881"
+    },
+    {
+      "index": 91,
+      "term": "表す",
+      "wordId": "n3_w2709"
+    },
+    {
+      "index": 92,
+      "term": "表れる",
+      "wordId": "n3_w5943"
+    },
+    {
+      "index": 93,
+      "term": "現れる",
+      "wordId": "n3_w2708"
+    },
+    {
+      "index": 94,
+      "term": "慌てる",
+      "wordId": "n3_w3705"
+    },
+    {
+      "index": 95,
+      "term": "怒る",
+      "wordId": "n5_w0182"
+    },
+    {
+      "index": 96,
+      "term": "急ぐ",
+      "wordId": "n4_w1018"
+    },
+    {
+      "index": 97,
+      "term": "抱く",
+      "wordId": "n3_w2373"
+    },
+    {
+      "index": 98,
+      "term": "痛む",
+      "wordId": "n3_w5944"
+    },
+    {
+      "index": 99,
+      "term": "居る",
+      "wordId": "n3_w1874"
+    },
+    {
+      "index": 100,
+      "term": "要る",
+      "wordId": "n5_w0396"
+    }
+  ],
+  "day11": [
+    {
+      "index": 0,
+      "term": "植える",
+      "wordId": "n3_w1482"
+    },
+    {
+      "index": 1,
+      "term": "うかがう",
+      "wordId": "n3_w5945"
+    },
+    {
+      "index": 2,
+      "term": "浮く",
+      "wordId": "n3_w3535"
+    },
+    {
+      "index": 3,
+      "term": "受ける",
+      "wordId": "n4_w0916"
+    },
+    {
+      "index": 4,
+      "term": "疑う",
+      "wordId": "n4_w1100"
+    },
+    {
+      "index": 5,
+      "term": "打つ",
+      "wordId": "n3_w2174"
+    },
+    {
+      "index": 6,
+      "term": "映る",
+      "wordId": "n3_w1513"
+    },
+    {
+      "index": 7,
+      "term": "移る",
+      "wordId": "n3_w3018"
+    },
+    {
+      "index": 8,
+      "term": "写る",
+      "wordId": "n3_w5946"
+    },
+    {
+      "index": 9,
+      "term": "埋める",
+      "wordId": "n3_w1474"
+    },
+    {
+      "index": 10,
+      "term": "描く",
+      "wordId": "n3_w3788"
+    },
+    {
+      "index": 11,
+      "term": "選ぶ",
+      "wordId": "n5_w0259"
+    },
+    {
+      "index": 12,
+      "term": "置く",
+      "wordId": "n5_w0556"
+    },
+    {
+      "index": 13,
+      "term": "送る",
+      "wordId": "n5_w0568"
+    },
+    {
+      "index": 14,
+      "term": "贈る",
+      "wordId": "n4_w1097"
+    },
+    {
+      "index": 15,
+      "term": "遅れる",
+      "wordId": "n5_w0327"
+    },
+    {
+      "index": 16,
+      "term": "行う",
+      "wordId": "n3_w1561"
+    },
+    {
+      "index": 17,
+      "term": "抑える",
+      "wordId": "n3_w4878"
+    },
+    {
+      "index": 18,
+      "term": "押す",
+      "wordId": "n5_w0512"
+    },
+    {
+      "index": 19,
+      "term": "落ちる",
+      "wordId": "n5_w0284"
+    },
+    {
+      "index": 20,
+      "term": "落とす",
+      "wordId": "n5_w0206"
+    },
+    {
+      "index": 21,
+      "term": "踊る",
+      "wordId": "n3_w1495"
+    },
+    {
+      "index": 22,
+      "term": "驚く",
+      "wordId": "n4_w0908"
+    },
+    {
+      "index": 23,
+      "term": "覚える",
+      "wordId": "n5_w0448"
+    },
+    {
+      "index": 24,
+      "term": "おぼれる",
+      "wordId": "n3_w5947"
+    },
+    {
+      "index": 25,
+      "term": "折る",
+      "wordId": "n4_w1391"
+    },
+    {
+      "index": 26,
+      "term": "折れる",
+      "wordId": "n4_w1390"
+    },
+    {
+      "index": 27,
+      "term": "下ろす",
+      "wordId": "n3_w4117"
+    },
+    {
+      "index": 28,
+      "term": "飼う",
+      "wordId": "n4_w1346"
+    },
+    {
+      "index": 29,
+      "term": "返す",
+      "wordId": "n5_w0257"
+    },
+    {
+      "index": 30,
+      "term": "替える",
+      "wordId": "n4_w0936"
+    },
+    {
+      "index": 31,
+      "term": "換える",
+      "wordId": "n3_w1842"
+    },
+    {
+      "index": 32,
+      "term": "変える",
+      "wordId": "n5_w0258"
+    },
+    {
+      "index": 33,
+      "term": "かがやく",
+      "wordId": "n3_w5948"
+    },
+    {
+      "index": 34,
+      "term": "かかる",
+      "wordId": "n3_w5949"
+    },
+    {
+      "index": 35,
+      "term": "関わる",
+      "wordId": "n3_w2714"
+    },
+    {
+      "index": 36,
+      "term": "隠す",
+      "wordId": "n3_w1515"
+    },
+    {
+      "index": 37,
+      "term": "かける",
+      "wordId": "n5_w0229"
+    },
+    {
+      "index": 38,
+      "term": "駆ける",
+      "wordId": "n3_w5950"
+    },
+    {
+      "index": 39,
+      "term": "囲む",
+      "wordId": "n3_w1759"
+    },
+    {
+      "index": 40,
+      "term": "重ねる",
+      "wordId": "n3_w5244"
+    },
+    {
+      "index": 41,
+      "term": "飾る",
+      "wordId": "n4_w1169"
+    },
+    {
+      "index": 42,
+      "term": "貸す",
+      "wordId": "n5_w0595"
+    },
+    {
+      "index": 43,
+      "term": "稼ぐ",
+      "wordId": "n3_w2711"
+    },
+    {
+      "index": 44,
+      "term": "片付ける",
+      "wordId": "n3_w5240"
+    },
+    {
+      "index": 45,
+      "term": "固まる",
+      "wordId": "n3_w1477"
+    },
+    {
+      "index": 46,
+      "term": "勝つ",
+      "wordId": "n4_w0880"
+    },
+    {
+      "index": 47,
+      "term": "被る",
+      "wordId": "n3_w3656"
+    },
+    {
+      "index": 48,
+      "term": "構う",
+      "wordId": "n3_w1516"
+    },
+    {
+      "index": 49,
+      "term": "通う",
+      "wordId": "n3_w3119"
+    },
+    {
+      "index": 50,
+      "term": "借りる",
+      "wordId": "n5_w0593"
+    },
+    {
+      "index": 51,
+      "term": "枯れる",
+      "wordId": "n3_w3120"
+    },
+    {
+      "index": 52,
+      "term": "乾く",
+      "wordId": "n4_w1122"
+    },
+    {
+      "index": 53,
+      "term": "変わる",
+      "wordId": "n5_w0290"
+    },
+    {
+      "index": 54,
+      "term": "頑張る",
+      "wordId": "n3_w5209"
+    },
+    {
+      "index": 55,
+      "term": "聴く",
+      "wordId": "n3_w4871"
+    },
+    {
+      "index": 56,
+      "term": "気付く",
+      "wordId": "n3_w2722"
+    },
+    {
+      "index": 57,
+      "term": "決める",
+      "wordId": "n5_w0331"
+    },
+    {
+      "index": 58,
+      "term": "嫌う",
+      "wordId": "n3_w3985"
+    },
+    {
+      "index": 59,
+      "term": "切る",
+      "wordId": "n5_w0557"
+    },
+    {
+      "index": 60,
+      "term": "着る",
+      "wordId": "n5_w0598"
+    },
+    {
+      "index": 61,
+      "term": "くたびれる",
+      "wordId": "n3_w5951"
+    },
+    {
+      "index": 62,
+      "term": "配る",
+      "wordId": "n3_w2723"
+    },
+    {
+      "index": 63,
+      "term": "組む",
+      "wordId": "n3_w5245"
+    },
+    {
+      "index": 64,
+      "term": "曇る",
+      "wordId": "n4_w1059"
+    },
+    {
+      "index": 65,
+      "term": "比べる",
+      "wordId": "n3_w5202"
+    },
+    {
+      "index": 66,
+      "term": "加える",
+      "wordId": "n3_w2724"
+    },
+    {
+      "index": 67,
+      "term": "消す",
+      "wordId": "n5_w0575"
+    },
+    {
+      "index": 68,
+      "term": "越える",
+      "wordId": "n3_w2728"
+    },
+    {
+      "index": 69,
+      "term": "超える",
+      "wordId": "n3_w2729"
+    },
+    {
+      "index": 70,
+      "term": "凍る",
+      "wordId": "n3_w2730"
+    },
+    {
+      "index": 71,
+      "term": "こぐ",
+      "wordId": "n3_w5952"
+    },
+    {
+      "index": 72,
+      "term": "断る",
+      "wordId": "n4_w0906"
+    },
+    {
+      "index": 73,
+      "term": "困る",
+      "wordId": "n5_w0261"
+    },
+    {
+      "index": 74,
+      "term": "混む",
+      "wordId": "n4_w0834"
+    },
+    {
+      "index": 75,
+      "term": "込む",
+      "wordId": "n4_w1154"
+    },
+    {
+      "index": 76,
+      "term": "転ぶ",
+      "wordId": "n4_w1171"
+    },
+    {
+      "index": 77,
+      "term": "壊れる",
+      "wordId": "n4_w1075"
+    },
+    {
+      "index": 78,
+      "term": "探す",
+      "wordId": "n5_w0357"
+    },
+    {
+      "index": 79,
+      "term": "逆らう",
+      "wordId": "n3_w4917"
+    },
+    {
+      "index": 80,
+      "term": "咲く",
+      "wordId": "n4_w1336"
+    },
+    {
+      "index": 81,
+      "term": "叫ぶ",
+      "wordId": "n3_w3213"
+    },
+    {
+      "index": 82,
+      "term": "指す",
+      "wordId": "n3_w3216"
+    },
+    {
+      "index": 83,
+      "term": "誘う",
+      "wordId": "n4_w1434"
+    },
+    {
+      "index": 84,
+      "term": "冷める",
+      "wordId": "n3_w2866"
+    },
+    {
+      "index": 85,
+      "term": "覚める",
+      "wordId": "n5_w0791"
+    },
+    {
+      "index": 86,
+      "term": "騒ぐ",
+      "wordId": "n3_w2816"
+    },
+    {
+      "index": 87,
+      "term": "触る",
+      "wordId": "n4_w1080"
+    },
+    {
+      "index": 88,
+      "term": "沈む",
+      "wordId": "n3_w3221"
+    },
+    {
+      "index": 89,
+      "term": "従う",
+      "wordId": "n3_w3578"
+    },
+    {
+      "index": 90,
+      "term": "支払う",
+      "wordId": "n3_w3327"
+    },
+    {
+      "index": 91,
+      "term": "しぼる",
+      "wordId": "n3_w5953"
+    },
+    {
+      "index": 92,
+      "term": "しまう",
+      "wordId": "n3_w1636"
+    },
+    {
+      "index": 93,
+      "term": "示す",
+      "wordId": "n3_w2820"
+    },
+    {
+      "index": 94,
+      "term": "締める",
+      "wordId": "n3_w2854"
+    },
+    {
+      "index": 95,
+      "term": "しゃべる",
+      "wordId": "n3_w1639"
+    },
+    {
+      "index": 96,
+      "term": "調べる",
+      "wordId": "n3_w5203"
+    },
+    {
+      "index": 97,
+      "term": "信じる",
+      "wordId": "n4_w1042"
+    },
+    {
+      "index": 98,
+      "term": "吸う",
+      "wordId": "n3_w3564"
+    },
+    {
+      "index": 99,
+      "term": "過ぎる",
+      "wordId": "n3_w3230"
+    }
+  ],
+  "day12": [
+    {
+      "index": 0,
+      "term": "過ごす",
+      "wordId": "n3_w4886"
+    },
+    {
+      "index": 1,
+      "term": "進む",
+      "wordId": "n4_w1160"
+    },
+    {
+      "index": 2,
+      "term": "勧める",
+      "wordId": "n3_w2823"
+    },
+    {
+      "index": 3,
+      "term": "捨てる",
+      "wordId": "n4_w0854"
+    },
+    {
+      "index": 4,
+      "term": "すべる",
+      "wordId": "n3_w5954"
+    },
+    {
+      "index": 5,
+      "term": "済む",
+      "wordId": "n3_w2824"
+    },
+    {
+      "index": 6,
+      "term": "注ぐ",
+      "wordId": "n3_w3532"
+    },
+    {
+      "index": 7,
+      "term": "育つ",
+      "wordId": "n4_w0905"
+    },
+    {
+      "index": 8,
+      "term": "倒れる",
+      "wordId": "n4_w1167"
+    },
+    {
+      "index": 9,
+      "term": "確かめる",
+      "wordId": "n3_w5204"
+    },
+    {
+      "index": 10,
+      "term": "足す",
+      "wordId": "n3_w5955"
+    },
+    {
+      "index": 11,
+      "term": "助ける",
+      "wordId": "n5_w0232"
+    },
+    {
+      "index": 12,
+      "term": "尋ねる",
+      "wordId": "n4_w1394"
+    },
+    {
+      "index": 13,
+      "term": "戦う",
+      "wordId": "n3_w2835"
+    },
+    {
+      "index": 14,
+      "term": "叩く",
+      "wordId": "n4_w1137"
+    },
+    {
+      "index": 15,
+      "term": "たたむ",
+      "wordId": "n3_w5956"
+    },
+    {
+      "index": 16,
+      "term": "建つ",
+      "wordId": "n3_w2838"
+    },
+    {
+      "index": 17,
+      "term": "経つ",
+      "wordId": "n3_w2837"
+    },
+    {
+      "index": 18,
+      "term": "建てる",
+      "wordId": "n3_w2839"
+    },
+    {
+      "index": 19,
+      "term": "楽しむ",
+      "wordId": "n3_w2856"
+    },
+    {
+      "index": 20,
+      "term": "頼む",
+      "wordId": "n5_w0292"
+    },
+    {
+      "index": 21,
+      "term": "溜まる",
+      "wordId": "n3_w2844"
+    },
+    {
+      "index": 22,
+      "term": "貯める",
+      "wordId": "n3_w2843"
+    },
+    {
+      "index": 23,
+      "term": "頼る",
+      "wordId": "n3_w2569"
+    },
+    {
+      "index": 24,
+      "term": "黙る",
+      "wordId": "n3_w2840"
+    },
+    {
+      "index": 25,
+      "term": "違う",
+      "wordId": "n5_w0084"
+    },
+    {
+      "index": 26,
+      "term": "捕まえる",
+      "wordId": "n3_w2576"
+    },
+    {
+      "index": 27,
+      "term": "つかむ",
+      "wordId": "n3_w5957"
+    },
+    {
+      "index": 28,
+      "term": "疲れる",
+      "wordId": "n4_w0811"
+    },
+    {
+      "index": 29,
+      "term": "付く",
+      "wordId": "n4_w1405"
+    },
+    {
+      "index": 30,
+      "term": "着く",
+      "wordId": "n3_w2860"
+    },
+    {
+      "index": 31,
+      "term": "付ける",
+      "wordId": "n4_w1404"
+    },
+    {
+      "index": 32,
+      "term": "伝える",
+      "wordId": "n3_w5200"
+    },
+    {
+      "index": 33,
+      "term": "続く",
+      "wordId": "n4_w0956"
+    },
+    {
+      "index": 34,
+      "term": "包む",
+      "wordId": "n5_w0155"
+    },
+    {
+      "index": 35,
+      "term": "勤める",
+      "wordId": "n3_w2862"
+    },
+    {
+      "index": 36,
+      "term": "務める",
+      "wordId": "n3_w4912"
+    },
+    {
+      "index": 37,
+      "term": "連れる",
+      "wordId": "n3_w2581"
+    },
+    {
+      "index": 38,
+      "term": "手伝う",
+      "wordId": "n5_w0260"
+    },
+    {
+      "index": 39,
+      "term": "出かける",
+      "wordId": "n3_w5958"
+    },
+    {
+      "index": 40,
+      "term": "通す",
+      "wordId": "n4_w1140"
+    },
+    {
+      "index": 41,
+      "term": "通る",
+      "wordId": "n4_w1131"
+    },
+    {
+      "index": 42,
+      "term": "解く",
+      "wordId": "n3_w3529"
+    },
+    {
+      "index": 43,
+      "term": "溶ける",
+      "wordId": "n3_w2583"
+    },
+    {
+      "index": 44,
+      "term": "届く",
+      "wordId": "n3_w5199"
+    },
+    {
+      "index": 45,
+      "term": "届ける",
+      "wordId": "n3_w5198"
+    },
+    {
+      "index": 46,
+      "term": "飛ぶ",
+      "wordId": "n5_w0539"
+    },
+    {
+      "index": 47,
+      "term": "泊まる",
+      "wordId": "n4_w1436"
+    },
+    {
+      "index": 48,
+      "term": "止まる",
+      "wordId": "n5_w0528"
+    },
+    {
+      "index": 49,
+      "term": "停める",
+      "wordId": "n3_w5959"
+    },
+    {
+      "index": 50,
+      "term": "止める",
+      "wordId": "n4_w1017"
+    },
+    {
+      "index": 51,
+      "term": "採る",
+      "wordId": "n3_w5960"
+    },
+    {
+      "index": 52,
+      "term": "撮る",
+      "wordId": "n5_w0330"
+    },
+    {
+      "index": 53,
+      "term": "怒鳴る",
+      "wordId": "n3_w5961"
+    },
+    {
+      "index": 54,
+      "term": "直す",
+      "wordId": "n4_w0992"
+    },
+    {
+      "index": 55,
+      "term": "治す",
+      "wordId": "n4_w1296"
+    },
+    {
+      "index": 56,
+      "term": "直る",
+      "wordId": "n4_w0971"
+    },
+    {
+      "index": 57,
+      "term": "治る",
+      "wordId": "n4_w1294"
+    },
+    {
+      "index": 58,
+      "term": "泣く",
+      "wordId": "n5_w0210"
+    },
+    {
+      "index": 59,
+      "term": "なぐさめる",
+      "wordId": "n3_w5962"
+    },
+    {
+      "index": 60,
+      "term": "なくす",
+      "wordId": "n3_w5963"
+    },
+    {
+      "index": 61,
+      "term": "投げる",
+      "wordId": "n4_w1123"
+    },
+    {
+      "index": 62,
+      "term": "悩む",
+      "wordId": "n3_w2897"
+    },
+    {
+      "index": 63,
+      "term": "習う",
+      "wordId": "n5_w0590"
+    },
+    {
+      "index": 64,
+      "term": "並ぶ",
+      "wordId": "n3_w5242"
+    },
+    {
+      "index": 65,
+      "term": "鳴る",
+      "wordId": "n3_w2649"
+    },
+    {
+      "index": 66,
+      "term": "慣れる",
+      "wordId": "n4_w0835"
+    },
+    {
+      "index": 67,
+      "term": "似合う",
+      "wordId": "n3_w2650"
+    },
+    {
+      "index": 68,
+      "term": "握る",
+      "wordId": "n3_w1506"
+    },
+    {
+      "index": 69,
+      "term": "逃げる",
+      "wordId": "n3_w1557"
+    },
+    {
+      "index": 70,
+      "term": "似る",
+      "wordId": "n4_w0879"
+    },
+    {
+      "index": 71,
+      "term": "煮る",
+      "wordId": "n4_w1261"
+    },
+    {
+      "index": 72,
+      "term": "脱ぐ",
+      "wordId": "n5_w0599"
+    },
+    {
+      "index": 73,
+      "term": "抜ける",
+      "wordId": "n3_w1507"
+    },
+    {
+      "index": 74,
+      "term": "塗る",
+      "wordId": "n3_w1488"
+    },
+    {
+      "index": 75,
+      "term": "濡れる",
+      "wordId": "n4_w1136"
+    },
+    {
+      "index": 76,
+      "term": "願う",
+      "wordId": "n3_w1558"
+    },
+    {
+      "index": 77,
+      "term": "眠る",
+      "wordId": "n4_w1029"
+    },
+    {
+      "index": 78,
+      "term": "寝る",
+      "wordId": "n5_w0034"
+    },
+    {
+      "index": 79,
+      "term": "残す",
+      "wordId": "n4_w1432"
+    },
+    {
+      "index": 80,
+      "term": "残る",
+      "wordId": "n4_w1431"
+    },
+    {
+      "index": 81,
+      "term": "載せる",
+      "wordId": "n3_w1522"
+    },
+    {
+      "index": 82,
+      "term": "伸ばす",
+      "wordId": "n4_w0927"
+    },
+    {
+      "index": 83,
+      "term": "延ばす",
+      "wordId": "n3_w5964"
+    },
+    {
+      "index": 84,
+      "term": "伸びる",
+      "wordId": "n4_w0947"
+    },
+    {
+      "index": 85,
+      "term": "生える",
+      "wordId": "n3_w2654"
+    },
+    {
+      "index": 86,
+      "term": "測る",
+      "wordId": "n3_w1509"
+    },
+    {
+      "index": 87,
+      "term": "履く",
+      "wordId": "n5_w0600"
+    },
+    {
+      "index": 88,
+      "term": "掃く",
+      "wordId": "n3_w3659"
+    },
+    {
+      "index": 89,
+      "term": "吐く",
+      "wordId": "n3_w2899"
+    },
+    {
+      "index": 90,
+      "term": "励む",
+      "wordId": "n3_w2513"
+    },
+    {
+      "index": 91,
+      "term": "運ぶ",
+      "wordId": "n4_w1139"
+    },
+    {
+      "index": 92,
+      "term": "外す",
+      "wordId": "n3_w1534"
+    },
+    {
+      "index": 93,
+      "term": "働く",
+      "wordId": "n5_w0501"
+    },
+    {
+      "index": 94,
+      "term": "離す",
+      "wordId": "n3_w2900"
+    },
+    {
+      "index": 95,
+      "term": "払う",
+      "wordId": "n5_w0395"
+    },
+    {
+      "index": 96,
+      "term": "貼る",
+      "wordId": "n3_w2516"
+    },
+    {
+      "index": 97,
+      "term": "晴れる",
+      "wordId": "n4_w1010"
+    },
+    {
+      "index": 98,
+      "term": "冷える",
+      "wordId": "n4_w1273"
+    },
+    {
+      "index": 99,
+      "term": "光る",
+      "wordId": "n3_w2657"
+    }
+  ],
+  "day13": [
+    {
+      "index": 0,
+      "term": "引く",
+      "wordId": "n5_w0503"
+    },
+    {
+      "index": 1,
+      "term": "弾く",
+      "wordId": "n3_w5965"
+    },
+    {
+      "index": 2,
+      "term": "冷やす",
+      "wordId": "n3_w5236"
+    },
+    {
+      "index": 3,
+      "term": "拾う",
+      "wordId": "n5_w0172"
+    },
+    {
+      "index": 4,
+      "term": "広がる",
+      "wordId": "n3_w5228"
+    },
+    {
+      "index": 5,
+      "term": "増える",
+      "wordId": "n3_w5223"
+    },
+    {
+      "index": 6,
+      "term": "拭く",
+      "wordId": "n3_w3658"
+    },
+    {
+      "index": 7,
+      "term": "防ぐ",
+      "wordId": "n3_w1527"
+    },
+    {
+      "index": 8,
+      "term": "太る",
+      "wordId": "n4_w1165"
+    },
+    {
+      "index": 9,
+      "term": "踏む",
+      "wordId": "n4_w1141"
+    },
+    {
+      "index": 10,
+      "term": "降る",
+      "wordId": "n4_w0985"
+    },
+    {
+      "index": 11,
+      "term": "振る",
+      "wordId": "n3_w1535"
+    },
+    {
+      "index": 12,
+      "term": "ぶつける",
+      "wordId": "n3_w5966"
+    },
+    {
+      "index": 13,
+      "term": "減らす",
+      "wordId": "n3_w5226"
+    },
+    {
+      "index": 14,
+      "term": "減る",
+      "wordId": "n3_w5224"
+    },
+    {
+      "index": 15,
+      "term": "吠える",
+      "wordId": "n3_w2381"
+    },
+    {
+      "index": 16,
+      "term": "干す",
+      "wordId": "n3_w2518"
+    },
+    {
+      "index": 17,
+      "term": "褒める",
+      "wordId": "n4_w0907"
+    },
+    {
+      "index": 18,
+      "term": "掘る",
+      "wordId": "n3_w2519"
+    },
+    {
+      "index": 19,
+      "term": "負ける",
+      "wordId": "n4_w0904"
+    },
+    {
+      "index": 20,
+      "term": "曲げる",
+      "wordId": "n4_w1403"
+    },
+    {
+      "index": 21,
+      "term": "交ざる",
+      "wordId": "n3_w5967"
+    },
+    {
+      "index": 22,
+      "term": "混ぜる",
+      "wordId": "n4_w1267"
+    },
+    {
+      "index": 23,
+      "term": "間違う",
+      "wordId": "n4_w1430"
+    },
+    {
+      "index": 24,
+      "term": "間違える",
+      "wordId": "n4_w0837"
+    },
+    {
+      "index": 25,
+      "term": "まとめる",
+      "wordId": "n3_w5968"
+    },
+    {
+      "index": 26,
+      "term": "学ぶ",
+      "wordId": "n3_w2521"
+    },
+    {
+      "index": 27,
+      "term": "守る",
+      "wordId": "n3_w2522"
+    },
+    {
+      "index": 28,
+      "term": "迷う",
+      "wordId": "n4_w1067"
+    },
+    {
+      "index": 29,
+      "term": "回す",
+      "wordId": "n4_w1058"
+    },
+    {
+      "index": 30,
+      "term": "回る",
+      "wordId": "n4_w1031"
+    },
+    {
+      "index": 31,
+      "term": "見つける",
+      "wordId": "n4_w0991"
+    },
+    {
+      "index": 32,
+      "term": "見つめる",
+      "wordId": "n3_w4353"
+    },
+    {
+      "index": 33,
+      "term": "向かう",
+      "wordId": "n4_w1057"
+    },
+    {
+      "index": 34,
+      "term": "迎える",
+      "wordId": "n4_w1063"
+    },
+    {
+      "index": 35,
+      "term": "向く",
+      "wordId": "n3_w2670"
+    },
+    {
+      "index": 36,
+      "term": "結ぶ",
+      "wordId": "n3_w5246"
+    },
+    {
+      "index": 37,
+      "term": "申す",
+      "wordId": "n3_w5969"
+    },
+    {
+      "index": 38,
+      "term": "燃える",
+      "wordId": "n3_w2559"
+    },
+    {
+      "index": 39,
+      "term": "持つ",
+      "wordId": "n5_w0125"
+    },
+    {
+      "index": 40,
+      "term": "戻す",
+      "wordId": "n4_w1032"
+    },
+    {
+      "index": 41,
+      "term": "戻る",
+      "wordId": "n4_w1009"
+    },
+    {
+      "index": 42,
+      "term": "燃やす",
+      "wordId": "n3_w3004"
+    },
+    {
+      "index": 43,
+      "term": "焼く",
+      "wordId": "n4_w1257"
+    },
+    {
+      "index": 44,
+      "term": "訳す",
+      "wordId": "n3_w5970"
+    },
+    {
+      "index": 45,
+      "term": "破る",
+      "wordId": "n3_w2564"
+    },
+    {
+      "index": 46,
+      "term": "止む",
+      "wordId": "n3_w5971"
+    },
+    {
+      "index": 47,
+      "term": "辞める",
+      "wordId": "n3_w2565"
+    },
+    {
+      "index": 48,
+      "term": "ゆでる",
+      "wordId": "n3_w5972"
+    },
+    {
+      "index": 49,
+      "term": "許す",
+      "wordId": "n4_w1066"
+    },
+    {
+      "index": 50,
+      "term": "揺れる",
+      "wordId": "n3_w2567"
+    },
+    {
+      "index": 51,
+      "term": "酔う",
+      "wordId": "n3_w2114"
+    },
+    {
+      "index": 52,
+      "term": "汚す",
+      "wordId": "n3_w5239"
+    },
+    {
+      "index": 53,
+      "term": "汚れる",
+      "wordId": "n4_w1135"
+    },
+    {
+      "index": 54,
+      "term": "寄る",
+      "wordId": "n3_w2568"
+    },
+    {
+      "index": 55,
+      "term": "喜ぶ",
+      "wordId": "n5_w0211"
+    },
+    {
+      "index": 56,
+      "term": "わく",
+      "wordId": "n3_w5973"
+    },
+    {
+      "index": 57,
+      "term": "分ける",
+      "wordId": "n3_w3017"
+    },
+    {
+      "index": 58,
+      "term": "忘れる",
+      "wordId": "n5_w0358"
+    },
+    {
+      "index": 59,
+      "term": "渡す",
+      "wordId": "n5_w0591"
+    },
+    {
+      "index": 60,
+      "term": "渡る",
+      "wordId": "n5_w0519"
+    },
+    {
+      "index": 61,
+      "term": "笑う",
+      "wordId": "n5_w0293"
+    },
+    {
+      "index": 62,
+      "term": "割る",
+      "wordId": "n4_w1389"
+    },
+    {
+      "index": 63,
+      "term": "割れる",
+      "wordId": "n4_w1388"
+    },
+    {
+      "index": 64,
+      "term": "歩き回る",
+      "wordId": "n3_w4732"
+    },
+    {
+      "index": 65,
+      "term": "言い返す",
+      "wordId": "n3_w5974"
+    },
+    {
+      "index": 66,
+      "term": "言い出す",
+      "wordId": "n3_w4357"
+    },
+    {
+      "index": 67,
+      "term": "言い直す",
+      "wordId": "n3_w5975"
+    },
+    {
+      "index": 68,
+      "term": "受け取る",
+      "wordId": "n4_w1046"
+    },
+    {
+      "index": 69,
+      "term": "追い越す",
+      "wordId": "n3_w3110"
+    },
+    {
+      "index": 70,
+      "term": "追いつく",
+      "wordId": "n3_w3577"
+    },
+    {
+      "index": 71,
+      "term": "落ち着く",
+      "wordId": "n3_w1551"
+    },
+    {
+      "index": 72,
+      "term": "思い出す",
+      "wordId": "n4_w0993"
+    },
+    {
+      "index": 73,
+      "term": "買い替える",
+      "wordId": "n3_w5976"
+    },
+    {
+      "index": 74,
+      "term": "書き直す",
+      "wordId": "n3_w4366"
+    },
+    {
+      "index": 75,
+      "term": "かき混ぜる",
+      "wordId": "n3_w5977"
+    },
+    {
+      "index": 76,
+      "term": "かけ合う",
+      "wordId": "n3_w5978"
+    },
+    {
+      "index": 77,
+      "term": "駆け出す",
+      "wordId": "n3_w5979"
+    },
+    {
+      "index": 78,
+      "term": "かけ直す",
+      "wordId": "n3_w5980"
+    },
+    {
+      "index": 79,
+      "term": "貸し出す",
+      "wordId": "n3_w5981"
+    },
+    {
+      "index": 80,
+      "term": "語り合う",
+      "wordId": "n3_w5982"
+    },
+    {
+      "index": 81,
+      "term": "聞き取る",
+      "wordId": "n3_w4363"
+    },
+    {
+      "index": 82,
+      "term": "切り替える",
+      "wordId": "n3_w4304"
+    },
+    {
+      "index": 83,
+      "term": "組み立てる",
+      "wordId": "n3_w3365"
+    },
+    {
+      "index": 84,
+      "term": "繰り返す",
+      "wordId": "n3_w3163"
+    },
+    {
+      "index": 85,
+      "term": "締め切る",
+      "wordId": "n3_w3224"
+    },
+    {
+      "index": 86,
+      "term": "知り合う",
+      "wordId": "n3_w5983"
+    },
+    {
+      "index": 87,
+      "term": "付き合う",
+      "wordId": "n3_w2578"
+    },
+    {
+      "index": 88,
+      "term": "作り直す",
+      "wordId": "n3_w5984"
+    },
+    {
+      "index": 89,
+      "term": "通りかかる",
+      "wordId": "n3_w5985"
+    },
+    {
+      "index": 90,
+      "term": "飛び出す",
+      "wordId": "n3_w2585"
+    },
+    {
+      "index": 91,
+      "term": "取り替える",
+      "wordId": "n3_w4094"
+    },
+    {
+      "index": 92,
+      "term": "取り消す",
+      "wordId": "n4_w0911"
+    },
+    {
+      "index": 93,
+      "term": "取り込む",
+      "wordId": "n3_w5986"
+    },
+    {
+      "index": 94,
+      "term": "取り出す",
+      "wordId": "n3_w2587"
+    },
+    {
+      "index": 95,
+      "term": "飲み終わる",
+      "wordId": "n3_w5987"
+    },
+    {
+      "index": 96,
+      "term": "走り出す",
+      "wordId": "n3_w4730"
+    },
+    {
+      "index": 97,
+      "term": "話し合う",
+      "wordId": "n3_w4361"
+    },
+    {
+      "index": 98,
+      "term": "話しかける",
+      "wordId": "n3_w5988"
+    },
+    {
+      "index": 99,
+      "term": "引き受ける",
+      "wordId": "n3_w1526"
+    }
+  ],
+  "day14": [
+    {
+      "index": 0,
+      "term": "引き出す",
+      "wordId": "n4_w0884"
+    },
+    {
+      "index": 1,
+      "term": "引っ越す",
+      "wordId": "n4_w1172"
+    },
+    {
+      "index": 2,
+      "term": "引っ張る",
+      "wordId": "n3_w3619"
+    },
+    {
+      "index": 3,
+      "term": "振り込む",
+      "wordId": "n3_w3328"
+    },
+    {
+      "index": 4,
+      "term": "降り出す",
+      "wordId": "n3_w5989"
+    },
+    {
+      "index": 5,
+      "term": "待ち合わせる",
+      "wordId": "n3_w4692"
+    },
+    {
+      "index": 6,
+      "term": "向かい合う",
+      "wordId": "n3_w5990"
+    },
+    {
+      "index": 7,
+      "term": "申し込む",
+      "wordId": "n4_w0883"
+    },
+    {
+      "index": 8,
+      "term": "持ち歩く",
+      "wordId": "n3_w5991"
+    },
+    {
+      "index": 9,
+      "term": "持ち帰る",
+      "wordId": "n3_w4635"
+    },
+    {
+      "index": 10,
+      "term": "呼びかける",
+      "wordId": "n3_w4317"
+    },
+    {
+      "index": 11,
+      "term": "明るい",
+      "wordId": "n5_w0371"
+    },
+    {
+      "index": 12,
+      "term": "浅い",
+      "wordId": "n4_w0886"
+    },
+    {
+      "index": 13,
+      "term": "暖かい",
+      "wordId": "n3_w2197"
+    },
+    {
+      "index": 14,
+      "term": "温かい",
+      "wordId": "n5_w0369"
+    },
+    {
+      "index": 15,
+      "term": "新しい",
+      "wordId": "n5_w0063"
+    },
+    {
+      "index": 16,
+      "term": "暑い",
+      "wordId": "n5_w0165"
+    },
+    {
+      "index": 17,
+      "term": "熱い",
+      "wordId": "n5_w0488"
+    },
+    {
+      "index": 18,
+      "term": "厚い",
+      "wordId": "n4_w0887"
+    },
+    {
+      "index": 19,
+      "term": "危ない",
+      "wordId": "n3_w2491"
+    },
+    {
+      "index": 20,
+      "term": "甘い",
+      "wordId": "n5_w0523"
+    },
+    {
+      "index": 21,
+      "term": "あやしい",
+      "wordId": "n3_w5992"
+    },
+    {
+      "index": 22,
+      "term": "忙しい",
+      "wordId": "n5_w0245"
+    },
+    {
+      "index": 23,
+      "term": "痛い",
+      "wordId": "n4_w0952"
+    },
+    {
+      "index": 24,
+      "term": "愛しい",
+      "wordId": "n3_w5993"
+    },
+    {
+      "index": 25,
+      "term": "薄い",
+      "wordId": "n4_w0914"
+    },
+    {
+      "index": 26,
+      "term": "美しい",
+      "wordId": "n5_w0798"
+    },
+    {
+      "index": 27,
+      "term": "うらやましい",
+      "wordId": "n3_w5994"
+    },
+    {
+      "index": 28,
+      "term": "うるさい",
+      "wordId": "n3_w1591"
+    },
+    {
+      "index": 29,
+      "term": "嬉しい",
+      "wordId": "n4_w1189"
+    },
+    {
+      "index": 30,
+      "term": "偉い",
+      "wordId": "n4_w1197"
+    },
+    {
+      "index": 31,
+      "term": "美味しい",
+      "wordId": "n5_w0802"
+    },
+    {
+      "index": 32,
+      "term": "おかしい",
+      "wordId": "n3_w2768"
+    },
+    {
+      "index": 33,
+      "term": "惜しい",
+      "wordId": "n3_w5995"
+    },
+    {
+      "index": 34,
+      "term": "大人しい",
+      "wordId": "n3_w2494"
+    },
+    {
+      "index": 35,
+      "term": "面白い",
+      "wordId": "n5_w0116"
+    },
+    {
+      "index": 36,
+      "term": "硬い",
+      "wordId": "n4_w0975"
+    },
+    {
+      "index": 37,
+      "term": "悲しい",
+      "wordId": "n4_w0892"
+    },
+    {
+      "index": 38,
+      "term": "かゆい",
+      "wordId": "n3_w5996"
+    },
+    {
+      "index": 39,
+      "term": "からい",
+      "wordId": "n3_w5997"
+    },
+    {
+      "index": 40,
+      "term": "軽い",
+      "wordId": "n5_w0516"
+    },
+    {
+      "index": 41,
+      "term": "可愛い",
+      "wordId": "n5_w0799"
+    },
+    {
+      "index": 42,
+      "term": "可愛らしい",
+      "wordId": "n3_w5998"
+    },
+    {
+      "index": 43,
+      "term": "汚い",
+      "wordId": "n4_w0959"
+    },
+    {
+      "index": 44,
+      "term": "きつい",
+      "wordId": "n3_w1607"
+    },
+    {
+      "index": 45,
+      "term": "きびしい",
+      "wordId": "n3_w5999"
+    },
+    {
+      "index": 46,
+      "term": "臭い",
+      "wordId": "n3_w2038"
+    },
+    {
+      "index": 47,
+      "term": "悔しい",
+      "wordId": "n4_w1376"
+    },
+    {
+      "index": 48,
+      "term": "暗い",
+      "wordId": "n5_w0509"
+    },
+    {
+      "index": 49,
+      "term": "苦しい",
+      "wordId": "n3_w2499"
+    },
+    {
+      "index": 50,
+      "term": "詳しい",
+      "wordId": "n4_w1192"
+    },
+    {
+      "index": 51,
+      "term": "濃い",
+      "wordId": "n4_w0915"
+    },
+    {
+      "index": 52,
+      "term": "恋しい",
+      "wordId": "n3_w6000"
+    },
+    {
+      "index": 53,
+      "term": "細かい",
+      "wordId": "n4_w0913"
+    },
+    {
+      "index": 54,
+      "term": "寂しい",
+      "wordId": "n4_w0958"
+    },
+    {
+      "index": 55,
+      "term": "寒い",
+      "wordId": "n5_w0197"
+    },
+    {
+      "index": 56,
+      "term": "仕方ない",
+      "wordId": "n3_w6001"
+    },
+    {
+      "index": 57,
+      "term": "親しい",
+      "wordId": "n3_w2100"
+    },
+    {
+      "index": 58,
+      "term": "しょうがない",
+      "wordId": "n3_w6002"
+    },
+    {
+      "index": 59,
+      "term": "涼しい",
+      "wordId": "n5_w0532"
+    },
+    {
+      "index": 60,
+      "term": "すっぱい",
+      "wordId": "n3_w6003"
+    },
+    {
+      "index": 61,
+      "term": "素晴らしい",
+      "wordId": "n3_w5247"
+    },
+    {
+      "index": 62,
+      "term": "狭い",
+      "wordId": "n5_w0563"
+    },
+    {
+      "index": 63,
+      "term": "正しい",
+      "wordId": "n4_w0864"
+    },
+    {
+      "index": 64,
+      "term": "だらしない",
+      "wordId": "n3_w6004"
+    },
+    {
+      "index": 65,
+      "term": "つまらない・つまんない",
+      "wordId": "n3_w6005"
+    },
+    {
+      "index": 66,
+      "term": "無い",
+      "wordId": "n3_w6006"
+    },
+    {
+      "index": 67,
+      "term": "情けない",
+      "wordId": "n3_w6007"
+    },
+    {
+      "index": 68,
+      "term": "なつかしい",
+      "wordId": "n3_w6008"
+    },
+    {
+      "index": 69,
+      "term": "憎い",
+      "wordId": "n3_w2506"
+    },
+    {
+      "index": 70,
+      "term": "憎らしい",
+      "wordId": "n3_w6009"
+    },
+    {
+      "index": 71,
+      "term": "ぬるい",
+      "wordId": "n3_w6010"
+    },
+    {
+      "index": 72,
+      "term": "眠い",
+      "wordId": "n4_w0919"
+    },
+    {
+      "index": 73,
+      "term": "恥ずかしい",
+      "wordId": "n4_w0974"
+    },
+    {
+      "index": 74,
+      "term": "速い",
+      "wordId": "n3_w6011"
+    },
+    {
+      "index": 75,
+      "term": "早い",
+      "wordId": "n5_w0075"
+    },
+    {
+      "index": 76,
+      "term": "低い",
+      "wordId": "n5_w0543"
+    },
+    {
+      "index": 77,
+      "term": "ひどい",
+      "wordId": "n4_w1198"
+    },
+    {
+      "index": 78,
+      "term": "広い",
+      "wordId": "n5_w0313"
+    },
+    {
+      "index": 79,
+      "term": "深い",
+      "wordId": "n4_w0860"
+    },
+    {
+      "index": 80,
+      "term": "太い",
+      "wordId": "n4_w1145"
+    },
+    {
+      "index": 81,
+      "term": "欲しい",
+      "wordId": "n5_w0797"
+    },
+    {
+      "index": 82,
+      "term": "細い",
+      "wordId": "n4_w1144"
+    },
+    {
+      "index": 83,
+      "term": "細長い",
+      "wordId": "n3_w6012"
+    },
+    {
+      "index": 84,
+      "term": "貧しい",
+      "wordId": "n3_w2508"
+    },
+    {
+      "index": 85,
+      "term": "まぶしい",
+      "wordId": "n3_w2509"
+    },
+    {
+      "index": 86,
+      "term": "丸い",
+      "wordId": "n4_w1143"
+    },
+    {
+      "index": 87,
+      "term": "難しい",
+      "wordId": "n5_w0166"
+    },
+    {
+      "index": 88,
+      "term": "珍しい",
+      "wordId": "n4_w0994"
+    },
+    {
+      "index": 89,
+      "term": "申し訳ない",
+      "wordId": "n3_w6013"
+    },
+    {
+      "index": 90,
+      "term": "もったいない",
+      "wordId": "n3_w6014"
+    },
+    {
+      "index": 91,
+      "term": "易しい",
+      "wordId": "n5_w0544"
+    },
+    {
+      "index": 92,
+      "term": "優しい",
+      "wordId": "n4_w0826"
+    },
+    {
+      "index": 93,
+      "term": "柔らかい",
+      "wordId": "n4_w0995"
+    },
+    {
+      "index": 94,
+      "term": "ゆるい",
+      "wordId": "n3_w6015"
+    },
+    {
+      "index": 95,
+      "term": "若い",
+      "wordId": "n5_w0461"
+    },
+    {
+      "index": 96,
+      "term": "安全な",
+      "wordId": "n3_w6016"
+    },
+    {
+      "index": 97,
+      "term": "意外な",
+      "wordId": "n3_w6017"
+    },
+    {
+      "index": 98,
+      "term": "一般的な",
+      "wordId": "n3_w6018"
+    }
+  ],
+  "day15": [
+    {
+      "index": 0,
+      "term": "嫌な",
+      "wordId": "n3_w6019"
+    },
+    {
+      "index": 1,
+      "term": "確実な",
+      "wordId": "n3_w6020"
+    },
+    {
+      "index": 2,
+      "term": "活動的な",
+      "wordId": "n3_w6021"
+    },
+    {
+      "index": 3,
+      "term": "可能な",
+      "wordId": "n3_w6022"
+    },
+    {
+      "index": 4,
+      "term": "かわいそうな",
+      "wordId": "n3_w6023"
+    },
+    {
+      "index": 5,
+      "term": "簡単な",
+      "wordId": "n3_w6024"
+    },
+    {
+      "index": 6,
+      "term": "危険な",
+      "wordId": "n3_w6025"
+    },
+    {
+      "index": 7,
+      "term": "基礎的な",
+      "wordId": "n3_w6026"
+    },
+    {
+      "index": 8,
+      "term": "基本的な",
+      "wordId": "n3_w6027"
+    },
+    {
+      "index": 9,
+      "term": "急な",
+      "wordId": "n3_w6028"
+    },
+    {
+      "index": 10,
+      "term": "嫌いな",
+      "wordId": "n3_w6029"
+    },
+    {
+      "index": 11,
+      "term": "具体的な",
+      "wordId": "n3_w6030"
+    },
+    {
+      "index": 12,
+      "term": "経済的な",
+      "wordId": "n3_w6031"
+    },
+    {
+      "index": 13,
+      "term": "健康な",
+      "wordId": "n3_w6032"
+    },
+    {
+      "index": 14,
+      "term": "元気な",
+      "wordId": "n3_w6033"
+    },
+    {
+      "index": 15,
+      "term": "効果的な",
+      "wordId": "n3_w6034"
+    },
+    {
+      "index": 16,
+      "term": "高価な",
+      "wordId": "n3_w6035"
+    },
+    {
+      "index": 17,
+      "term": "最高な",
+      "wordId": "n3_w6036"
+    },
+    {
+      "index": 18,
+      "term": "最終的な",
+      "wordId": "n3_w6037"
+    },
+    {
+      "index": 19,
+      "term": "最低な",
+      "wordId": "n3_w6038"
+    },
+    {
+      "index": 20,
+      "term": "盛んな",
+      "wordId": "n3_w6039"
+    },
+    {
+      "index": 21,
+      "term": "様々な",
+      "wordId": "n3_w6040"
+    },
+    {
+      "index": 22,
+      "term": "残念な",
+      "wordId": "n3_w6041"
+    },
+    {
+      "index": 23,
+      "term": "幸せな",
+      "wordId": "n3_w6042"
+    },
+    {
+      "index": 24,
+      "term": "静かな",
+      "wordId": "n3_w6043"
+    },
+    {
+      "index": 25,
+      "term": "自然な",
+      "wordId": "n3_w6044"
+    },
+    {
+      "index": 26,
+      "term": "失礼な",
+      "wordId": "n3_w6045"
+    },
+    {
+      "index": 27,
+      "term": "主要な",
+      "wordId": "n3_w6046"
+    },
+    {
+      "index": 28,
+      "term": "正直な",
+      "wordId": "n3_w6047"
+    },
+    {
+      "index": 29,
+      "term": "親切な",
+      "wordId": "n3_w6048"
+    },
+    {
+      "index": 30,
+      "term": "新鮮な",
+      "wordId": "n3_w6049"
+    },
+    {
+      "index": 31,
+      "term": "慎重な",
+      "wordId": "n3_w6050"
+    },
+    {
+      "index": 32,
+      "term": "実用的な",
+      "wordId": "n3_w6051"
+    },
+    {
+      "index": 33,
+      "term": "自動的な",
+      "wordId": "n3_w6052"
+    },
+    {
+      "index": 34,
+      "term": "地味な",
+      "wordId": "n3_w6053"
+    },
+    {
+      "index": 35,
+      "term": "重大な",
+      "wordId": "n3_w6054"
+    },
+    {
+      "index": 36,
+      "term": "自由な",
+      "wordId": "n3_w6055"
+    },
+    {
+      "index": 37,
+      "term": "十分な",
+      "wordId": "n3_w6056"
+    },
+    {
+      "index": 38,
+      "term": "重要な",
+      "wordId": "n3_w6057"
+    },
+    {
+      "index": 39,
+      "term": "上品な",
+      "wordId": "n3_w6058"
+    },
+    {
+      "index": 40,
+      "term": "丈夫な",
+      "wordId": "n3_w6059"
+    },
+    {
+      "index": 41,
+      "term": "人工的な",
+      "wordId": "n3_w6060"
+    },
+    {
+      "index": 42,
+      "term": "数学的な",
+      "wordId": "n3_w6061"
+    },
+    {
+      "index": 43,
+      "term": "素敵な",
+      "wordId": "n3_w6062"
+    },
+    {
+      "index": 44,
+      "term": "清潔な",
+      "wordId": "n3_w6063"
+    },
+    {
+      "index": 45,
+      "term": "正常な",
+      "wordId": "n3_w6064"
+    },
+    {
+      "index": 46,
+      "term": "積極的な",
+      "wordId": "n3_w6065"
+    },
+    {
+      "index": 47,
+      "term": "専門的な",
+      "wordId": "n3_w6066"
+    },
+    {
+      "index": 48,
+      "term": "全体的な",
+      "wordId": "n3_w6067"
+    },
+    {
+      "index": 49,
+      "term": "相当な",
+      "wordId": "n3_w6068"
+    },
+    {
+      "index": 50,
+      "term": "退屈な",
+      "wordId": "n3_w6069"
+    },
+    {
+      "index": 51,
+      "term": "大切な",
+      "wordId": "n3_w6070"
+    },
+    {
+      "index": 52,
+      "term": "大変な",
+      "wordId": "n3_w6071"
+    },
+    {
+      "index": 53,
+      "term": "確かな",
+      "wordId": "n3_w6072"
+    },
+    {
+      "index": 54,
+      "term": "短気な",
+      "wordId": "n3_w6073"
+    },
+    {
+      "index": 55,
+      "term": "単純な",
+      "wordId": "n3_w6074"
+    },
+    {
+      "index": 56,
+      "term": "大事な",
+      "wordId": "n3_w6075"
+    },
+    {
+      "index": 57,
+      "term": "代表的な",
+      "wordId": "n3_w6076"
+    },
+    {
+      "index": 58,
+      "term": "丁寧な",
+      "wordId": "n3_w6077"
+    },
+    {
+      "index": 59,
+      "term": "当然な",
+      "wordId": "n3_w6078"
+    },
+    {
+      "index": 60,
+      "term": "得意な",
+      "wordId": "n3_w6079"
+    },
+    {
+      "index": 61,
+      "term": "特別な",
+      "wordId": "n3_w6080"
+    },
+    {
+      "index": 62,
+      "term": "苦手な",
+      "wordId": "n3_w6081"
+    },
+    {
+      "index": 63,
+      "term": "にぎやかな",
+      "wordId": "n3_w6082"
+    },
+    {
+      "index": 64,
+      "term": "熱心な",
+      "wordId": "n3_w6083"
+    },
+    {
+      "index": 65,
+      "term": "派手な",
+      "wordId": "n3_w6084"
+    },
+    {
+      "index": 66,
+      "term": "必要な",
+      "wordId": "n3_w6085"
+    },
+    {
+      "index": 67,
+      "term": "不安な",
+      "wordId": "n3_w6086"
+    },
+    {
+      "index": 68,
+      "term": "複雑な",
+      "wordId": "n3_w6087"
+    },
+    {
+      "index": 69,
+      "term": "不思議な",
+      "wordId": "n3_w6088"
+    },
+    {
+      "index": 70,
+      "term": "不便な",
+      "wordId": "n3_w6089"
+    },
+    {
+      "index": 71,
+      "term": "不要な",
+      "wordId": "n3_w6090"
+    },
+    {
+      "index": 72,
+      "term": "平気な",
+      "wordId": "n3_w6091"
+    },
+    {
+      "index": 73,
+      "term": "下手な",
+      "wordId": "n3_w6092"
+    },
+    {
+      "index": 74,
+      "term": "変な",
+      "wordId": "n3_w6093"
+    },
+    {
+      "index": 75,
+      "term": "別な",
+      "wordId": "n3_w6094"
+    },
+    {
+      "index": 76,
+      "term": "便利な",
+      "wordId": "n3_w6095"
+    },
+    {
+      "index": 77,
+      "term": "身近な",
+      "wordId": "n3_w6096"
+    },
+    {
+      "index": 78,
+      "term": "無理な",
+      "wordId": "n3_w6097"
+    },
+    {
+      "index": 79,
+      "term": "迷惑な",
+      "wordId": "n3_w6098"
+    },
+    {
+      "index": 80,
+      "term": "面倒な",
+      "wordId": "n3_w6099"
+    },
+    {
+      "index": 81,
+      "term": "有名な",
+      "wordId": "n3_w6100"
+    },
+    {
+      "index": 82,
+      "term": "楽な",
+      "wordId": "n3_w6101"
+    },
+    {
+      "index": 83,
+      "term": "立派な",
+      "wordId": "n3_w6102"
+    },
+    {
+      "index": 84,
+      "term": "相変わらず",
+      "wordId": "n3_w6103"
+    },
+    {
+      "index": 85,
+      "term": "あまり",
+      "wordId": "n5_w0141"
+    },
+    {
+      "index": 86,
+      "term": "いくらでも",
+      "wordId": "n3_w6104"
+    },
+    {
+      "index": 87,
+      "term": "一応",
+      "wordId": "n3_w2527"
+    },
+    {
+      "index": 88,
+      "term": "一度に",
+      "wordId": "n3_w2526"
+    },
+    {
+      "index": 89,
+      "term": "いつでも",
+      "wordId": "n3_w1582"
+    },
+    {
+      "index": 90,
+      "term": "いっぱい",
+      "wordId": "n3_w6105"
+    },
+    {
+      "index": 91,
+      "term": "今にも",
+      "wordId": "n3_w2529"
+    },
+    {
+      "index": 92,
+      "term": "主に",
+      "wordId": "n3_w5295"
+    },
+    {
+      "index": 93,
+      "term": "必ず",
+      "wordId": "n3_w5277"
+    },
+    {
+      "index": 94,
+      "term": "必ずしも",
+      "wordId": "n3_w2533"
+    },
+    {
+      "index": 95,
+      "term": "かなり",
+      "wordId": "n3_w5290"
+    },
+    {
+      "index": 96,
+      "term": "きちんと",
+      "wordId": "n4_w1153"
+    },
+    {
+      "index": 97,
+      "term": "きっと",
+      "wordId": "n3_w5282"
+    },
+    {
+      "index": 98,
+      "term": "偶然",
+      "wordId": "n3_w2592"
+    },
+    {
+      "index": 99,
+      "term": "結局",
+      "wordId": "n3_w2534"
+    }
+  ],
+  "day16": [
+    {
+      "index": 0,
+      "term": "結構",
+      "wordId": "n3_w6106"
+    },
+    {
+      "index": 1,
+      "term": "決して",
+      "wordId": "n3_w5286"
+    },
+    {
+      "index": 2,
+      "term": "この間",
+      "wordId": "n3_w5868"
+    },
+    {
+      "index": 3,
+      "term": "この前",
+      "wordId": "n3_w5870"
+    },
+    {
+      "index": 4,
+      "term": "先に",
+      "wordId": "n3_w6107"
+    },
+    {
+      "index": 5,
+      "term": "さっき",
+      "wordId": "n3_w5873"
+    },
+    {
+      "index": 6,
+      "term": "早速",
+      "wordId": "n3_w6108"
+    },
+    {
+      "index": 7,
+      "term": "次第に",
+      "wordId": "n4_w1157"
+    },
+    {
+      "index": 8,
+      "term": "しばらく",
+      "wordId": "n3_w2634"
+    },
+    {
+      "index": 9,
+      "term": "正直",
+      "wordId": "n4_w1419"
+    },
+    {
+      "index": 10,
+      "term": "実は",
+      "wordId": "n3_w2645"
+    },
+    {
+      "index": 11,
+      "term": "実際に",
+      "wordId": "n3_w6109"
+    },
+    {
+      "index": 12,
+      "term": "十分",
+      "wordId": "n3_w5263"
+    },
+    {
+      "index": 13,
+      "term": "すぐに",
+      "wordId": "n3_w6110"
+    },
+    {
+      "index": 14,
+      "term": "全て",
+      "wordId": "n3_w2152"
+    },
+    {
+      "index": 15,
+      "term": "ずいぶん",
+      "wordId": "n3_w6111"
+    },
+    {
+      "index": 16,
+      "term": "ずっと",
+      "wordId": "n3_w2540"
+    },
+    {
+      "index": 17,
+      "term": "せっかく",
+      "wordId": "n3_w2542"
+    },
+    {
+      "index": 18,
+      "term": "絶対",
+      "wordId": "n3_w5278"
+    },
+    {
+      "index": 19,
+      "term": "ぜひ",
+      "wordId": "n3_w2543"
+    },
+    {
+      "index": 20,
+      "term": "相当",
+      "wordId": "n3_w5291"
+    },
+    {
+      "index": 21,
+      "term": "そのまま",
+      "wordId": "n3_w1655"
+    },
+    {
+      "index": 22,
+      "term": "そんなに",
+      "wordId": "n3_w6112"
+    },
+    {
+      "index": 23,
+      "term": "たいてい",
+      "wordId": "n3_w2545"
+    },
+    {
+      "index": 24,
+      "term": "大変",
+      "wordId": "n5_w0117"
+    },
+    {
+      "index": 25,
+      "term": "互いに",
+      "wordId": "n3_w6113"
+    },
+    {
+      "index": 26,
+      "term": "確か",
+      "wordId": "n4_w0823"
+    },
+    {
+      "index": 27,
+      "term": "多少",
+      "wordId": "n3_w2173"
+    },
+    {
+      "index": 28,
+      "term": "ただ",
+      "wordId": "n3_w1664"
+    },
+    {
+      "index": 29,
+      "term": "たった",
+      "wordId": "n3_w6114"
+    },
+    {
+      "index": 30,
+      "term": "例えば",
+      "wordId": "n4_w1387"
+    },
+    {
+      "index": 31,
+      "term": "たまに",
+      "wordId": "n4_w1380"
+    },
+    {
+      "index": 32,
+      "term": "だいたい",
+      "wordId": "n3_w6115"
+    },
+    {
+      "index": 33,
+      "term": "だんだん",
+      "wordId": "n5_w0251"
+    },
+    {
+      "index": 34,
+      "term": "ちっとも",
+      "wordId": "n3_w6116"
+    },
+    {
+      "index": 35,
+      "term": "ちょうど",
+      "wordId": "n3_w6117"
+    },
+    {
+      "index": 36,
+      "term": "つい",
+      "wordId": "n3_w2548"
+    },
+    {
+      "index": 37,
+      "term": "ついに",
+      "wordId": "n3_w3057"
+    },
+    {
+      "index": 38,
+      "term": "次々",
+      "wordId": "n3_w2549"
+    },
+    {
+      "index": 39,
+      "term": "つまり",
+      "wordId": "n3_w2627"
+    },
+    {
+      "index": 40,
+      "term": "当然",
+      "wordId": "n3_w3050"
+    },
+    {
+      "index": 41,
+      "term": "とうとう",
+      "wordId": "n3_w2550"
+    },
+    {
+      "index": 42,
+      "term": "時々",
+      "wordId": "n5_w0105"
+    },
+    {
+      "index": 43,
+      "term": "特に",
+      "wordId": "n3_w5294"
+    },
+    {
+      "index": 44,
+      "term": "突然",
+      "wordId": "n4_w1378"
+    },
+    {
+      "index": 45,
+      "term": "どう",
+      "wordId": "n3_w1678"
+    },
+    {
+      "index": 46,
+      "term": "どうか",
+      "wordId": "n3_w1679"
+    },
+    {
+      "index": 47,
+      "term": "どうして",
+      "wordId": "n5_w0419"
+    },
+    {
+      "index": 48,
+      "term": "どうしても",
+      "wordId": "n3_w1680"
+    },
+    {
+      "index": 49,
+      "term": "なかなか",
+      "wordId": "n4_w0829"
+    },
+    {
+      "index": 50,
+      "term": "なぜか",
+      "wordId": "n3_w6118"
+    },
+    {
+      "index": 51,
+      "term": "何か",
+      "wordId": "n3_w1803"
+    },
+    {
+      "index": 52,
+      "term": "何も",
+      "wordId": "n3_w6119"
+    },
+    {
+      "index": 53,
+      "term": "なるべく",
+      "wordId": "n3_w2553"
+    },
+    {
+      "index": 54,
+      "term": "なるほど",
+      "wordId": "n4_w1156"
+    },
+    {
+      "index": 55,
+      "term": "初めて",
+      "wordId": "n5_w0121"
+    },
+    {
+      "index": 56,
+      "term": "非常に",
+      "wordId": "n3_w5292"
+    },
+    {
+      "index": 57,
+      "term": "別に",
+      "wordId": "n3_w3053"
+    },
+    {
+      "index": 58,
+      "term": "別々に",
+      "wordId": "n3_w6120"
+    },
+    {
+      "index": 59,
+      "term": "ほとんど",
+      "wordId": "n3_w5289"
+    },
+    {
+      "index": 60,
+      "term": "まあまあ",
+      "wordId": "n3_w6121"
+    },
+    {
+      "index": 61,
+      "term": "まず",
+      "wordId": "n5_w0374"
+    },
+    {
+      "index": 62,
+      "term": "また",
+      "wordId": "n5_w0042"
+    },
+    {
+      "index": 63,
+      "term": "全く",
+      "wordId": "n3_w5288"
+    },
+    {
+      "index": 64,
+      "term": "まるで",
+      "wordId": "n3_w2557"
+    },
+    {
+      "index": 65,
+      "term": "もう",
+      "wordId": "n5_w0028"
+    },
+    {
+      "index": 66,
+      "term": "もし",
+      "wordId": "n4_w0803"
+    },
+    {
+      "index": 67,
+      "term": "もしかしたら",
+      "wordId": "n3_w2613"
+    },
+    {
+      "index": 68,
+      "term": "もちろん",
+      "wordId": "n4_w0808"
+    },
+    {
+      "index": 69,
+      "term": "もっと",
+      "wordId": "n5_w0079"
+    },
+    {
+      "index": 70,
+      "term": "最も",
+      "wordId": "n3_w1984"
+    },
+    {
+      "index": 71,
+      "term": "やっと",
+      "wordId": "n4_w1377"
+    },
+    {
+      "index": 72,
+      "term": "やっぱり／やはり",
+      "wordId": "n3_w6122"
+    },
+    {
+      "index": 73,
+      "term": "ようこそ",
+      "wordId": "n3_w6123"
+    },
+    {
+      "index": 74,
+      "term": "ようやく",
+      "wordId": "n3_w5296"
+    },
+    {
+      "index": 75,
+      "term": "よろしく",
+      "wordId": "n3_w1742"
+    },
+    {
+      "index": 76,
+      "term": "いらいら",
+      "wordId": "n3_w1584"
+    },
+    {
+      "index": 77,
+      "term": "うっかり",
+      "wordId": "n4_w1151"
+    },
+    {
+      "index": 78,
+      "term": "うろうろ",
+      "wordId": "n3_w6124"
+    },
+    {
+      "index": 79,
+      "term": "からから",
+      "wordId": "n3_w6125"
+    },
+    {
+      "index": 80,
+      "term": "がらがら",
+      "wordId": "n3_w6126"
+    },
+    {
+      "index": 81,
+      "term": "きらきら",
+      "wordId": "n3_w6127"
+    },
+    {
+      "index": 82,
+      "term": "ぐっすり",
+      "wordId": "n4_w1150"
+    },
+    {
+      "index": 83,
+      "term": "こんこん",
+      "wordId": "n3_w6128"
+    },
+    {
+      "index": 84,
+      "term": "しっかり",
+      "wordId": "n3_w2538"
+    },
+    {
+      "index": 85,
+      "term": "すっかり",
+      "wordId": "n4_w1149"
+    },
+    {
+      "index": 86,
+      "term": "すっと",
+      "wordId": "n3_w6129"
+    },
+    {
+      "index": 87,
+      "term": "そっくり",
+      "wordId": "n3_w3067"
+    },
+    {
+      "index": 88,
+      "term": "そっと",
+      "wordId": "n3_w2544"
+    },
+    {
+      "index": 89,
+      "term": "そろそろ",
+      "wordId": "n3_w6130"
+    },
+    {
+      "index": 90,
+      "term": "だぶだぶ",
+      "wordId": "n3_w6131"
+    },
+    {
+      "index": 91,
+      "term": "ちかちか",
+      "wordId": "n3_w6132"
+    },
+    {
+      "index": 92,
+      "term": "とんとん",
+      "wordId": "n3_w6133"
+    },
+    {
+      "index": 93,
+      "term": "どきどき",
+      "wordId": "n3_w6134"
+    },
+    {
+      "index": 94,
+      "term": "どっと",
+      "wordId": "n3_w6135"
+    },
+    {
+      "index": 95,
+      "term": "どんどん",
+      "wordId": "n4_w1379"
+    },
+    {
+      "index": 96,
+      "term": "はっきり",
+      "wordId": "n4_w1155"
+    },
+    {
+      "index": 97,
+      "term": "ばらばら",
+      "wordId": "n3_w3069"
+    },
+    {
+      "index": 98,
+      "term": "びっくり",
+      "wordId": "n3_w3066"
+    },
+    {
+      "index": 99,
+      "term": "ぴったり",
+      "wordId": "n4_w1148"
+    },
+    {
+      "index": 100,
+      "term": "ふらふら",
+      "wordId": "n3_w6136"
+    }
+  ],
+  "day17": [
+    {
+      "index": 0,
+      "term": "ぺこぺこ",
+      "wordId": "n3_w6137"
+    },
+    {
+      "index": 1,
+      "term": "ぺらぺら",
+      "wordId": "n3_w6138"
+    },
+    {
+      "index": 2,
+      "term": "ゆっくり",
+      "wordId": "n5_w0106"
+    },
+    {
+      "index": 3,
+      "term": "アイスクリーム",
+      "wordId": "n3_w1565"
+    },
+    {
+      "index": 4,
+      "term": "アイディア・アイデア",
+      "wordId": "n3_w6139"
+    },
+    {
+      "index": 5,
+      "term": "アクセス（する）",
+      "wordId": "n3_w6140"
+    },
+    {
+      "index": 6,
+      "term": "アクセル",
+      "wordId": "n3_w6141"
+    },
+    {
+      "index": 7,
+      "term": "アップ（する）",
+      "wordId": "n3_w6142"
+    },
+    {
+      "index": 8,
+      "term": "アドバイス（する）",
+      "wordId": "n3_w6143"
+    },
+    {
+      "index": 9,
+      "term": "アナウンサー",
+      "wordId": "n3_w6144"
+    },
+    {
+      "index": 10,
+      "term": "アナウンス（する）",
+      "wordId": "n3_w6145"
+    },
+    {
+      "index": 11,
+      "term": "アルバイト・バイト（する）",
+      "wordId": "n3_w6146"
+    },
+    {
+      "index": 12,
+      "term": "アルバム",
+      "wordId": "n3_w1575"
+    },
+    {
+      "index": 13,
+      "term": "アレルギー",
+      "wordId": "n3_w3811"
+    },
+    {
+      "index": 14,
+      "term": "アンケート",
+      "wordId": "n3_w6147"
+    },
+    {
+      "index": 15,
+      "term": "イベント",
+      "wordId": "n3_w4541"
+    },
+    {
+      "index": 16,
+      "term": "イメージ（する）",
+      "wordId": "n3_w6148"
+    },
+    {
+      "index": 17,
+      "term": "イヤホン",
+      "wordId": "n3_w6149"
+    },
+    {
+      "index": 18,
+      "term": "インク",
+      "wordId": "n3_w1587"
+    },
+    {
+      "index": 19,
+      "term": "インターネット",
+      "wordId": "n3_w3728"
+    },
+    {
+      "index": 20,
+      "term": "インタビュー（する）",
+      "wordId": "n3_w6150"
+    },
+    {
+      "index": 21,
+      "term": "インフォメーション",
+      "wordId": "n3_w6151"
+    },
+    {
+      "index": 22,
+      "term": "インフルエンザ",
+      "wordId": "n3_w6152"
+    },
+    {
+      "index": 23,
+      "term": "ウイルス",
+      "wordId": "n3_w3808"
+    },
+    {
+      "index": 24,
+      "term": "エアコン",
+      "wordId": "n4_w1357"
+    },
+    {
+      "index": 25,
+      "term": "エネルギー",
+      "wordId": "n3_w5344"
+    },
+    {
+      "index": 26,
+      "term": "エプロン",
+      "wordId": "n3_w6153"
+    },
+    {
+      "index": 27,
+      "term": "エレベーター",
+      "wordId": "n5_w0546"
+    },
+    {
+      "index": 28,
+      "term": "エンジン",
+      "wordId": "n3_w1593"
+    },
+    {
+      "index": 29,
+      "term": "オープン（する）",
+      "wordId": "n3_w6154"
+    },
+    {
+      "index": 30,
+      "term": "オフィス",
+      "wordId": "n3_w1596"
+    },
+    {
+      "index": 31,
+      "term": "オリンピック",
+      "wordId": "n3_w6155"
+    },
+    {
+      "index": 32,
+      "term": "オレンジ",
+      "wordId": "n4_w1374"
+    },
+    {
+      "index": 33,
+      "term": "カーテン",
+      "wordId": "n3_w6156"
+    },
+    {
+      "index": 34,
+      "term": "カード",
+      "wordId": "n3_w1603"
+    },
+    {
+      "index": 35,
+      "term": "カセットテープ",
+      "wordId": "n3_w6157"
+    },
+    {
+      "index": 36,
+      "term": "カット（する）",
+      "wordId": "n3_w6158"
+    },
+    {
+      "index": 37,
+      "term": "カップ",
+      "wordId": "n3_w6159"
+    },
+    {
+      "index": 38,
+      "term": "カバー（する）",
+      "wordId": "n3_w6160"
+    },
+    {
+      "index": 39,
+      "term": "カフェ",
+      "wordId": "n3_w6161"
+    },
+    {
+      "index": 40,
+      "term": "カメラマン",
+      "wordId": "n3_w6162"
+    },
+    {
+      "index": 41,
+      "term": "カラオケ",
+      "wordId": "n3_w6163"
+    },
+    {
+      "index": 42,
+      "term": "カルチャー",
+      "wordId": "n3_w6164"
+    },
+    {
+      "index": 43,
+      "term": "カレー",
+      "wordId": "n3_w6165"
+    },
+    {
+      "index": 44,
+      "term": "カロリー",
+      "wordId": "n3_w6166"
+    },
+    {
+      "index": 45,
+      "term": "ガイドブック",
+      "wordId": "n3_w6167"
+    },
+    {
+      "index": 46,
+      "term": "ガソリン",
+      "wordId": "n3_w3724"
+    },
+    {
+      "index": 47,
+      "term": "ガラス",
+      "wordId": "n3_w6168"
+    },
+    {
+      "index": 48,
+      "term": "キーボード",
+      "wordId": "n3_w6169"
+    },
+    {
+      "index": 49,
+      "term": "キャッシュカード",
+      "wordId": "n3_w6170"
+    },
+    {
+      "index": 50,
+      "term": "キャベツ",
+      "wordId": "n3_w6171"
+    },
+    {
+      "index": 51,
+      "term": "キャンセル（する）",
+      "wordId": "n3_w6172"
+    },
+    {
+      "index": 52,
+      "term": "クイズ",
+      "wordId": "n3_w6173"
+    },
+    {
+      "index": 53,
+      "term": "クッキー",
+      "wordId": "n3_w6174"
+    },
+    {
+      "index": 54,
+      "term": "クラシック",
+      "wordId": "n3_w1611"
+    },
+    {
+      "index": 55,
+      "term": "クラスメート",
+      "wordId": "n3_w6175"
+    },
+    {
+      "index": 56,
+      "term": "クラブ",
+      "wordId": "n3_w6176"
+    },
+    {
+      "index": 57,
+      "term": "クリーニング（する）",
+      "wordId": "n3_w6177"
+    },
+    {
+      "index": 58,
+      "term": "クリーム",
+      "wordId": "n3_w1614"
+    },
+    {
+      "index": 59,
+      "term": "クレジットカード",
+      "wordId": "n3_w6178"
+    },
+    {
+      "index": 60,
+      "term": "グラウンド",
+      "wordId": "n3_w6179"
+    },
+    {
+      "index": 61,
+      "term": "グラス",
+      "wordId": "n3_w1612"
+    },
+    {
+      "index": 62,
+      "term": "グラフ",
+      "wordId": "n3_w6180"
+    },
+    {
+      "index": 63,
+      "term": "グループ",
+      "wordId": "n3_w1616"
+    },
+    {
+      "index": 64,
+      "term": "ケース",
+      "wordId": "n3_w1617"
+    },
+    {
+      "index": 65,
+      "term": "コース",
+      "wordId": "n3_w6181"
+    },
+    {
+      "index": 66,
+      "term": "コピー（する）",
+      "wordId": "n3_w6182"
+    },
+    {
+      "index": 67,
+      "term": "コマーシャル",
+      "wordId": "n3_w6183"
+    },
+    {
+      "index": 68,
+      "term": "コミュニケーション",
+      "wordId": "n3_w6184"
+    },
+    {
+      "index": 69,
+      "term": "コンビニ",
+      "wordId": "n3_w6185"
+    },
+    {
+      "index": 70,
+      "term": "コンピューター",
+      "wordId": "n3_w3730"
+    },
+    {
+      "index": 71,
+      "term": "ゴール（する）",
+      "wordId": "n3_w6186"
+    },
+    {
+      "index": 72,
+      "term": "ゴム",
+      "wordId": "n3_w6187"
+    },
+    {
+      "index": 73,
+      "term": "ゴルフ",
+      "wordId": "n3_w6188"
+    },
+    {
+      "index": 74,
+      "term": "サークル",
+      "wordId": "n3_w6189"
+    },
+    {
+      "index": 75,
+      "term": "サービス（する）",
+      "wordId": "n3_w6190"
+    },
+    {
+      "index": 76,
+      "term": "サイクリング（する）",
+      "wordId": "n3_w6191"
+    },
+    {
+      "index": 77,
+      "term": "サイズ",
+      "wordId": "n3_w6192"
+    },
+    {
+      "index": 78,
+      "term": "サイト",
+      "wordId": "n3_w6193"
+    },
+    {
+      "index": 79,
+      "term": "サイン（する）",
+      "wordId": "n3_w6194"
+    },
+    {
+      "index": 80,
+      "term": "サングラス",
+      "wordId": "n3_w6195"
+    },
+    {
+      "index": 81,
+      "term": "サンプル",
+      "wordId": "n3_w4771"
+    },
+    {
+      "index": 82,
+      "term": "ショッピング（する）",
+      "wordId": "n3_w6196"
+    },
+    {
+      "index": 83,
+      "term": "ジャケット",
+      "wordId": "n3_w6197"
+    },
+    {
+      "index": 84,
+      "term": "ジャズ",
+      "wordId": "n3_w6198"
+    },
+    {
+      "index": 85,
+      "term": "ジャム",
+      "wordId": "n3_w6199"
+    },
+    {
+      "index": 86,
+      "term": "スープ",
+      "wordId": "n3_w1642"
+    },
+    {
+      "index": 87,
+      "term": "スイッチ",
+      "wordId": "n3_w1641"
+    },
+    {
+      "index": 88,
+      "term": "スキー",
+      "wordId": "n3_w1643"
+    },
+    {
+      "index": 89,
+      "term": "スケジュール",
+      "wordId": "n3_w6200"
+    },
+    {
+      "index": 90,
+      "term": "スタート（する）",
+      "wordId": "n3_w6201"
+    },
+    {
+      "index": 91,
+      "term": "ストーブ",
+      "wordId": "n4_w1358"
+    },
+    {
+      "index": 92,
+      "term": "ストーリー",
+      "wordId": "n3_w6202"
+    },
+    {
+      "index": 93,
+      "term": "ストップ（する）",
+      "wordId": "n3_w6203"
+    },
+    {
+      "index": 94,
+      "term": "ストレス",
+      "wordId": "n3_w4023"
+    },
+    {
+      "index": 95,
+      "term": "スパゲッティ・スパゲティ",
+      "wordId": "n3_w6204"
+    },
+    {
+      "index": 96,
+      "term": "スピーカー",
+      "wordId": "n3_w6205"
+    },
+    {
+      "index": 97,
+      "term": "スピーチ",
+      "wordId": "n3_w1649"
+    }
+  ],
+  "day18": [
+    {
+      "index": 0,
+      "term": "セール",
+      "wordId": "n3_w6206"
+    },
+    {
+      "index": 1,
+      "term": "セット（する）",
+      "wordId": "n3_w6207"
+    },
+    {
+      "index": 2,
+      "term": "セミナー",
+      "wordId": "n3_w6208"
+    },
+    {
+      "index": 3,
+      "term": "センター",
+      "wordId": "n3_w1653"
+    },
+    {
+      "index": 4,
+      "term": "ゼミ",
+      "wordId": "n3_w6209"
+    },
+    {
+      "index": 5,
+      "term": "ソース",
+      "wordId": "n3_w6210"
+    },
+    {
+      "index": 6,
+      "term": "ソファー",
+      "wordId": "n3_w1656"
+    },
+    {
+      "index": 7,
+      "term": "タイトル",
+      "wordId": "n3_w6211"
+    },
+    {
+      "index": 8,
+      "term": "タオル",
+      "wordId": "n4_w1362"
+    },
+    {
+      "index": 9,
+      "term": "ダビング（する）",
+      "wordId": "n3_w6212"
+    },
+    {
+      "index": 10,
+      "term": "チーズ",
+      "wordId": "n3_w1668"
+    },
+    {
+      "index": 11,
+      "term": "チェックアウト（する）",
+      "wordId": "n3_w6213"
+    },
+    {
+      "index": 12,
+      "term": "チェックイン（する）",
+      "wordId": "n3_w6214"
+    },
+    {
+      "index": 13,
+      "term": "チャレンジ（する）",
+      "wordId": "n3_w6215"
+    },
+    {
+      "index": 14,
+      "term": "チャンス",
+      "wordId": "n3_w1670"
+    },
+    {
+      "index": 15,
+      "term": "チョコレート・チョコ",
+      "wordId": "n3_w6216"
+    },
+    {
+      "index": 16,
+      "term": "チラシ",
+      "wordId": "n3_w6217"
+    },
+    {
+      "index": 17,
+      "term": "テープ",
+      "wordId": "n3_w6218"
+    },
+    {
+      "index": 18,
+      "term": "テーマ",
+      "wordId": "n3_w6219"
+    },
+    {
+      "index": 19,
+      "term": "Tシャツ",
+      "wordId": "n3_w6220"
+    },
+    {
+      "index": 20,
+      "term": "テキスト",
+      "wordId": "n3_w6221"
+    },
+    {
+      "index": 21,
+      "term": "デート（する）",
+      "wordId": "n3_w6222"
+    },
+    {
+      "index": 22,
+      "term": "デザイン（する）",
+      "wordId": "n3_w6223"
+    },
+    {
+      "index": 23,
+      "term": "トマト",
+      "wordId": "n3_w6224"
+    },
+    {
+      "index": 24,
+      "term": "トレーニング（する）",
+      "wordId": "n3_w6225"
+    },
+    {
+      "index": 25,
+      "term": "ネクタイ",
+      "wordId": "n5_w0587"
+    },
+    {
+      "index": 26,
+      "term": "ネックレス",
+      "wordId": "n5_w0651"
+    },
+    {
+      "index": 27,
+      "term": "ノック（する）",
+      "wordId": "n3_w6226"
+    },
+    {
+      "index": 28,
+      "term": "ハーフ",
+      "wordId": "n3_w6227"
+    },
+    {
+      "index": 29,
+      "term": "ハーフマラソン",
+      "wordId": "n3_w6228"
+    },
+    {
+      "index": 30,
+      "term": "ハイキング",
+      "wordId": "n3_w1700"
+    },
+    {
+      "index": 31,
+      "term": "ハイヒール",
+      "wordId": "n3_w6229"
+    },
+    {
+      "index": 32,
+      "term": "ハンバーグ",
+      "wordId": "n3_w6230"
+    },
+    {
+      "index": 33,
+      "term": "バイオリン",
+      "wordId": "n3_w1699"
+    },
+    {
+      "index": 34,
+      "term": "バイク",
+      "wordId": "n3_w6231"
+    },
+    {
+      "index": 35,
+      "term": "バスケット",
+      "wordId": "n3_w6232"
+    },
+    {
+      "index": 36,
+      "term": "バスケットボール",
+      "wordId": "n3_w6233"
+    },
+    {
+      "index": 37,
+      "term": "バター",
+      "wordId": "n3_w6234"
+    },
+    {
+      "index": 38,
+      "term": "バレエ",
+      "wordId": "n3_w6235"
+    },
+    {
+      "index": 39,
+      "term": "パーセント",
+      "wordId": "n3_w1697"
+    },
+    {
+      "index": 40,
+      "term": "パーティー",
+      "wordId": "n3_w4564"
+    },
+    {
+      "index": 41,
+      "term": "パスポート",
+      "wordId": "n3_w1704"
+    },
+    {
+      "index": 42,
+      "term": "パンダ",
+      "wordId": "n3_w6236"
+    },
+    {
+      "index": 43,
+      "term": "パンフレット",
+      "wordId": "n3_w6237"
+    },
+    {
+      "index": 44,
+      "term": "ヒーター",
+      "wordId": "n3_w6238"
+    },
+    {
+      "index": 45,
+      "term": "ヒント",
+      "wordId": "n3_w6239"
+    },
+    {
+      "index": 46,
+      "term": "ビタミン",
+      "wordId": "n3_w6240"
+    },
+    {
+      "index": 47,
+      "term": "ビデオ",
+      "wordId": "n3_w1710"
+    },
+    {
+      "index": 48,
+      "term": "ピクニック",
+      "wordId": "n3_w1709"
+    },
+    {
+      "index": 49,
+      "term": "ピザ",
+      "wordId": "n3_w6241"
+    },
+    {
+      "index": 50,
+      "term": "ピンク",
+      "wordId": "n4_w1373"
+    },
+    {
+      "index": 51,
+      "term": "ファストフード",
+      "wordId": "n3_w6242"
+    },
+    {
+      "index": 52,
+      "term": "ファスナー",
+      "wordId": "n3_w6243"
+    },
+    {
+      "index": 53,
+      "term": "ファックス（する）",
+      "wordId": "n3_w6244"
+    },
+    {
+      "index": 54,
+      "term": "ファッション",
+      "wordId": "n3_w6245"
+    },
+    {
+      "index": 55,
+      "term": "ファン",
+      "wordId": "n3_w6246"
+    },
+    {
+      "index": 56,
+      "term": "ブラシ",
+      "wordId": "n3_w6247"
+    },
+    {
+      "index": 57,
+      "term": "ブランコ",
+      "wordId": "n3_w6248"
+    },
+    {
+      "index": 58,
+      "term": "プール",
+      "wordId": "n3_w6249"
+    },
+    {
+      "index": 59,
+      "term": "プラスチック",
+      "wordId": "n3_w6250"
+    },
+    {
+      "index": 60,
+      "term": "プリンター",
+      "wordId": "n3_w6251"
+    },
+    {
+      "index": 61,
+      "term": "プリント（する）",
+      "wordId": "n3_w6252"
+    },
+    {
+      "index": 62,
+      "term": "プレーヤー",
+      "wordId": "n3_w6253"
+    },
+    {
+      "index": 63,
+      "term": "プロ",
+      "wordId": "n3_w1716"
+    },
+    {
+      "index": 64,
+      "term": "プログラム",
+      "wordId": "n3_w6254"
+    },
+    {
+      "index": 65,
+      "term": "ヘルメット",
+      "wordId": "n3_w6255"
+    },
+    {
+      "index": 66,
+      "term": "ベランダ",
+      "wordId": "n3_w3843"
+    },
+    {
+      "index": 67,
+      "term": "ペット",
+      "wordId": "n3_w6256"
+    },
+    {
+      "index": 68,
+      "term": "ペットボトル",
+      "wordId": "n3_w6257"
+    },
+    {
+      "index": 69,
+      "term": "ペンキ",
+      "wordId": "n3_w1717"
+    },
+    {
+      "index": 70,
+      "term": "ホーム",
+      "wordId": "n3_w1721"
+    },
+    {
+      "index": 71,
+      "term": "ホームステイ",
+      "wordId": "n3_w6258"
+    },
+    {
+      "index": 72,
+      "term": "ホームページ",
+      "wordId": "n3_w6259"
+    },
+    {
+      "index": 73,
+      "term": "ホール",
+      "wordId": "n3_w6260"
+    },
+    {
+      "index": 74,
+      "term": "ホチキス・ホッチキス",
+      "wordId": "n3_w6261"
+    },
+    {
+      "index": 75,
+      "term": "ボーリング",
+      "wordId": "n3_w6262"
+    },
+    {
+      "index": 76,
+      "term": "ポイント",
+      "wordId": "n3_w4858"
+    },
+    {
+      "index": 77,
+      "term": "ポケット",
+      "wordId": "n4_w1371"
+    },
+    {
+      "index": 78,
+      "term": "ポスター",
+      "wordId": "n3_w6263"
+    },
+    {
+      "index": 79,
+      "term": "マーク（する）",
+      "wordId": "n3_w6264"
+    },
+    {
+      "index": 80,
+      "term": "マイク",
+      "wordId": "n3_w1726"
+    },
+    {
+      "index": 81,
+      "term": "マナー",
+      "wordId": "n3_w6265"
+    },
+    {
+      "index": 82,
+      "term": "マフラー",
+      "wordId": "n3_w6266"
+    },
+    {
+      "index": 83,
+      "term": "マラソン",
+      "wordId": "n3_w6267"
+    },
+    {
+      "index": 84,
+      "term": "マンション",
+      "wordId": "n3_w3832"
+    },
+    {
+      "index": 85,
+      "term": "ミックス（する）",
+      "wordId": "n3_w6268"
+    },
+    {
+      "index": 86,
+      "term": "ミルク",
+      "wordId": "n3_w1730"
+    },
+    {
+      "index": 87,
+      "term": "メール（する）",
+      "wordId": "n3_w6269"
+    },
+    {
+      "index": 88,
+      "term": "メールアドレス",
+      "wordId": "n3_w6270"
+    },
+    {
+      "index": 89,
+      "term": "メッセージ",
+      "wordId": "n3_w4856"
+    },
+    {
+      "index": 90,
+      "term": "メニュー",
+      "wordId": "n3_w6271"
+    },
+    {
+      "index": 91,
+      "term": "メモ（する）",
+      "wordId": "n3_w6272"
+    },
+    {
+      "index": 92,
+      "term": "メンバー",
+      "wordId": "n3_w1732"
+    },
+    {
+      "index": 93,
+      "term": "ヨーグルト",
+      "wordId": "n3_w6273"
+    },
+    {
+      "index": 94,
+      "term": "ラーメン",
+      "wordId": "n5_w0639"
+    },
+    {
+      "index": 95,
+      "term": "ライオン",
+      "wordId": "n3_w6274"
+    },
+    {
+      "index": 96,
+      "term": "ラケット",
+      "wordId": "n3_w1744"
+    },
+    {
+      "index": 97,
+      "term": "ラジカセ",
+      "wordId": "n3_w6275"
+    },
+    {
+      "index": 98,
+      "term": "ランチ",
+      "wordId": "n3_w6276"
+    }
+  ],
+  "day19": [
+    {
+      "index": 0,
+      "term": "リサイクル（する）",
+      "wordId": "n3_w6277"
+    },
+    {
+      "index": 1,
+      "term": "リスト",
+      "wordId": "n3_w6278"
+    },
+    {
+      "index": 2,
+      "term": "リビング",
+      "wordId": "n3_w6279"
+    },
+    {
+      "index": 3,
+      "term": "ルール",
+      "wordId": "n3_w6280"
+    },
+    {
+      "index": 4,
+      "term": "レインコート",
+      "wordId": "n3_w6281"
+    },
+    {
+      "index": 5,
+      "term": "レジ",
+      "wordId": "n3_w6282"
+    },
+    {
+      "index": 6,
+      "term": "レシピ",
+      "wordId": "n3_w3814"
+    },
+    {
+      "index": 7,
+      "term": "レッスン",
+      "wordId": "n3_w6283"
+    },
+    {
+      "index": 8,
+      "term": "レンズ",
+      "wordId": "n3_w6284"
+    },
+    {
+      "index": 9,
+      "term": "ロケット",
+      "wordId": "n3_w3983"
+    },
+    {
+      "index": 10,
+      "term": "ロッカー",
+      "wordId": "n3_w6285"
+    },
+    {
+      "index": 11,
+      "term": "ロック（する）",
+      "wordId": "n3_w6286"
+    },
+    {
+      "index": 12,
+      "term": "ロビー",
+      "wordId": "n3_w6287"
+    },
+    {
+      "index": 13,
+      "term": "ロボット",
+      "wordId": "n3_w6288"
+    },
+    {
+      "index": 14,
+      "term": "ワイン",
+      "wordId": "n3_w1747"
+    },
+    {
+      "index": 15,
+      "term": "ワンピース",
+      "wordId": "n3_w6289"
+    },
+    {
+      "index": 16,
+      "term": "一方",
+      "wordId": "n3_w2631"
+    },
+    {
+      "index": 17,
+      "term": "けれど・けれども",
+      "wordId": "n3_w6290"
+    },
+    {
+      "index": 18,
+      "term": "すると",
+      "wordId": "n3_w1651"
+    },
+    {
+      "index": 19,
+      "term": "そこで",
+      "wordId": "n3_w1654"
+    },
+    {
+      "index": 20,
+      "term": "そして",
+      "wordId": "n5_w0434"
+    },
+    {
+      "index": 21,
+      "term": "そのうえ",
+      "wordId": "n3_w6291"
+    },
+    {
+      "index": 22,
+      "term": "それから",
+      "wordId": "n5_w0384"
+    },
+    {
+      "index": 23,
+      "term": "それで",
+      "wordId": "n4_w1384"
+    },
+    {
+      "index": 24,
+      "term": "それに",
+      "wordId": "n4_w1386"
+    },
+    {
+      "index": 25,
+      "term": "だが",
+      "wordId": "n3_w6292"
+    },
+    {
+      "index": 26,
+      "term": "だから",
+      "wordId": "n5_w0417"
+    },
+    {
+      "index": 27,
+      "term": "ついでに",
+      "wordId": "n3_w2610"
+    },
+    {
+      "index": 28,
+      "term": "つまり",
+      "wordId": "n3_w2627"
+    },
+    {
+      "index": 29,
+      "term": "ところが",
+      "wordId": "n3_w2628"
+    },
+    {
+      "index": 30,
+      "term": "なお",
+      "wordId": "n3_w2868"
+    },
+    {
+      "index": 31,
+      "term": "また",
+      "wordId": "n5_w0042"
+    },
+    {
+      "index": 32,
+      "term": "または",
+      "wordId": "n5_w0203"
+    },
+    {
+      "index": 33,
+      "term": "大雨",
+      "wordId": "n3_w6293"
+    },
+    {
+      "index": 34,
+      "term": "大声",
+      "wordId": "n3_w6294"
+    },
+    {
+      "index": 35,
+      "term": "大掃除",
+      "wordId": "n3_w6295"
+    },
+    {
+      "index": 36,
+      "term": "大通り",
+      "wordId": "n3_w6296"
+    },
+    {
+      "index": 37,
+      "term": "大雪",
+      "wordId": "n3_w6297"
+    },
+    {
+      "index": 38,
+      "term": "各駅",
+      "wordId": "n3_w6298"
+    },
+    {
+      "index": 39,
+      "term": "各学校",
+      "wordId": "n3_w6299"
+    },
+    {
+      "index": 40,
+      "term": "各季節",
+      "wordId": "n3_w6300"
+    },
+    {
+      "index": 41,
+      "term": "各地",
+      "wordId": "n3_w6301"
+    },
+    {
+      "index": 42,
+      "term": "各日",
+      "wordId": "n3_w6302"
+    },
+    {
+      "index": 43,
+      "term": "各国",
+      "wordId": "n3_w6303"
+    },
+    {
+      "index": 44,
+      "term": "後期",
+      "wordId": "n3_w6304"
+    },
+    {
+      "index": 45,
+      "term": "後半",
+      "wordId": "n3_w6305"
+    },
+    {
+      "index": 46,
+      "term": "今回",
+      "wordId": "n3_w1973"
+    },
+    {
+      "index": 47,
+      "term": "今学期",
+      "wordId": "n3_w6306"
+    },
+    {
+      "index": 48,
+      "term": "今後",
+      "wordId": "n3_w1974"
+    },
+    {
+      "index": 49,
+      "term": "新曲",
+      "wordId": "n3_w6307"
+    },
+    {
+      "index": 50,
+      "term": "新商品",
+      "wordId": "n3_w6308"
+    },
+    {
+      "index": 51,
+      "term": "新製品",
+      "wordId": "n3_w6309"
+    },
+    {
+      "index": 52,
+      "term": "前後",
+      "wordId": "n3_w6310"
+    },
+    {
+      "index": 53,
+      "term": "前日",
+      "wordId": "n3_w6311"
+    },
+    {
+      "index": 54,
+      "term": "前半",
+      "wordId": "n3_w6312"
+    },
+    {
+      "index": 55,
+      "term": "全員",
+      "wordId": "n3_w2153"
+    },
+    {
+      "index": 56,
+      "term": "全国",
+      "wordId": "n3_w2154"
+    },
+    {
+      "index": 57,
+      "term": "全部",
+      "wordId": "n5_w0348"
+    },
+    {
+      "index": 58,
+      "term": "不規則",
+      "wordId": "n3_w6313"
+    },
+    {
+      "index": 59,
+      "term": "不用品",
+      "wordId": "n3_w6314"
+    },
+    {
+      "index": 60,
+      "term": "夕食",
+      "wordId": "n3_w6315"
+    },
+    {
+      "index": 61,
+      "term": "夕飯",
+      "wordId": "n3_w6316"
+    },
+    {
+      "index": 62,
+      "term": "夕日",
+      "wordId": "n3_w6317"
+    },
+    {
+      "index": 63,
+      "term": "大学院",
+      "wordId": "n3_w6318"
+    },
+    {
+      "index": 64,
+      "term": "美容院",
+      "wordId": "n3_w6319"
+    },
+    {
+      "index": 65,
+      "term": "病院",
+      "wordId": "n5_w0504"
+    },
+    {
+      "index": 66,
+      "term": "駅員",
+      "wordId": "n3_w6320"
+    },
+    {
+      "index": 67,
+      "term": "会員",
+      "wordId": "n3_w1821"
+    },
+    {
+      "index": 68,
+      "term": "社員",
+      "wordId": "n3_w2987"
+    },
+    {
+      "index": 69,
+      "term": "店員",
+      "wordId": "n4_w1310"
+    },
+    {
+      "index": 70,
+      "term": "部員",
+      "wordId": "n3_w6321"
+    },
+    {
+      "index": 71,
+      "term": "動物園",
+      "wordId": "n4_w1291"
+    },
+    {
+      "index": 72,
+      "term": "保育園",
+      "wordId": "n3_w6322"
+    },
+    {
+      "index": 73,
+      "term": "営業課",
+      "wordId": "n3_w6323"
+    },
+    {
+      "index": 74,
+      "term": "学生課",
+      "wordId": "n3_w6324"
+    },
+    {
+      "index": 75,
+      "term": "秘書課",
+      "wordId": "n3_w6325"
+    },
+    {
+      "index": 76,
+      "term": "画家",
+      "wordId": "n3_w1818"
+    },
+    {
+      "index": 77,
+      "term": "作家",
+      "wordId": "n4_w1318"
+    },
+    {
+      "index": 78,
+      "term": "小説家",
+      "wordId": "n3_w6326"
+    },
+    {
+      "index": 79,
+      "term": "専門家",
+      "wordId": "n3_w2922"
+    },
+    {
+      "index": 80,
+      "term": "運動会",
+      "wordId": "n5_w0770"
+    },
+    {
+      "index": 81,
+      "term": "歓迎会",
+      "wordId": "n3_w4556"
+    },
+    {
+      "index": 82,
+      "term": "観察会",
+      "wordId": "n3_w6327"
+    },
+    {
+      "index": 83,
+      "term": "講演会",
+      "wordId": "n3_w4547"
+    },
+    {
+      "index": 84,
+      "term": "食事会",
+      "wordId": "n3_w6328"
+    },
+    {
+      "index": 85,
+      "term": "説明会",
+      "wordId": "n3_w4552"
+    },
+    {
+      "index": 86,
+      "term": "町内会",
+      "wordId": "n3_w6329"
+    },
+    {
+      "index": 87,
+      "term": "展覧会",
+      "wordId": "n4_w1280"
+    },
+    {
+      "index": 88,
+      "term": "発表会",
+      "wordId": "n3_w4553"
+    },
+    {
+      "index": 89,
+      "term": "勉強会",
+      "wordId": "n3_w4551"
+    },
+    {
+      "index": 90,
+      "term": "生き方",
+      "wordId": "n3_w6330"
+    },
+    {
+      "index": 91,
+      "term": "入れ方",
+      "wordId": "n3_w6331"
+    },
+    {
+      "index": 92,
+      "term": "選び方",
+      "wordId": "n3_w6332"
+    },
+    {
+      "index": 93,
+      "term": "教え方",
+      "wordId": "n3_w6333"
+    },
+    {
+      "index": 94,
+      "term": "考え方",
+      "wordId": "n3_w6334"
+    },
+    {
+      "index": 95,
+      "term": "建て方",
+      "wordId": "n3_w6335"
+    },
+    {
+      "index": 96,
+      "term": "使い方",
+      "wordId": "n3_w6336"
+    },
+    {
+      "index": 97,
+      "term": "撮り方",
+      "wordId": "n3_w6337"
+    },
+    {
+      "index": 98,
+      "term": "ほめ方",
+      "wordId": "n3_w6338"
+    }
+  ],
+  "day20": [
+    {
+      "index": 0,
+      "term": "やり方",
+      "wordId": "n3_w6339"
+    },
+    {
+      "index": 1,
+      "term": "中間",
+      "wordId": "n3_w6340"
+    },
+    {
+      "index": 2,
+      "term": "夜間",
+      "wordId": "n3_w6341"
+    },
+    {
+      "index": 3,
+      "term": "昼間",
+      "wordId": "n5_w0697"
+    },
+    {
+      "index": 4,
+      "term": "映画館",
+      "wordId": "n5_w0526"
+    },
+    {
+      "index": 5,
+      "term": "市民館",
+      "wordId": "n3_w6342"
+    },
+    {
+      "index": 6,
+      "term": "資料館",
+      "wordId": "n3_w6343"
+    },
+    {
+      "index": 7,
+      "term": "水族館",
+      "wordId": "n4_w1293"
+    },
+    {
+      "index": 8,
+      "term": "体育館",
+      "wordId": "n4_w1288"
+    },
+    {
+      "index": 9,
+      "term": "図書館",
+      "wordId": "n5_w0483"
+    },
+    {
+      "index": 10,
+      "term": "博物館",
+      "wordId": "n4_w1286"
+    },
+    {
+      "index": 11,
+      "term": "美術館",
+      "wordId": "n4_w1285"
+    },
+    {
+      "index": 12,
+      "term": "旅館",
+      "wordId": "n3_w6344"
+    },
+    {
+      "index": 13,
+      "term": "経営学",
+      "wordId": "n3_w6345"
+    },
+    {
+      "index": 14,
+      "term": "経済学",
+      "wordId": "n3_w6346"
+    },
+    {
+      "index": 15,
+      "term": "社会学",
+      "wordId": "n3_w6347"
+    },
+    {
+      "index": 16,
+      "term": "内側",
+      "wordId": "n3_w6348"
+    },
+    {
+      "index": 17,
+      "term": "裏側",
+      "wordId": "n3_w6349"
+    },
+    {
+      "index": 18,
+      "term": "表側",
+      "wordId": "n3_w6350"
+    },
+    {
+      "index": 19,
+      "term": "北側",
+      "wordId": "n3_w6351"
+    },
+    {
+      "index": 20,
+      "term": "外側",
+      "wordId": "n3_w6352"
+    },
+    {
+      "index": 21,
+      "term": "西側",
+      "wordId": "n3_w6353"
+    },
+    {
+      "index": 22,
+      "term": "反対側",
+      "wordId": "n3_w6354"
+    },
+    {
+      "index": 23,
+      "term": "東側",
+      "wordId": "n3_w6355"
+    },
+    {
+      "index": 24,
+      "term": "左側",
+      "wordId": "n5_w0689"
+    },
+    {
+      "index": 25,
+      "term": "右側",
+      "wordId": "n5_w0688"
+    },
+    {
+      "index": 26,
+      "term": "南側",
+      "wordId": "n3_w6356"
+    },
+    {
+      "index": 27,
+      "term": "自動販売機",
+      "wordId": "n5_w0755"
+    },
+    {
+      "index": 28,
+      "term": "洗濯機",
+      "wordId": "n5_w0133"
+    },
+    {
+      "index": 29,
+      "term": "掃除機",
+      "wordId": "n4_w1355"
+    },
+    {
+      "index": 30,
+      "term": "飛行機",
+      "wordId": "n5_w0506"
+    },
+    {
+      "index": 31,
+      "term": "入り口",
+      "wordId": "n5_w0547"
+    },
+    {
+      "index": 32,
+      "term": "改札口",
+      "wordId": "n5_w0661"
+    },
+    {
+      "index": 33,
+      "term": "北口",
+      "wordId": "n3_w6357"
+    },
+    {
+      "index": 34,
+      "term": "正面口",
+      "wordId": "n3_w6358"
+    },
+    {
+      "index": 35,
+      "term": "出口",
+      "wordId": "n5_w0548"
+    },
+    {
+      "index": 36,
+      "term": "西口",
+      "wordId": "n5_w0781"
+    },
+    {
+      "index": 37,
+      "term": "東口",
+      "wordId": "n5_w0780"
+    },
+    {
+      "index": 38,
+      "term": "南口",
+      "wordId": "n3_w6359"
+    },
+    {
+      "index": 39,
+      "term": "定期券",
+      "wordId": "n3_w6360"
+    },
+    {
+      "index": 40,
+      "term": "割引券",
+      "wordId": "n3_w6361"
+    },
+    {
+      "index": 41,
+      "term": "開園後",
+      "wordId": "n3_w6362"
+    },
+    {
+      "index": 42,
+      "term": "閉店後",
+      "wordId": "n3_w6363"
+    },
+    {
+      "index": 43,
+      "term": "英語",
+      "wordId": "n5_w0411"
+    },
+    {
+      "index": 44,
+      "term": "外国語",
+      "wordId": "n3_w6364"
+    },
+    {
+      "index": 45,
+      "term": "中国語",
+      "wordId": "n3_w6365"
+    },
+    {
+      "index": 46,
+      "term": "晩ご飯",
+      "wordId": "n5_w0271"
+    },
+    {
+      "index": 47,
+      "term": "昼ご飯",
+      "wordId": "n5_w0270"
+    },
+    {
+      "index": 48,
+      "term": "夕ご飯",
+      "wordId": "n3_w6366"
+    },
+    {
+      "index": 49,
+      "term": "夜ご飯",
+      "wordId": "n3_w6367"
+    },
+    {
+      "index": 50,
+      "term": "あて先",
+      "wordId": "n3_w6368"
+    },
+    {
+      "index": 51,
+      "term": "外出先",
+      "wordId": "n3_w6369"
+    },
+    {
+      "index": 52,
+      "term": "連絡先",
+      "wordId": "n3_w2918"
+    },
+    {
+      "index": 53,
+      "term": "看護師",
+      "wordId": "n4_w1452"
+    },
+    {
+      "index": 54,
+      "term": "教師",
+      "wordId": "n3_w1882"
+    },
+    {
+      "index": 55,
+      "term": "応接室",
+      "wordId": "n3_w6370"
+    },
+    {
+      "index": 56,
+      "term": "会議室",
+      "wordId": "n3_w3847"
+    },
+    {
+      "index": 57,
+      "term": "研究室",
+      "wordId": "n3_w6371"
+    },
+    {
+      "index": 58,
+      "term": "コピー室",
+      "wordId": "n3_w6372"
+    },
+    {
+      "index": 59,
+      "term": "コンピューター室",
+      "wordId": "n3_w6373"
+    },
+    {
+      "index": 60,
+      "term": "事務室",
+      "wordId": "n3_w6374"
+    },
+    {
+      "index": 61,
+      "term": "科学者",
+      "wordId": "n4_w1314"
+    },
+    {
+      "index": 62,
+      "term": "希望者",
+      "wordId": "n3_w6375"
+    },
+    {
+      "index": 63,
+      "term": "経験者",
+      "wordId": "n3_w6376"
+    },
+    {
+      "index": 64,
+      "term": "参加者",
+      "wordId": "n3_w6377"
+    },
+    {
+      "index": 65,
+      "term": "指導者",
+      "wordId": "n3_w6378"
+    },
+    {
+      "index": 66,
+      "term": "歩行者",
+      "wordId": "n3_w6379"
+    },
+    {
+      "index": 67,
+      "term": "優勝者",
+      "wordId": "n3_w6380"
+    },
+    {
+      "index": 68,
+      "term": "利用者",
+      "wordId": "n3_w6381"
+    },
+    {
+      "index": 69,
+      "term": "旅行者",
+      "wordId": "n5_w0659"
+    },
+    {
+      "index": 70,
+      "term": "教科書",
+      "wordId": "n4_w1398"
+    },
+    {
+      "index": 71,
+      "term": "証明書",
+      "wordId": "n3_w6382"
+    },
+    {
+      "index": 72,
+      "term": "申込書",
+      "wordId": "n3_w6383"
+    },
+    {
+      "index": 73,
+      "term": "集合時",
+      "wordId": "n3_w6384"
+    },
+    {
+      "index": 74,
+      "term": "日時",
+      "wordId": "n3_w3335"
+    },
+    {
+      "index": 75,
+      "term": "運動場",
+      "wordId": "n3_w6385"
+    },
+    {
+      "index": 76,
+      "term": "会場",
+      "wordId": "n3_w6386"
+    },
+    {
+      "index": 77,
+      "term": "スキー場",
+      "wordId": "n3_w6387"
+    },
+    {
+      "index": 78,
+      "term": "駐車場",
+      "wordId": "n5_w0756"
+    },
+    {
+      "index": 79,
+      "term": "聞き上手",
+      "wordId": "n3_w6388"
+    },
+    {
+      "index": 80,
+      "term": "話し上手",
+      "wordId": "n3_w6389"
+    },
+    {
+      "index": 81,
+      "term": "料理上手",
+      "wordId": "n3_w6390"
+    },
+    {
+      "index": 82,
+      "term": "子ども達",
+      "wordId": "n3_w6391"
+    },
+    {
+      "index": 83,
+      "term": "私達",
+      "wordId": "n3_w6392"
+    },
+    {
+      "index": 84,
+      "term": "食事代",
+      "wordId": "n3_w6393"
+    },
+    {
+      "index": 85,
+      "term": "ホテル代",
+      "wordId": "n3_w6394"
+    },
+    {
+      "index": 86,
+      "term": "温泉地",
+      "wordId": "n3_w6395"
+    },
+    {
+      "index": 87,
+      "term": "観光地",
+      "wordId": "n3_w6396"
+    },
+    {
+      "index": 88,
+      "term": "中心地",
+      "wordId": "n3_w6397"
+    },
+    {
+      "index": 89,
+      "term": "世界中",
+      "wordId": "n3_w6398"
+    },
+    {
+      "index": 90,
+      "term": "期間中",
+      "wordId": "n3_w6399"
+    },
+    {
+      "index": 91,
+      "term": "建設中",
+      "wordId": "n3_w6400"
+    },
+    {
+      "index": 92,
+      "term": "工事中",
+      "wordId": "n3_w6401"
+    },
+    {
+      "index": 93,
+      "term": "今週中",
+      "wordId": "n3_w6402"
+    },
+    {
+      "index": 94,
+      "term": "滞在中",
+      "wordId": "n3_w6403"
+    },
+    {
+      "index": 95,
+      "term": "留学中",
+      "wordId": "n3_w6404"
+    },
+    {
+      "index": 96,
+      "term": "一流店",
+      "wordId": "n3_w6405"
+    },
+    {
+      "index": 97,
+      "term": "家具店",
+      "wordId": "n3_w6406"
+    },
+    {
+      "index": 98,
+      "term": "喫茶店",
+      "wordId": "n5_w0536"
+    },
+    {
+      "index": 99,
+      "term": "専門店",
+      "wordId": "n3_w6407"
+    }
+  ],
+  "day21": [
+    {
+      "index": 0,
+      "term": "電気店",
+      "wordId": "n3_w6408"
+    },
+    {
+      "index": 1,
+      "term": "館内",
+      "wordId": "n3_w6409"
+    },
+    {
+      "index": 2,
+      "term": "市内",
+      "wordId": "n3_w6410"
+    },
+    {
+      "index": 3,
+      "term": "車内",
+      "wordId": "n3_w6411"
+    },
+    {
+      "index": 4,
+      "term": "時間内",
+      "wordId": "n3_w6412"
+    },
+    {
+      "index": 5,
+      "term": "店内",
+      "wordId": "n3_w6413"
+    },
+    {
+      "index": 6,
+      "term": "売り場",
+      "wordId": "n4_w1173"
+    },
+    {
+      "index": 7,
+      "term": "ごみ置き場",
+      "wordId": "n3_w6414"
+    },
+    {
+      "index": 8,
+      "term": "乗り場",
+      "wordId": "n5_w0662"
+    },
+    {
+      "index": 9,
+      "term": "暗証番号",
+      "wordId": "n3_w6415"
+    },
+    {
+      "index": 10,
+      "term": "電話番号",
+      "wordId": "n5_w0244"
+    },
+    {
+      "index": 11,
+      "term": "予約番号",
+      "wordId": "n3_w6416"
+    },
+    {
+      "index": 12,
+      "term": "会費",
+      "wordId": "n3_w6417"
+    },
+    {
+      "index": 13,
+      "term": "交通費",
+      "wordId": "n3_w6418"
+    },
+    {
+      "index": 14,
+      "term": "営業日",
+      "wordId": "n3_w6419"
+    },
+    {
+      "index": 15,
+      "term": "出発日",
+      "wordId": "n3_w6420"
+    },
+    {
+      "index": 16,
+      "term": "誕生日",
+      "wordId": "n5_w0308"
+    },
+    {
+      "index": 17,
+      "term": "定休日",
+      "wordId": "n3_w6421"
+    },
+    {
+      "index": 18,
+      "term": "到着日",
+      "wordId": "n3_w6422"
+    },
+    {
+      "index": 19,
+      "term": "医学部",
+      "wordId": "n3_w6423"
+    },
+    {
+      "index": 20,
+      "term": "営業部",
+      "wordId": "n3_w6424"
+    },
+    {
+      "index": 21,
+      "term": "サッカー部",
+      "wordId": "n3_w6425"
+    },
+    {
+      "index": 22,
+      "term": "食べ放題",
+      "wordId": "n3_w6426"
+    },
+    {
+      "index": 23,
+      "term": "乗り放題",
+      "wordId": "n3_w6427"
+    },
+    {
+      "index": 24,
+      "term": "週末",
+      "wordId": "n5_w0249"
+    },
+    {
+      "index": 25,
+      "term": "年末",
+      "wordId": "n3_w6428"
+    },
+    {
+      "index": 26,
+      "term": "会社名",
+      "wordId": "n3_w6429"
+    },
+    {
+      "index": 27,
+      "term": "商品名",
+      "wordId": "n3_w6430"
+    },
+    {
+      "index": 28,
+      "term": "生き物",
+      "wordId": "n3_w2128"
+    },
+    {
+      "index": 29,
+      "term": "落とし物",
+      "wordId": "n3_w6431"
+    },
+    {
+      "index": 30,
+      "term": "買い物",
+      "wordId": "n3_w5144"
+    },
+    {
+      "index": 31,
+      "term": "品物",
+      "wordId": "n4_w1174"
+    },
+    {
+      "index": 32,
+      "term": "調べ物",
+      "wordId": "n3_w6432"
+    },
+    {
+      "index": 33,
+      "term": "洗濯物",
+      "wordId": "n3_w6433"
+    },
+    {
+      "index": 34,
+      "term": "食べ物",
+      "wordId": "n5_w0642"
+    },
+    {
+      "index": 35,
+      "term": "飲み物",
+      "wordId": "n5_w0643"
+    },
+    {
+      "index": 36,
+      "term": "乗り物",
+      "wordId": "n3_w3712"
+    },
+    {
+      "index": 37,
+      "term": "持ち物",
+      "wordId": "n3_w6434"
+    },
+    {
+      "index": 38,
+      "term": "忘れ物",
+      "wordId": "n3_w6435"
+    },
+    {
+      "index": 39,
+      "term": "ケーキ屋",
+      "wordId": "n3_w6436"
+    },
+    {
+      "index": 40,
+      "term": "写真屋",
+      "wordId": "n3_w6437"
+    },
+    {
+      "index": 41,
+      "term": "服屋",
+      "wordId": "n3_w6438"
+    },
+    {
+      "index": 42,
+      "term": "不動産屋",
+      "wordId": "n3_w6439"
+    },
+    {
+      "index": 43,
+      "term": "本屋",
+      "wordId": "n5_w0749"
+    },
+    {
+      "index": 44,
+      "term": "八百屋",
+      "wordId": "n5_w0754"
+    },
+    {
+      "index": 45,
+      "term": "教師用",
+      "wordId": "n3_w6440"
+    },
+    {
+      "index": 46,
+      "term": "ご自宅用",
+      "wordId": "n3_w6441"
+    },
+    {
+      "index": 47,
+      "term": "使用料",
+      "wordId": "n3_w6442"
+    },
+    {
+      "index": 48,
+      "term": "送料",
+      "wordId": "n3_w4405"
+    },
+    {
+      "index": 49,
+      "term": "入園料",
+      "wordId": "n3_w6443"
+    },
+    {
+      "index": 50,
+      "term": "汗をかく",
+      "wordId": "n3_w6444"
+    },
+    {
+      "index": 51,
+      "term": "汗を流す",
+      "wordId": "n3_w6445"
+    },
+    {
+      "index": 52,
+      "term": "息をのむ",
+      "wordId": "n3_w6446"
+    },
+    {
+      "index": 53,
+      "term": "一生懸命",
+      "wordId": "n3_w6447"
+    },
+    {
+      "index": 54,
+      "term": "うそをつく",
+      "wordId": "n3_w6448"
+    },
+    {
+      "index": 55,
+      "term": "生まれ変わる",
+      "wordId": "n3_w6449"
+    },
+    {
+      "index": 56,
+      "term": "思い付く",
+      "wordId": "n3_w4640"
+    },
+    {
+      "index": 57,
+      "term": "風邪を引く",
+      "wordId": "n3_w6450"
+    },
+    {
+      "index": 58,
+      "term": "体を壊す",
+      "wordId": "n3_w6451"
+    },
+    {
+      "index": 59,
+      "term": "気がする",
+      "wordId": "n3_w6452"
+    },
+    {
+      "index": 60,
+      "term": "気が付く",
+      "wordId": "n3_w6453"
+    },
+    {
+      "index": 61,
+      "term": "気に入る",
+      "wordId": "n3_w1857"
+    },
+    {
+      "index": 62,
+      "term": "気にする",
+      "wordId": "n3_w6454"
+    },
+    {
+      "index": 63,
+      "term": "気になる",
+      "wordId": "n3_w6455"
+    },
+    {
+      "index": 64,
+      "term": "気の毒",
+      "wordId": "n3_w1858"
+    },
+    {
+      "index": 65,
+      "term": "気を付ける",
+      "wordId": "n4_w1164"
+    },
+    {
+      "index": 66,
+      "term": "具合が悪い",
+      "wordId": "n3_w6456"
+    },
+    {
+      "index": 67,
+      "term": "調子が悪い",
+      "wordId": "n3_w6457"
+    },
+    {
+      "index": 68,
+      "term": "手が空く",
+      "wordId": "n3_w6458"
+    },
+    {
+      "index": 69,
+      "term": "手に入る",
+      "wordId": "n3_w6459"
+    },
+    {
+      "index": 70,
+      "term": "手間をかける",
+      "wordId": "n3_w6460"
+    },
+    {
+      "index": 71,
+      "term": "年を取る",
+      "wordId": "n3_w6461"
+    },
+    {
+      "index": 72,
+      "term": "間に合う",
+      "wordId": "n5_w0285"
+    },
+    {
+      "index": 73,
+      "term": "身に付ける",
+      "wordId": "n3_w6462"
+    },
+    {
+      "index": 74,
+      "term": "耳に入る",
+      "wordId": "n3_w6463"
+    },
+    {
+      "index": 75,
+      "term": "目覚める",
+      "wordId": "n3_w6464"
+    },
+    {
+      "index": 76,
+      "term": "目に入る",
+      "wordId": "n3_w6465"
+    },
+    {
+      "index": 77,
+      "term": "面倒くさい",
+      "wordId": "n3_w6466"
+    },
+    {
+      "index": 78,
+      "term": "明日",
+      "wordId": "n5_w0026"
+    },
+    {
+      "index": 79,
+      "term": "いらしてください。",
+      "wordId": "n3_w6467"
+    },
+    {
+      "index": 80,
+      "term": "いらっしゃる",
+      "wordId": "n3_w6468"
+    },
+    {
+      "index": 81,
+      "term": "いらっしゃいませ。",
+      "wordId": "n3_w6469"
+    },
+    {
+      "index": 82,
+      "term": "伺う",
+      "wordId": "n3_w2000"
+    },
+    {
+      "index": 83,
+      "term": "お預かりする",
+      "wordId": "n3_w6470"
+    },
+    {
+      "index": 84,
+      "term": "おいでになる",
+      "wordId": "n3_w6471"
+    },
+    {
+      "index": 85,
+      "term": "お帰りですか。",
+      "wordId": "n3_w6472"
+    },
+    {
+      "index": 86,
+      "term": "お聞きする",
+      "wordId": "n3_w6473"
+    },
+    {
+      "index": 87,
+      "term": "お決まりでしょうか。",
+      "wordId": "n3_w6474"
+    },
+    {
+      "index": 88,
+      "term": "お客様・お客さん",
+      "wordId": "n3_w6475"
+    },
+    {
+      "index": 89,
+      "term": "お子様・お子さん",
+      "wordId": "n3_w6476"
+    },
+    {
+      "index": 90,
+      "term": "お先に",
+      "wordId": "n3_w6477"
+    },
+    {
+      "index": 91,
+      "term": "お幸せに",
+      "wordId": "n3_w6478"
+    },
+    {
+      "index": 92,
+      "term": "お世話になっております。",
+      "wordId": "n3_w6479"
+    },
+    {
+      "index": 93,
+      "term": "お疲れさまです。",
+      "wordId": "n3_w6480"
+    },
+    {
+      "index": 94,
+      "term": "おっしゃる",
+      "wordId": "n3_w6481"
+    },
+    {
+      "index": 95,
+      "term": "お伝えする",
+      "wordId": "n3_w6482"
+    },
+    {
+      "index": 96,
+      "term": "お願いします。",
+      "wordId": "n3_w6483"
+    },
+    {
+      "index": 97,
+      "term": "お待ちください。",
+      "wordId": "n3_w6484"
+    },
+    {
+      "index": 98,
+      "term": "お待ちしております。",
+      "wordId": "n3_w6485"
+    }
+  ],
+  "day22": [
+    {
+      "index": 0,
+      "term": "お見せください。",
+      "wordId": "n3_w6486"
+    },
+    {
+      "index": 1,
+      "term": "お目にかかる",
+      "wordId": "n3_w6487"
+    },
+    {
+      "index": 2,
+      "term": "お持ちください。",
+      "wordId": "n3_w6488"
+    },
+    {
+      "index": 3,
+      "term": "お渡しする",
+      "wordId": "n3_w6489"
+    },
+    {
+      "index": 4,
+      "term": "構いません。",
+      "wordId": "n3_w6490"
+    },
+    {
+      "index": 5,
+      "term": "結構です。",
+      "wordId": "n3_w6491"
+    },
+    {
+      "index": 6,
+      "term": "ご遠慮ください。",
+      "wordId": "n3_w6492"
+    },
+    {
+      "index": 7,
+      "term": "ご存じです。",
+      "wordId": "n3_w6493"
+    },
+    {
+      "index": 8,
+      "term": "ご無沙汰しております。",
+      "wordId": "n3_w6494"
+    },
+    {
+      "index": 9,
+      "term": "ご覧になる",
+      "wordId": "n3_w6495"
+    },
+    {
+      "index": 10,
+      "term": "差し上げる",
+      "wordId": "n3_w4641"
+    },
+    {
+      "index": 11,
+      "term": "失礼します。",
+      "wordId": "n3_w6496"
+    },
+    {
+      "index": 12,
+      "term": "失礼ですが、",
+      "wordId": "n3_w6497"
+    },
+    {
+      "index": 13,
+      "term": "少々",
+      "wordId": "n3_w3058"
+    },
+    {
+      "index": 14,
+      "term": "承知しました。",
+      "wordId": "n3_w6498"
+    },
+    {
+      "index": 15,
+      "term": "すみません。",
+      "wordId": "n3_w6499"
+    },
+    {
+      "index": 16,
+      "term": "（名前）と申します。",
+      "wordId": "n3_w6500"
+    },
+    {
+      "index": 17,
+      "term": "どうぞ",
+      "wordId": "n5_w0467"
+    },
+    {
+      "index": 18,
+      "term": "どちら様",
+      "wordId": "n3_w6501"
+    },
+    {
+      "index": 19,
+      "term": "どなた様",
+      "wordId": "n3_w6502"
+    },
+    {
+      "index": 20,
+      "term": "拝見する",
+      "wordId": "n3_w6503"
+    },
+    {
+      "index": 21,
+      "term": "皆様",
+      "wordId": "n3_w6504"
+    },
+    {
+      "index": 22,
+      "term": "召し上がる",
+      "wordId": "n3_w6505"
+    },
+    {
+      "index": 23,
+      "term": "申し訳ありません。・申し訳ございません。",
+      "wordId": "n3_w6506"
+    },
+    {
+      "index": 24,
+      "term": "よろしいでしょうか。",
+      "wordId": "n3_w6507"
+    },
+    {
+      "index": 25,
+      "term": "私",
+      "wordId": "n5_w0002"
+    },
+    {
+      "index": 26,
+      "term": "～位",
+      "wordId": "n3_w6508"
+    },
+    {
+      "index": 27,
+      "term": "～億",
+      "wordId": "n3_w6509"
+    },
+    {
+      "index": 28,
+      "term": "～回",
+      "wordId": "n3_w6510"
+    },
+    {
+      "index": 29,
+      "term": "～階",
+      "wordId": "n3_w6511"
+    },
+    {
+      "index": 30,
+      "term": "～日間",
+      "wordId": "n3_w6512"
+    },
+    {
+      "index": 31,
+      "term": "～か月",
+      "wordId": "n3_w6513"
+    },
+    {
+      "index": 32,
+      "term": "～巻",
+      "wordId": "n3_w6514"
+    },
+    {
+      "index": 33,
+      "term": "～キロ",
+      "wordId": "n3_w6515"
+    },
+    {
+      "index": 34,
+      "term": "～キログラム",
+      "wordId": "n3_w6516"
+    },
+    {
+      "index": 35,
+      "term": "～グラム",
+      "wordId": "n3_w6517"
+    },
+    {
+      "index": 36,
+      "term": "～軒",
+      "wordId": "n3_w6518"
+    },
+    {
+      "index": 37,
+      "term": "～個",
+      "wordId": "n3_w6519"
+    },
+    {
+      "index": 38,
+      "term": "～歳",
+      "wordId": "n3_w6520"
+    },
+    {
+      "index": 39,
+      "term": "～冊",
+      "wordId": "n3_w6521"
+    },
+    {
+      "index": 40,
+      "term": "～皿",
+      "wordId": "n3_w6522"
+    },
+    {
+      "index": 41,
+      "term": "～色",
+      "wordId": "n3_w6523"
+    },
+    {
+      "index": 42,
+      "term": "～字",
+      "wordId": "n3_w6524"
+    },
+    {
+      "index": 43,
+      "term": "～時間",
+      "wordId": "n3_w6525"
+    },
+    {
+      "index": 44,
+      "term": "～台",
+      "wordId": "n3_w6526"
+    },
+    {
+      "index": 45,
+      "term": "～段",
+      "wordId": "n3_w6527"
+    },
+    {
+      "index": 46,
+      "term": "～つ",
+      "wordId": "n3_w6528"
+    },
+    {
+      "index": 47,
+      "term": "～通",
+      "wordId": "n3_w6529"
+    },
+    {
+      "index": 48,
+      "term": "～点",
+      "wordId": "n3_w6530"
+    },
+    {
+      "index": 49,
+      "term": "～頭",
+      "wordId": "n3_w6531"
+    },
+    {
+      "index": 50,
+      "term": "～度",
+      "wordId": "n3_w6532"
+    },
+    {
+      "index": 51,
+      "term": "～年目",
+      "wordId": "n3_w6533"
+    },
+    {
+      "index": 52,
+      "term": "～杯",
+      "wordId": "n3_w6534"
+    },
+    {
+      "index": 53,
+      "term": "～泊～日",
+      "wordId": "n3_w6535"
+    },
+    {
+      "index": 54,
+      "term": "～箱",
+      "wordId": "n3_w6536"
+    },
+    {
+      "index": 55,
+      "term": "～番",
+      "wordId": "n3_w6537"
+    },
+    {
+      "index": 56,
+      "term": "～匹",
+      "wordId": "n3_w6538"
+    },
+    {
+      "index": 57,
+      "term": "～秒",
+      "wordId": "n3_w6539"
+    },
+    {
+      "index": 58,
+      "term": "～分",
+      "wordId": "n3_w6540"
+    },
+    {
+      "index": 59,
+      "term": "～部",
+      "wordId": "n3_w6541"
+    },
+    {
+      "index": 60,
+      "term": "～分の～",
+      "wordId": "n3_w6542"
+    },
+    {
+      "index": 61,
+      "term": "～本",
+      "wordId": "n3_w6543"
+    },
+    {
+      "index": 62,
+      "term": "～枚",
+      "wordId": "n3_w6544"
+    },
+    {
+      "index": 63,
+      "term": "～メートル",
+      "wordId": "n3_w6545"
+    },
+    {
+      "index": 64,
+      "term": "～名様",
+      "wordId": "n3_w6546"
+    },
+    {
+      "index": 65,
+      "term": "～割",
+      "wordId": "n3_w6547"
+    }
+  ]
+}
