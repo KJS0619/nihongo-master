@@ -267,6 +267,7 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
   const [deck, setDeck] = useState<Kanji[]>([]);
   const [showPrintModal, setShowPrintModal] = useState(false);
   const [showWritingPracticeModal, setShowWritingPracticeModal] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
 
   // 한·일 차이 한자 데이터
   const [kanjiDiffMap, setKanjiDiffMap] = useState<Map<string, KanjiDiff>>(new Map());
@@ -309,6 +310,60 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
       .map(Number)
       .sort((a, b) => a - b);
   }, [kanjiByRadical]);
+
+  // 한자 → 부수 번호 매핑 (검색용)
+  const kanjiToRadical = useMemo(() => {
+    const map = new Map<string, number>();
+    kanjiList.forEach((k) => {
+      if (k.radical && k.radical >= 1 && k.radical <= 214) {
+        map.set(k.literal, k.radical);
+      }
+    });
+    return map;
+  }, [kanjiList]);
+
+  // 검색 필터링된 부수 목록
+  const filteredRadicals = useMemo(() => {
+    if (!searchQuery.trim()) return availableRadicals;
+
+    const q = searchQuery.trim().toLowerCase();
+
+    // 1. 한자로 검색 → 해당 한자의 부수 반환
+    const radicalFromKanji = kanjiToRadical.get(q);
+    if (radicalFromKanji) {
+      return [radicalFromKanji];
+    }
+
+    // 2. 부수 이름 또는 부수 문자로 검색
+    return availableRadicals.filter((radicalNum) => {
+      const info = RADICAL_MAP[radicalNum];
+      if (!info) return false;
+
+      // 부수 문자 일치
+      if (info.char === q) return true;
+
+      // 부수 이름에 포함 (예: "물" → "물 수")
+      if (info.name.includes(q)) return true;
+
+      // 부수 번호로 검색
+      if (String(radicalNum) === q) return true;
+
+      return false;
+    });
+  }, [searchQuery, availableRadicals, kanjiToRadical]);
+
+  // 검색 결과에서 한자가 발견되면 자동으로 해당 부수 선택
+  const handleSearch = (value: string) => {
+    setSearchQuery(value);
+
+    // 한자 1글자 입력 시 해당 부수로 자동 이동
+    if (value.length === 1) {
+      const radicalNum = kanjiToRadical.get(value);
+      if (radicalNum) {
+        setSelectedRadical(radicalNum);
+      }
+    }
+  };
 
   // 초기 부수 선택
   useEffect(() => {
@@ -512,10 +567,48 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
           </div>
         </div>
 
+        {/* 검색 입력 */}
+        <div className="px-3 py-2 border-b border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800/50">
+          <div className="relative">
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => handleSearch(e.target.value)}
+              placeholder="부수 이름, 한자, 번호로 검색 (예: 물, 海, 85)"
+              className="w-full px-3 py-2 pl-9 text-sm rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+            />
+            <svg
+              className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            {searchQuery && (
+              <button
+                onClick={() => setSearchQuery("")}
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
+              >
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            )}
+          </div>
+          {searchQuery && (
+            <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+              {filteredRadicals.length === 0
+                ? "검색 결과 없음"
+                : `${filteredRadicals.length}개 부수 찾음`}
+            </p>
+          )}
+        </div>
+
         {/* 부수 선택 - 스크롤 가능한 그리드 */}
         <div className="max-h-32 overflow-y-auto border-b border-gray-200 dark:border-gray-700 p-2 bg-gray-50 dark:bg-gray-800/50">
           <div className="flex flex-wrap gap-1">
-            {availableRadicals.map((radicalNum) => {
+            {filteredRadicals.map((radicalNum) => {
               const info = RADICAL_MAP[radicalNum];
               const count = kanjiByRadical[radicalNum]?.length || 0;
               return (
