@@ -14,6 +14,7 @@ export default function WordsLearnPage() {
   const [categoryFilter, setCategoryFilter] = useState<WordPOS | "all">("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [addedToReview, setAddedToReview] = useState(false);
+  const [showOnlyHanjaHanjang, setShowOnlyHanjaHanjang] = useState(false);
 
   // 전체를 복습에 추가
   const handleAddAllToReview = async () => {
@@ -62,6 +63,10 @@ export default function WordsLearnPage() {
       result = result.filter(w => w.category === categoryFilter);
     }
 
+    if (showOnlyHanjaHanjang) {
+      result = result.filter(w => w.tags && w.tags.includes("한자한장"));
+    }
+
     if (searchQuery.trim()) {
       const query = searchQuery.toLowerCase();
       result = result.filter(w =>
@@ -72,7 +77,7 @@ export default function WordsLearnPage() {
     }
 
     return result.sort((a, b) => a.frequency - b.frequency);
-  }, [wordData, levelFilter, categoryFilter, searchQuery]);
+  }, [wordData, levelFilter, categoryFilter, showOnlyHanjaHanjang, searchQuery]);
 
   const levelColors: Record<string, string> = {
     "N5": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
@@ -214,6 +219,31 @@ export default function WordsLearnPage() {
                 {cat}
               </button>
             ))}
+          </div>
+
+          {/* 한자한장 필터 */}
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => setShowOnlyHanjaHanjang(!showOnlyHanjaHanjang)}
+              className={`px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-colors flex items-center gap-1 ${
+                showOnlyHanjaHanjang
+                  ? "bg-orange-500 text-white"
+                  : "bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400"
+              }`}
+            >
+              <span>📖</span>
+              한자한장
+              {showOnlyHanjaHanjang && (
+                <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                </svg>
+              )}
+            </button>
+            {showOnlyHanjaHanjang && (
+              <span className="text-xs text-gray-500 dark:text-gray-400">
+                1,138개 단어
+              </span>
+            )}
           </div>
         </div>
       </div>

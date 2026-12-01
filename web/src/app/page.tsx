@@ -28,7 +28,7 @@ export default function Home() {
     streak: 0,
     totalKanji: 2136,
     learnedKanji: 0,
-    totalWords: 4463,
+    totalWords: 6673,
     learnedWords: 0,
     totalGrammar: 360,
     totalConversation: 50,
