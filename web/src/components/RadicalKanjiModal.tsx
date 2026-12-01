@@ -269,6 +269,10 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
   const [showWritingPracticeModal, setShowWritingPracticeModal] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
 
+  // 획순 단계별 보기 상태
+  const [showStrokeOrder, setShowStrokeOrder] = useState(false);
+  const [currentStrokeStep, setCurrentStrokeStep] = useState(0);
+
   // 한·일 차이 한자 데이터
   const [kanjiDiffMap, setKanjiDiffMap] = useState<Map<string, KanjiDiff>>(new Map());
 
@@ -482,6 +486,7 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
     if (currentIndex < deck.length - 1) {
       setCurrentIndex((prev) => prev + 1);
       setIsFlipped(false);
+      setCurrentStrokeStep(0);
     }
   }, [currentIndex, deck.length]);
 
@@ -490,8 +495,30 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
     if (currentIndex > 0) {
       setCurrentIndex((prev) => prev - 1);
       setIsFlipped(false);
+      setCurrentStrokeStep(0);
     }
   }, [currentIndex]);
+
+  // 획순 토글
+  const handleToggleStrokeOrder = useCallback(() => {
+    setShowStrokeOrder((prev) => !prev);
+    setCurrentStrokeStep(0);
+  }, []);
+
+  // 이전 획
+  const handlePrevStroke = useCallback(() => {
+    if (currentStrokeStep > 0) {
+      setCurrentStrokeStep((prev) => prev - 1);
+    }
+  }, [currentStrokeStep]);
+
+  // 다음 획
+  const handleNextStroke = useCallback(() => {
+    const kanji = deck[currentIndex];
+    if (kanji && currentStrokeStep < kanji.stroke_count - 1) {
+      setCurrentStrokeStep((prev) => prev + 1);
+    }
+  }, [currentStrokeStep, deck, currentIndex]);
 
   // 키보드 단축키
   useEffect(() => {
@@ -718,15 +745,130 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
           </button>
         </div>
 
-        {/* 플래시카드 */}
+        {/* 플래시카드 또는 획순 보기 */}
         {deck.length > 0 && currentKanji ? (
           <div className="p-6 flex-1 overflow-auto">
-            <div
-              className="flashcard-container w-full h-64 sm:h-72 cursor-pointer"
-              onClick={handleFlip}
-            >
-              <div className={clsx("flashcard w-full h-full", isFlipped && "flipped")}>
-                {/* 앞면 - 한자 */}
+            {/* 획순 단계별 보기 */}
+            {showStrokeOrder ? (
+              <div className="w-full h-64 sm:h-72 flex flex-col">
+                {/* 획순 헤더 */}
+                <div className="text-center mb-3">
+                  <span className="text-lg font-bold text-gray-800 dark:text-white">
+                    총 {currentKanji.stroke_count}획
+                  </span>
+                  <span className="ml-2 text-sm text-gray-500 dark:text-gray-400">
+                    (현재: {currentStrokeStep + 1}획)
+                  </span>
+                </div>
+
+                {/* SVG 획순 표시 영역 */}
+                <div className="flex-1 flex items-center justify-center bg-gray-50 dark:bg-gray-800 rounded-xl border-2 border-gray-200 dark:border-gray-700">
+                  {currentKanji.stroke_paths && currentKanji.stroke_paths.length > 0 ? (
+                    <svg viewBox="0 0 109 109" className="w-48 h-48 sm:w-56 sm:h-56">
+                      {/* 가이드 그리드 */}
+                      <line x1="54.5" y1="0" x2="54.5" y2="109" stroke="#e0e0e0" strokeWidth="0.5" strokeDasharray="4" />
+                      <line x1="0" y1="54.5" x2="109" y2="54.5" stroke="#e0e0e0" strokeWidth="0.5" strokeDasharray="4" />
+
+                      {/* 완료된 획들 (회색) */}
+                      {currentKanji.stroke_paths.slice(0, currentStrokeStep).map((strokePath, idx) => (
+                        <path
+                          key={`done-${idx}`}
+                          d={strokePath.path}
+                          fill="none"
+                          stroke="#9ca3af"
+                          strokeWidth="4"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      ))}
+
+                      {/* 현재 획 (빨간색) */}
+                      {currentKanji.stroke_paths[currentStrokeStep] && (
+                        <path
+                          d={currentKanji.stroke_paths[currentStrokeStep].path}
+                          fill="none"
+                          stroke="#ef4444"
+                          strokeWidth="5"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      )}
+
+                      {/* 미래 획들 (연한 점선) */}
+                      {currentKanji.stroke_paths.slice(currentStrokeStep + 1).map((strokePath, idx) => (
+                        <path
+                          key={`future-${idx}`}
+                          d={strokePath.path}
+                          fill="none"
+                          stroke="#d1d5db"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeDasharray="3"
+                        />
+                      ))}
+                    </svg>
+                  ) : (
+                    <p className="text-gray-400">획순 데이터가 없습니다</p>
+                  )}
+                </div>
+
+                {/* 획 단계 버튼들 */}
+                <div className="mt-3 flex flex-wrap justify-center gap-1">
+                  {Array.from({ length: currentKanji.stroke_count }, (_, i) => (
+                    <button
+                      key={i}
+                      onClick={() => setCurrentStrokeStep(i)}
+                      className={clsx(
+                        "w-8 h-8 text-sm font-medium rounded transition-all",
+                        i === currentStrokeStep
+                          ? "bg-red-500 text-white"
+                          : i < currentStrokeStep
+                          ? "bg-gray-300 dark:bg-gray-600 text-gray-700 dark:text-gray-200"
+                          : "bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-600"
+                      )}
+                    >
+                      {i + 1}
+                    </button>
+                  ))}
+                </div>
+
+                {/* 이전 획 / 현재 획 버튼 */}
+                <div className="mt-2 flex justify-center gap-2">
+                  <button
+                    onClick={handlePrevStroke}
+                    disabled={currentStrokeStep === 0}
+                    className={clsx(
+                      "px-4 py-1.5 text-sm font-medium rounded-lg transition-all",
+                      currentStrokeStep === 0
+                        ? "bg-gray-100 dark:bg-gray-800 text-gray-400 cursor-not-allowed"
+                        : "bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-600"
+                    )}
+                  >
+                    ← 이전 획
+                  </button>
+                  <button
+                    onClick={handleNextStroke}
+                    disabled={currentStrokeStep === currentKanji.stroke_count - 1}
+                    className={clsx(
+                      "px-4 py-1.5 text-sm font-medium rounded-lg transition-all",
+                      currentStrokeStep === currentKanji.stroke_count - 1
+                        ? "bg-gray-100 dark:bg-gray-800 text-gray-400 cursor-not-allowed"
+                        : "bg-red-500 text-white hover:bg-red-600"
+                    )}
+                  >
+                    다음 획 →
+                  </button>
+                </div>
+              </div>
+            ) : (
+              /* 기존 플래시카드 보기 */
+              <div
+                className="flashcard-container w-full h-64 sm:h-72 cursor-pointer"
+                onClick={handleFlip}
+              >
+                <div className={clsx("flashcard w-full h-full", isFlipped && "flipped")}>
+                  {/* 앞면 - 한자 */}
                 <div
                   className={clsx(
                     "flashcard-face flex flex-col items-center justify-center",
@@ -875,6 +1017,7 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
                 </div>
               </div>
             </div>
+            )}
           </div>
         ) : (
           <div className="flex items-center justify-center h-64 sm:h-72 text-gray-500 dark:text-gray-400">
@@ -902,10 +1045,10 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
 
           <button
             onClick={handleFlip}
-            disabled={deck.length === 0}
+            disabled={deck.length === 0 || showStrokeOrder}
             className={clsx(
               "flex items-center gap-2 px-6 py-2.5 rounded-xl font-medium transition-all",
-              deck.length === 0
+              deck.length === 0 || showStrokeOrder
                 ? "bg-gray-100 dark:bg-gray-800 text-gray-400 cursor-not-allowed"
                 : "bg-teal-600 text-white hover:bg-teal-700 shadow-lg shadow-teal-600/30"
             )}
@@ -919,6 +1062,25 @@ export function RadicalKanjiModal({ kanjiList, onClose }: RadicalKanjiModalProps
               />
             </svg>
             뒤집기
+          </button>
+
+          {/* 획순 토글 버튼 */}
+          <button
+            onClick={handleToggleStrokeOrder}
+            disabled={deck.length === 0}
+            className={clsx(
+              "flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium transition-all",
+              deck.length === 0
+                ? "bg-gray-100 dark:bg-gray-800 text-gray-400 cursor-not-allowed"
+                : showStrokeOrder
+                ? "bg-orange-500 text-white hover:bg-orange-600 shadow-lg shadow-orange-500/30"
+                : "bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 hover:bg-orange-200 dark:hover:bg-orange-900/50"
+            )}
+          >
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+            </svg>
+            획순
           </button>
 
           <button
