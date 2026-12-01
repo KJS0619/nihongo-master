@@ -195,7 +195,7 @@ export default function WordsLearnPage() {
           </div>
 
           {/* 품사 필터 */}
-          <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-hide">
+          <div className="flex flex-wrap gap-2">
             <button
               onClick={() => setCategoryFilter("all")}
               className={`px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-colors ${
@@ -241,7 +241,7 @@ export default function WordsLearnPage() {
             </button>
             {showOnlyHanjaHanjang && (
               <span className="text-xs text-gray-500 dark:text-gray-400">
-                1,138개 단어
+                2,464개 단어
               </span>
             )}
           </div>
