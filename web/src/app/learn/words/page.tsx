@@ -251,7 +251,7 @@ export default function WordsLearnPage() {
               </button>
               {showOnlyHanjaHanjang && (
                 <span className="text-xs text-gray-500 dark:text-gray-400">
-                  {selectedDay === "all" ? "전체 2,464개" : `${selectedDay} 선택됨`}
+                  {selectedDay === "all" ? "전체" : `${parseInt(selectedDay.replace("day", ""))}일차`} {filteredWords.length.toLocaleString()}개
                 </span>
               )}
             </div>
