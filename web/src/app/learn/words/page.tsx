@@ -15,6 +15,7 @@ export default function WordsLearnPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [addedToReview, setAddedToReview] = useState(false);
   const [showOnlyHanjaHanjang, setShowOnlyHanjaHanjang] = useState(false);
+  const [selectedDay, setSelectedDay] = useState<string>("all"); // "all" | "day01" ~ "day22"
 
   // 전체를 복습에 추가
   const handleAddAllToReview = async () => {
@@ -65,6 +66,11 @@ export default function WordsLearnPage() {
 
     if (showOnlyHanjaHanjang) {
       result = result.filter(w => w.tags && w.tags.includes("한자한장"));
+
+      // day별 세부 필터
+      if (selectedDay !== "all") {
+        result = result.filter(w => w.tags && w.tags.includes(selectedDay));
+      }
     }
 
     if (searchQuery.trim()) {
@@ -77,7 +83,7 @@ export default function WordsLearnPage() {
     }
 
     return result.sort((a, b) => a.frequency - b.frequency);
-  }, [wordData, levelFilter, categoryFilter, showOnlyHanjaHanjang, searchQuery]);
+  }, [wordData, levelFilter, categoryFilter, showOnlyHanjaHanjang, selectedDay, searchQuery]);
 
   const levelColors: Record<string, string> = {
     "N5": "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300",
@@ -222,27 +228,64 @@ export default function WordsLearnPage() {
           </div>
 
           {/* 한자한장 필터 */}
-          <div className="flex items-center gap-2">
-            <button
-              onClick={() => setShowOnlyHanjaHanjang(!showOnlyHanjaHanjang)}
-              className={`px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-colors flex items-center gap-1 ${
-                showOnlyHanjaHanjang
-                  ? "bg-orange-500 text-white"
-                  : "bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400"
-              }`}
-            >
-              <span>📖</span>
-              한자한장
+          <div className="space-y-2">
+            <div className="flex items-center gap-2">
+              <button
+                onClick={() => {
+                  setShowOnlyHanjaHanjang(!showOnlyHanjaHanjang);
+                  setSelectedDay("all");
+                }}
+                className={`px-3 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-colors flex items-center gap-1 ${
+                  showOnlyHanjaHanjang
+                    ? "bg-orange-500 text-white"
+                    : "bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400"
+                }`}
+              >
+                <span>📖</span>
+                한자한장
+                {showOnlyHanjaHanjang && (
+                  <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                  </svg>
+                )}
+              </button>
               {showOnlyHanjaHanjang && (
-                <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                </svg>
+                <span className="text-xs text-gray-500 dark:text-gray-400">
+                  {selectedDay === "all" ? "전체 2,464개" : `${selectedDay} 선택됨`}
+                </span>
               )}
-            </button>
+            </div>
+
+            {/* Day별 세부 필터 */}
             {showOnlyHanjaHanjang && (
-              <span className="text-xs text-gray-500 dark:text-gray-400">
-                2,464개 단어
-              </span>
+              <div className="flex flex-wrap gap-1">
+                <button
+                  onClick={() => setSelectedDay("all")}
+                  className={`px-2 py-1 rounded text-xs font-medium transition-colors ${
+                    selectedDay === "all"
+                      ? "bg-orange-500 text-white"
+                      : "bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400"
+                  }`}
+                >
+                  전체
+                </button>
+                {Array.from({ length: 22 }, (_, i) => {
+                  const day = `day${(i + 1).toString().padStart(2, "0")}`;
+                  return (
+                    <button
+                      key={day}
+                      onClick={() => setSelectedDay(day)}
+                      className={`px-2 py-1 rounded text-xs font-medium transition-colors ${
+                        selectedDay === day
+                          ? "bg-orange-500 text-white"
+                          : "bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400"
+                      }`}
+                    >
+                      {i + 1}일
+                    </button>
+                  );
+                })}
+              </div>
             )}
           </div>
         </div>
